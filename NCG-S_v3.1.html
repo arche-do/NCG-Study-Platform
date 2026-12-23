@@ -1,0 +1,2583 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#10233f" />
+<title>국가 사이버보안 기본지침 교육 플랫폼 (국가정보원 2026. 5. 1. 개정)</title>
+<meta name="description" content="국가정보원 2026. 5. 1. 개정 국가 사이버보안 기본지침 전체 9개 장·절·조문 체계 및 실무 교육 플랫폼. N2SF, 정보화사업 보안, 정보시스템 보안, 융합보안 학습 지원." />
+<meta name="keywords" content="국가 사이버보안 기본지침, 국가정보원, N2SF, 정보화사업 보안, 사이버보안 교육, 보안성 검토, 보안적합성 검증, 2026 개정" />
+<meta name="author" content="국가 사이버보안 기본지침 교육 플랫폼" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="국가 사이버보안 기본지침 교육 플랫폼 (2026. 5. 1. 개정)" />
+<meta property="og:description" content="2026. 5. 1. 개정 국가 사이버보안 기본지침의 전체 9개 장·절·조문 체계를 탐색하고 실무에 적용하는 비공식 학습·실무 참고 플랫폼입니다." />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="국가 사이버보안 기본지침 교육 플랫폼 (2026. 5. 1. 개정)" />
+<meta name="twitter:description" content="국가정보원 2026. 5. 1. 개정 국가 사이버보안 기본지침 학습 및 실무 지원 포털" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "국가 사이버보안 기본지침 교육 플랫폼",
+  "description": "국가정보원 2026. 5. 1. 개정 국가 사이버보안 기본지침 전체 조문 체계 및 실무 교육 참고 플랫폼",
+  "inLanguage": "ko"
+}
+</script>
+
+<style>
+:root{--navy:#10233f;--navy2:#17365d;--blue:#2864b4;--blue2:#eaf2fc;--ink:#17263c;--muted:#66758a;--line:#e3e9f1;--bg:#f4f7fb;--white:#fff;--shadow:0 8px 28px rgba(18,42,73,.07);--badge-src:#1e40af;--badge-src-bg:#dbeafe;--badge-int:#065f46;--badge-int-bg:#d1fae5;--badge-prc:#92400e;--badge-prc-bg:#fef3c7;--badge-warn:#991b1b;--badge-warn-bg:#fee2e2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:14px;line-height:1.6}
+button,input{font:inherit}.app{min-height:100vh}
+.sidebar{position:fixed;inset:0 auto 0 0;width:276px;background:linear-gradient(180deg,var(--navy),#0b1b31);color:#dce7f5;display:flex;flex-direction:column;z-index:20;overflow-y:auto}
+.brand{padding:27px 23px 22px;border-bottom:1px solid rgba(255,255,255,.12)}
+.brand small{font-size:10px;letter-spacing:1.7px;color:#9fb3ce;font-weight:700}
+.brand h1{font-size:17px;line-height:1.45;margin:0;color:white;letter-spacing:-.5px}
+.brand p{margin:8px 0 0;color:#9fb3ce;font-size:11px}
+.nav-label{padding:21px 23px 8px;color:#8198b7;font-size:10px;letter-spacing:1.5px;font-weight:800}
+.nav{padding:0 12px 5px}
+.source-doc{display:inline-block;margin-top:3px;color:#d7e8fb!important;border-bottom:1px solid rgba(215,232,251,.45)!important}
+.nav button{width:100%;border:0;background:transparent;color:#c4d2e4;text-align:left;padding:10px 11px;border-radius:8px;display:flex;align-items:center;gap:11px;cursor:pointer;margin:2px 0;transition:.18s}
+.nav button:hover{background:rgba(255,255,255,.08);color:#fff}
+.nav button.active{background:#244d7e;color:#fff;box-shadow:inset 3px 0 #79b2ff}
+.nav-num{width:24px;color:#8da9cc;font-size:11px;font-weight:800;font-variant-numeric:tabular-nums}
+.nav button.active .nav-num{color:#b8d7ff}
+.nav-name{font-size:12px;font-weight:650;line-height:1.4}
+.side-bottom a{color:#b9d7f9;text-decoration:none;border-bottom:1px dotted rgba(185,215,249,.55)}
+.side-bottom a:hover{color:#fff}
+.side-bottom{margin-top:auto;padding:16px 22px 20px;border-top:1px solid rgba(255,255,255,.12);font-size:10px;color:#8ea3bf;line-height:1.7}
+.main{margin-left:276px;min-height:100vh}
+.topbar{height:66px;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 38px;position:sticky;top:0;z-index:10;backdrop-filter:blur(10px)}
+.crumb{font-size:12px;color:var(--muted)}.crumb b{color:var(--ink)}
+.top-actions{display:flex;align-items:center;gap:12px}
+.version{font-size:10px;color:#1e40af;background:#eaf2fc;border:1px solid #bfdbfe;padding:5px 10px;border-radius:20px;font-weight:700}
+.search{position:relative}.search input{width:240px;border:1px solid var(--line);background:#f8fafc;border-radius:8px;padding:8px 12px 8px 33px;font-size:11px;outline:none}
+.search input:focus{border-color:#8ab5eb;background:#fff}
+.search span{position:absolute;left:11px;top:6px;color:#7d8da2}
+.mobile-menu{display:none;border:0;background:none;font-size:22px;color:var(--navy);cursor:pointer}
+.content{max-width:1420px;margin:0 auto;padding:34px 38px 60px}
+.page-head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:25px}
+.eyebrow{font-size:10px;letter-spacing:1.8px;color:var(--blue);font-weight:800;margin-bottom:8px}
+.page-head h2{font-size:27px;letter-spacing:-1px;margin:0 0 7px;color:#142943}
+.page-head p{margin:0;color:var(--muted);font-size:12px}
+.date-chip{white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 11px;color:#52647a;font-size:10px}
+.hero{background:linear-gradient(115deg,#102947 0%,#174b80 62%,#2864a5 100%);border-radius:15px;padding:32px 34px;color:#fff;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;width:310px;height:310px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:-55px;top:-145px;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 75px rgba(255,255,255,.025)}
+.hero-kicker{font-size:10px;letter-spacing:2px;color:#b9d7f9;font-weight:800}
+.hero h2{font-size:29px;line-height:1.35;letter-spacing:-1.2px;margin:12px 0 10px;max-width:720px}
+.hero p{font-size:12px;color:#d0e0f3;max-width:710px;margin:0}
+.hero-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.hero-meta span{font-size:10px;color:#e2efff;border:1px solid rgba(255,255,255,.25);padding:5px 9px;border-radius:20px;background:rgba(255,255,255,.07)}
+.section-title{display:flex;justify-content:space-between;align-items:end;margin:29px 0 13px}
+.section-title h3{margin:0;font-size:16px;letter-spacing:-.4px}
+.section-title p{margin:3px 0 0;color:var(--muted);font-size:11px}
+.section-title .hint{font-size:10px;color:#8190a4}
+.chapter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.chapter{background:#fff;border:1px solid var(--line);border-radius:11px;padding:17px 17px 15px;cursor:pointer;transition:.18s;min-height:145px;position:relative}
+.chapter:hover{transform:translateY(-2px);border-color:#b6cce6;box-shadow:var(--shadow);z-index:15}
+.chapter-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:11px}
+.chapter-num{font-size:10px;font-weight:800;color:var(--blue);background:var(--blue2);padding:4px 7px;border-radius:5px}
+.chapter-count{font-size:10px;color:#64758a;font-weight:600}
+.arrow{color:#9aa9ba;font-size:17px}
+.chapter h4{margin:0 0 6px;font-size:14px;letter-spacing:-.3px}
+.chapter p{margin:0;color:var(--muted);font-size:10px;line-height:1.55}
+
+/* Tooltip 말풍선 스타일 */
+.chapter-tooltip{visibility:hidden;opacity:0;position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(6px);width:260px;background:#0f223d;color:#eef4fc;padding:12px 14px;border-radius:10px;font-size:11px;line-height:1.5;box-shadow:0 12px 28px rgba(10,25,47,.28);pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:30}
+.chapter-tooltip::after{content:"";position:absolute;top:100%;left:50%;transform:translateX(-50%);border-width:6px;border-style:solid;border-color:#0f223d transparent transparent transparent}
+.chapter-tooltip strong{display:block;color:#7db8ff;font-size:11px;margin-bottom:4px}
+.chapter:hover .chapter-tooltip{visibility:visible;opacity:1;transform:translateX(-50%) translateY(0)}
+
+.resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.resource{background:#fff;border:1px solid var(--line);border-radius:11px;padding:17px;cursor:pointer}
+.resource:hover{border-color:#b6cce6;box-shadow:var(--shadow)}
+.resource-icon{width:31px;height:31px;border-radius:8px;background:#edf3fa;color:#2c5d95;display:grid;place-items:center;font-weight:800;margin-bottom:10px}
+.resource h4{margin:0 0 4px;font-size:13px}
+.resource p{margin:0;color:var(--muted);font-size:10px}
+.notice{margin-top:22px;background:#fff;border:1px solid var(--line);border-left:3px solid #6b94c2;border-radius:8px;padding:13px 16px;color:#64758a;font-size:10px}
+.notice b{color:#344d6b}
+.page-panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:0 3px 14px rgba(18,42,73,.025)}
+.page-panel h3{font-size:17px;margin:0 0 8px}
+.page-panel>p{font-size:12px;color:var(--muted);margin:0 0 18px}
+
+/* 절(Section) 및 조문 트리 스타일 */
+.section-block{margin-bottom:22px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.section-header{background:#f4f8fd;padding:12px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.section-header h4{margin:0;font-size:13px;color:#17365d}
+.section-header span{font-size:10px;color:#64758a;font-weight:600}
+.topic-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:14px}
+.topic{padding:12px 14px;border:1px solid var(--line);border-radius:9px;background:#fbfcfe;cursor:pointer;transition:.15s;display:flex;flex-direction:column;gap:5px}
+.topic:hover{border-color:#8ab5eb;background:#f4f8fd}
+.topic-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.topic b{font-size:12px;color:#142943}
+.topic-meta{display:flex;gap:5px;flex-wrap:wrap}
+.badge{font-size:9px;padding:2px 6px;border-radius:4px;font-weight:700;white-space:nowrap}
+.badge-src{background:var(--badge-src-bg);color:var(--badge-src)}
+.badge-int{background:var(--badge-int-bg);color:var(--badge-int)}
+.badge-prc{background:var(--badge-prc-bg);color:var(--badge-prc)}
+.badge-warn{background:var(--badge-warn-bg);color:var(--badge-warn)}
+.badge-del{background:#f1f5f9;color:#64748b;text-decoration:line-through}
+.badge-new{background:#ede9fe;color:#5b21b6}
+
+/* 6단계 조문 교육 상세 패널 */
+.article-detail{margin-top:10px;padding:16px;background:#fff;border:1px solid #cbd5e1;border-radius:9px;display:none}
+.article-detail.open{display:block}
+.model-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px}
+.model-box{padding:11px 13px;border-radius:8px;border:1px solid var(--line);background:#f8fafc}
+.model-box h5{margin:0 0 5px;font-size:11px;display:flex;align-items:center;gap:6px;color:#17365d}
+.model-box p{margin:0;font-size:10px;color:#475569;line-height:1.5}
+
+.back-home{border:1px solid #d6e1ed;background:#fff;color:#315b88;border-radius:7px;padding:7px 11px;font-size:10px;cursor:pointer}
+.help-fab{position:fixed;right:25px;bottom:24px;z-index:30;border:0;border-radius:28px;background:#174b80;color:#fff;padding:12px 17px;box-shadow:0 8px 24px rgba(16,41,71,.24);font-size:12px;font-weight:700;cursor:pointer}
+.help-panel{display:none;position:fixed;right:25px;bottom:82px;width:min(340px,calc(100vw - 32px));z-index:31;background:#fff;border:1px solid #dce5ef;border-radius:14px;box-shadow:0 14px 40px rgba(16,41,71,.2);padding:18px}
+.help-panel.open{display:block}.help-panel h3{margin:0 0 7px;font-size:14px}.help-panel p{font-size:11px;color:#61738a;margin:0 0 12px}
+.help-links{display:grid;gap:7px}.help-links a{display:block;text-decoration:none;color:#24578e;background:#f2f6fb;border-radius:7px;padding:9px 10px;font-size:11px}
+.help-close{float:right;border:0;background:none;color:#66758a;font-size:18px;cursor:pointer}
+.tip{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:#eaf2fc;color:#2864b4;font-size:10px;font-weight:800;cursor:help;margin-left:5px}
+.link-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
+.link-chip{display:inline-block;border:1px solid #dce6f1;border-radius:20px;padding:6px 10px;color:#315f91;text-decoration:none;font-size:10px;background:#fff}
+.link-chip:hover{background:#edf4fc}
+
+@media(max-width:1050px){.sidebar{width:245px}.main{margin-left:245px}.content{padding:28px 25px 48px}.topbar{padding:0 25px}.chapter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.sidebar{transform:translateX(-100%);transition:.22s;width:280px}.sidebar.open{transform:translateX(0);box-shadow:10px 0 35px rgba(0,0,0,.22)}.main{margin-left:0}.mobile-menu{display:block}.topbar{height:58px;padding:0 16px}.crumb{margin-right:auto;margin-left:10px}.search input{width:145px}.version{display:none}.content{padding:22px 16px 40px}.hero{padding:25px 22px}.hero h2{font-size:23px}.page-head h2{font-size:23px}.date-chip{display:none}.chapter-grid,.resource-grid,.topic-list,.model-grid{grid-template-columns:1fr}}
+
+/* 01 총칙 전용 앵커 버튼 그리드 & 말풍선 */
+.ch01-nav-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:14px 0 24px}
+.ch01-jump-btn{position:relative;border:1px solid #c9d9ec;background:#f8fbff;color:#142943;border-radius:8px;padding:10px 8px;font-size:11.5px;font-weight:700;cursor:pointer;transition:.16s;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ch01-jump-btn:hover{background:#174b80;color:#fff;border-color:#174b80;transform:translateY(-1px)}
+.ch01-jump-tooltip{visibility:hidden;opacity:0;position:fixed;max-width:290px;background:#0f223d;color:#eef4fc;padding:9px 12px;border-radius:8px;font-size:11px;font-weight:400;line-height:1.45;box-shadow:0 10px 24px rgba(10,25,47,.28);pointer-events:none;transition:opacity .15s ease;z-index:9999;white-space:normal}
+.ch01-jump-tooltip.show{visibility:visible;opacity:1}
+
+/* 01 총칙 조문 카드 리스트 */
+.ch01-articles{display:flex;flex-direction:column;gap:14px}
+.ch01-card{border:1px solid var(--line);border-radius:11px;background:#fff;overflow:hidden;box-shadow:0 2px 10px rgba(18,42,73,.03);scroll-margin-top:86px}
+.ch01-card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 18px;background:#f4f8fd;border-bottom:1px solid var(--line)}
+.ch01-card-title{margin:0;font-size:14px;color:#10233f;font-weight:800}
+.ch01-toggle-btn{border:1px solid #b9cde6;background:#fff;color:#174b80;border-radius:6px;padding:5px 11px;font-size:11px;font-weight:700;cursor:pointer;transition:.15s}
+.ch01-toggle-btn:hover{background:#eaf2fc}
+.ch01-card-body{padding:16px 18px;display:flex;flex-direction:column;gap:12px}
+.ch01-card-body.collapsed{display:none}
+.ch01-split{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ch01-pane{border:1px solid var(--line);border-radius:9px;padding:13px 15px;background:#fbfcfe}
+.ch01-pane h5{margin:0 0 7px;font-size:12px;color:#17365d;display:flex;align-items:center;gap:6px}
+.ch01-pane p{margin:0;font-size:11.5px;color:#334155;line-height:1.62;white-space:pre-line}
+.ch01-bottom-box{border:1px solid #d5e2f0;border-radius:9px;padding:14px 16px;background:#f8fbff;display:flex;flex-direction:column;gap:10px}
+.ch01-step{padding-left:10px;border-left:3px solid #2864b4}
+.ch01-step:nth-child(2){border-left-color:#0d9488}
+.ch01-step:nth-child(3){border-left-color:#d97706}
+.ch01-step h6{margin:0 0 3px;font-size:11.5px;color:#142943}
+.ch01-step p{margin:0;font-size:11px;color:#475569;line-height:1.55}
+@media(max-width:900px){.ch01-nav-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ch01-split{grid-template-columns:1fr}}
+
+
+.law-link{color:#1e40af;text-decoration:none;border-bottom:1px dotted #93c5fd;font-weight:600}
+.law-link:hover{color:#17365d;background:#eaf2fc;border-bottom-style:solid}
+.ch01-pane p{white-space:pre-line}
+
+
+.rev-tag{display:inline-block;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;border-radius:4px;padding:1px 6px;font-size:10.5px;font-weight:700;margin-top:4px}
+
+
+.amendment-tag{display:inline-flex;align-items:center;white-space:nowrap;vertical-align:middle;margin:2px 0;padding:2px 9px;border-radius:999px;background:#fff7ed;color:#9a3412;border:1px solid #fdba74;font-size:.86em;font-weight:750;letter-spacing:-.15px;line-height:1.5;max-width:100%}
+.title-amendment-tag{display:inline-flex;align-items:center;white-space:nowrap;vertical-align:middle;margin:3px 0;padding:3px 10px;border-radius:6px;background:#eef2ff;color:#4338ca;border:1px solid #c7d2fe;font-size:.86em;font-weight:800;letter-spacing:-.15px;line-height:1.5}
+.ch01-pane .amendment-tag{line-height:1.5}
+.ch01-pane .amendment-tag{line-height:1.55}
+
+/* 개정 이력 색상 규칙(제1·2장 공통): 개정·전문개정=파랑, 신설·본조신설=초록, 삭제=빨강, 제목개정=보라. 범례 UI는 제거하고 이 주석으로만 안내한다. */\n/* 제2장 조문 원문의 개정 이력 표시: 높은 대비와 구분 가능한 색상 */
+.revision-mark{display:inline-flex;align-items:center;white-space:normal;vertical-align:baseline;margin:2px 2px;padding:1px 7px;border-radius:5px;font-size:.88em;font-weight:800;line-height:1.55;letter-spacing:-.1px;border:1px solid}
+.revision-amend{color:#174ea6;background:#e8f1ff;border-color:#9fc2ff}
+.revision-new{color:#086b4f;background:#e4f7ef;border-color:#8bd8b7}
+.revision-delete{color:#a32632;background:#fff0f1;border-color:#f2a6ad}
+.revision-title{color:#6336a5;background:#f2eaff;border-color:#cbb3f3}
+.revision-legend{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:0 0 16px;padding:10px 13px;border:1px solid #dce6f2;border-radius:9px;background:#f8fbff;color:#40536b;font-size:11px}
+.revision-legend strong{color:#1c3049;margin-right:3px}
+.revision-legend .revision-mark{font-size:10px;margin:0}
+
+.side-notice-box{margin-top:14px;padding:11px 12px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.side-notice-title{font-size:11px;font-weight:700;color:#eaf2fc;margin-bottom:4px}
+.side-notice-desc{font-size:10px;color:#b9cce4;line-height:1.5;margin-bottom:8px}
+.side-notice-btn{width:100%;border:1px solid rgba(185,215,249,.35);background:rgba(36,77,126,.45);color:#e2efff;border-radius:6px;padding:6px 8px;font-size:10px;font-weight:700;cursor:pointer;text-align:center;transition:.16s}
+.side-notice-btn:hover{background:#2864b4;color:#fff;border-color:#79b2ff}
+.visitor-counter{margin-top:12px;padding:9px 11px;border-radius:8px;background:rgba(8,20,38,.55);border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#9fb3ce}
+.visitor-counter strong{color:#79b2ff;font-size:11.5px;font-variant-numeric:tabular-nums;letter-spacing:.3px}
+.notice-modal-backdrop{display:none;position:fixed;inset:0;background:rgba(10,22,40,.62);z-index:1000;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(2px)}
+.notice-modal-backdrop.open{display:flex}
+.notice-modal{background:#fff;color:var(--ink);width:min(680px,100%);max-height:86vh;border-radius:14px;box-shadow:0 20px 55px rgba(10,25,47,.32);display:flex;flex-direction:column;overflow:hidden;border:1px solid #d5e2f0}
+.notice-modal-head{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;background:#f4f8fd;border-bottom:1px solid var(--line)}
+.notice-modal-head h3{margin:0;font-size:16px;color:#10233f}
+.notice-modal-close{border:1px solid #cbd5e1;background:#fff;color:#334155;border-radius:7px;padding:5px 11px;font-size:11.5px;font-weight:700;cursor:pointer}
+.notice-modal-close:hover{background:#e2e8f0}
+.notice-modal-body{padding:20px 22px;overflow-y:auto;font-size:12.5px;line-height:1.7;color:#334155}
+.notice-modal-body p{margin:0 0 12px}
+.notice-modal-body h4{margin:16px 0 6px;font-size:13px;color:#10233f}
+.notice-modal-body .notice-footer-note{margin-top:16px;padding:12px 14px;background:#f8fbff;border-left:3px solid #2864b4;border-radius:6px;font-size:12px;color:#1e3a5f}
+
+
+.top-btn{border:1px solid #cbd5e1;background:#fff;color:#17365d;border-radius:8px;padding:7px 12px;font-size:11.5px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.16s;white-space:nowrap}
+.top-btn:hover{background:#eaf2fc;border-color:#8ab5eb;color:#10233f}
+.top-btn.primary{background:#174b80;color:#fff;border-color:#174b80}
+.top-btn.primary:hover{background:#10365d;border-color:#10365d}
+@media print{
+  .sidebar,.topbar,.help-fab,.help-panel,.notice-modal-backdrop,.back-home,.ch01-nav-grid,.ch01-toggle-btn,.chapter-tooltip,.ch01-jump-tooltip{display:none!important}
+  body,.app,.main,.content{margin:0!important;padding:0!important;background:#fff!important;max-width:100%!important}
+  .ch01-card-body.collapsed,.article-detail{display:block!important}
+  .ch01-card,.section-block,.page-panel,.hero{box-shadow:none!important;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><h1>국가 사이버보안 기본지침<br>교육 플랫폼</h1><p> 국가정보원 2026. 5. 1. 개정 기준</p></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav class="nav" id="workspaceNav"></nav>
+  <div class="nav-label">GUIDELINE · 기본지침</div>
+  <nav class="nav" id="guidelineNav"></nav>
+  <div class="nav-label">REFERENCE · 학습 자료</div>
+  <nav class="nav" id="referenceNav"></nav>
+  <div class="side-bottom">기준 문서<br><a class="source-doc" href="https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf" target="_blank" rel="noopener"><b>국가 사이버보안 기본지침 ↗</b></a><br>국가정보원 · 2026. 5. 1. 개정<br><br>학습·실무 지원용 참고 플랫폼<br><a href="https://arche-do.github.io/N2SF-Study-Platform/" target="_blank" rel="noopener">N2SF 교육 포털 바로가기 ↗</a>
+    <div class="side-notice-box">
+      <div class="side-notice-title">운영 및 이용 안내</div>
+      <div class="side-notice-desc">본 사이트는 개인이 독립적으로 제작·운영하는 비공식 학습·실무 참고 플랫폼입니다.</div>
+      <button type="button" class="side-notice-btn" id="openNoticeModal">운영 및 이용 안내 보기 →</button>
+    </div>
+    <div class="visitor-counter" aria-label="방문자 수">
+      <span>방문자 수</span>
+      <strong id="visitorCount">-</strong>
+    </div>
+  </div>
+</aside>
+<main class="main">
+  <header class="topbar">
+    <button class="mobile-menu" id="mobileMenu" aria-label="메뉴 열기">☰</button>
+    <div class="crumb">국가 사이버보안 기본지침 &nbsp;/&nbsp; <b id="crumbCurrent">통합 대시보드</b></div>
+    <div class="top-actions">
+      <button type="button" class="top-btn" id="goDashboardBtn" title="통합 대시보드로 이동">🏠 대시보드로 가기</button>
+      <button type="button" class="top-btn primary" id="printPdfBtn" title="현재 화면 인쇄 또는 PDF로 저장">🖨️ 인쇄 / PDF</button>
+    </div>
+  </header>
+  <div class="content" id="content"></div>
+  <div class="ch01-jump-tooltip" id="ch01Tooltip" role="tooltip"></div>
+  <button class="help-fab" id="helpFab" aria-label="학습 안내 열기">학습 안내 ?</button>
+  <section class="help-panel" id="helpPanel" aria-live="polite">
+    <button class="help-close" id="helpClose" aria-label="닫기">×</button>
+    <h3>포털 v3.1 이용 안내</h3>
+    <p>2026. 5. 1. 개정 공식 원문을 기준으로 전체 9개 장·절·조문 체계를 구축했습니다. (제5장·제6장 원문 반영 v3.1) 각 조문을 클릭하면 6단계 표준 교육 모델이 열립니다.</p>
+    <div class="help-links">
+      <a href="#" data-help-page="home">통합 대시보드로 이동</a>
+      <a href="#" data-help-page="02">02 정보화사업 보안 (핵심 교육)</a>
+      <a href="#" data-help-page="03">03 정보통신망·시스템 보안 (N2SF)</a>
+      <a href="https://arche-do.github.io/N2SF-Study-Platform/" target="_blank" rel="noopener">N2SF 교육 포털 열기 ↗</a>
+    </div>
+  </section>
+</main>
+</div>
+
+<div class="notice-modal-backdrop" id="noticeModal" role="dialog" aria-modal="true" aria-labelledby="noticeModalTitle">
+  <div class="notice-modal">
+    <div class="notice-modal-head">
+      <h3 id="noticeModalTitle">운영 및 이용 안내</h3>
+      <button type="button" class="notice-modal-close" id="closeNoticeModal">닫기 ✕</button>
+    </div>
+    <div class="notice-modal-body">
+      <p>본 사이트는 국가 망 보안체계(N2SF) 및 국가 사이버보안 관련 법령·지침에 대한 이해를 돕고, 관련 업무의 학습과 실무 수행을 지원하기 위해 개인이 독립적으로 제작·운영하는 비공식 참고 플랫폼입니다.</p>
+      <p>본 사이트는 국가정보원, 국가보안기술연구소 및 기타 정부기관·공공기관이 운영하거나 공식적으로 승인·인증·보증하는 서비스가 아니며, 해당 기관과 어떠한 제휴 또는 공식적인 관계도 없습니다.</p>
+
+      <h4>1. 자료의 출처 및 저작권</h4>
+      <p>본 사이트는 공개된 법령, 규정, 지침, 가이드라인 및 관련 자료를 참고하여 자체적으로 구성·작성한 학습 콘텐츠와 실무 참고자료를 제공합니다. 외부 기관 및 제3자의 저작물은 해당 권리자의 저작권과 이용조건을 존중하며, 출처 및 원문 확인 경로를 표시합니다. 별도의 이용허락 없이 제3자의 저작물을 무단으로 복제·배포·변경하거나 상업적으로 이용해서는 안 됩니다.</p>
+
+      <h4>2. 정보의 정확성 및 최신성</h4>
+      <p>본 사이트의 콘텐츠는 작성 시점에 확인 가능한 공개자료를 바탕으로 작성되며, 법령·정책·보안 지침 및 관련 기준의 개정이나 해석 변경에 따라 실제 적용 내용과 차이가 발생할 수 있습니다. 이용자는 실제 업무에 적용하기 전에 반드시 관계 기관이 공표한 최신 원문과 공식 기준을 확인해야 합니다.</p>
+
+      <h4>3. 실무 적용 및 책임의 범위</h4>
+      <p>본 사이트에서 제공하는 설명, 절차, 판단 기준, 예시 및 산출물 템플릿은 학습과 업무 검토를 위한 참고 목적으로 제공됩니다. 이를 이용한 결과가 관계 기관의 공식적인 해석, 보안성 검토, 보안 적합성 판단 또는 승인 결과를 의미하지 않습니다. 실제 업무 적용에 따른 최종 판단과 책임은 해당 업무를 수행하는 기관 및 담당자의 권한과 절차에 따릅니다.</p>
+
+      <h4>4. 정보보호 및 이용자 주의사항</h4>
+      <p>본 사이트는 공개된 학습·참고자료의 제공을 목적으로 합니다. 이용자는 사이트 내 자료 또는 템플릿에 국가기밀, 비공개 업무정보, 개인정보, 내부 시스템 구성정보, 보안취약점 및 기타 공개가 제한된 정보를 입력하거나 게시해서는 안 됩니다. 실제 기관 업무에 활용할 경우 소속 기관의 보안정책과 정보관리 절차를 준수해야 합니다.</p>
+
+      <h4>5. 외부 자료 및 링크</h4>
+      <p>본 사이트에는 관계 기관 및 외부 웹사이트의 자료를 확인할 수 있도록 링크가 제공될 수 있습니다. 외부 사이트의 콘텐츠, 이용조건, 서비스 운영 및 정보의 정확성에 대해서는 해당 사이트의 운영 주체가 책임을 부담하며, 본 사이트는 외부 자료의 변경이나 삭제를 통제하지 않습니다.</p>
+
+      <div class="notice-footer-note">본 사이트는 N2SF 및 국가 사이버보안 관련 지식의 학습과 실무 이해를 지원하기 위한 독립적인 참고 플랫폼이며, 공식 문서와 관계 기관의 판단을 우선합니다.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+// 2026. 5. 1. 개정 국가 사이버보안 기본지침 전체 장·절·조문 DB (문자열 조문번호 관리)
+const chapters = [
+  {
+    id:'01', title:'총칙', sub:'목적 · 정의 · 적용범위 · 책무 · 추진계획',
+    tooltip:'기관의 사이버보안 책임과 관리체계(사이버보안담당관, 추진계획, 감사, 교육, 진단의 날)를 규정하는 기본 장입니다.',
+    sections:[
+      {name:'전체 조문', articles:[
+        {num:'제1조', title:'목적', note:'국가정보원법, 사이버안보 업무규정, 전자정부법 등 근거 법령 명시'},
+        {num:'제2조', title:'정의', note:'기밀·민감·공개등급 도메인/업무정보, N2SF, AI, 우주시스템 등 용어 정의'},
+        {num:'제3조', title:'적용범위', note:'각급기관의 사이버보안업무에 적용'},
+        {num:'제4조', title:'책무', note:'기관장의 보안대책 수립 책임 및 민간단체 협조 의무(제3항 신설)'},
+        {num:'제5조', title:'사이버보안담당관 운영', note:'전담조직·인력(정보화인력 10%↑) 및 예산(15%↑) 운영'},
+        {num:'제6조', title:'연도 추진계획 수립', note:'상급기관의 연도 사이버보안업무 추진계획 수립·시행'},
+        {num:'제7조', title:'사이버보안 세부지침', note:'국정원장/상급기관 사전 협의를 통한 세부지침 제·개정'},
+        {num:'제8조', title:'사이버보안감사 등', note:'연 1회 이상 사이버보안감사 실시 및 담당자 우대'},
+        {num:'제9조', title:'사이버보안 교육', note:'연 1회 이상 전 직원 사이버보안교육 이수'},
+        {num:'제10조', title:'사이버보안진단의 날', note:'매월 세 번째 수요일 지정·시행'}
+      ]}
+    ]
+  },
+  {
+    id:'02', title:'정보화사업 보안', sub:'사업계획 · 보안성 검토 · 제품 도입 · 계약 · 개발보안',
+    tooltip:'사업 기획부터 보안성 검토, 제품 도입(CC/보안기능확인서/클라우드), 용역·계약, 보안적합성 검증까지 전 생애주기 보안 통제를 다룹니다.',
+    sections:[
+      {name:'제1절 사업 계획', articles:[
+        {num:'제11조', title:'보안책임'}, {num:'제12조', title:'보안대책 수립'}, {num:'제13조', title:'제안요청서 기재사항'}
+      ]},
+      {name:'제2절 보안성 검토', articles:[
+        {num:'제14조', title:'검토 시기 및 절차'}, {num:'제15조', title:'검토 기관', note:'N2SF, AI, 우주시스템 등 신설 항목 포함'},
+        {num:'제16조', title:'검토 생략'}, {num:'제17조', title:'제출 문서'}, {num:'제18조', title:'검토결과 조치'}, {num:'제19조', title:'현황 제출', note:'매년 1.25.까지 국정원 제출'}
+      ]},
+      {name:'제3절 제품 도입', articles:[
+        {num:'제19조의2', title:'보안기능 시험', isNew:true}, {num:'제20조', title:'정보통신제품 도입'},
+        {num:'제21조', title:'안전성 검증필 제품 목록'}, {num:'제22조', title:'검증필 암호모듈 운용 및 관리'},
+        {num:'제23조', title:'영상정보처리기기 도입', effDate:'2028. 3. 31. 시행', note:'부칙 제1조 단서에 따른 별도 시행일 적용(경과조치 확인 필수)'},
+        {num:'제24조', title:'도입현황 제출'}, {num:'제24조의2', title:'상용소프트웨어 도입', isNew:true},
+        {num:'제24조의3', title:'클라우드컴퓨팅 도입 가능 목록', isNew:true}, {num:'제24조의4', title:'클라우드컴퓨팅 서비스의 도입·운영·이용', isNew:true}
+      ]},
+      {name:'제4절 계약 및 사업 수행', articles:[
+        {num:'제25조', title:'계약 특수조건'}, {num:'제26조', title:'용역업체 보안'}, {num:'제27조', title:'소프트웨어 개발보안'},
+        {num:'제27조의2', title:'발주기관내 작업장소 보안', isNew:true}, {num:'제28조', title:'원격지 개발보안'},
+        {num:'제28조의2', title:'원격지에서의 온라인 개발', isNew:true}, {num:'제29조', title:'소프트웨어 산출물 제공'},
+        {num:'제30조', title:'누출금지정보 유출시 조치'}
+      ]},
+      {name:'제5절 보안적합성 검증', articles:[
+        {num:'제31조', title:'대상 제품'}, {num:'제32조', title:'보안적합성 검증 신청'}, {num:'제33조', title:'검증 신청시 제출물'},
+        {num:'제34조', title:'안전성 시험'}, {num:'제35조', title:'검증결과 통보 및 조치'}, {num:'제36조', title:'취약점 조치'},
+        {num:'제37조', title:'형상변경 및 용도변경시 조치'}, {num:'제38조', title:'삭제', isDel:true}, {num:'제39조', title:'이행여부 확인'}
+      ]}
+    ]
+  },
+  {
+    id:'03', title:'정보통신망 및 정보시스템 보안', sub:'N2SF · 네트워크 · 시스템 · 자료 · 사용자 · 기반시설',
+    tooltip:'2026년 신설된 국가 망 보안체계(N2SF)를 중심으로 네트워크, 서버, 자료, 사용자 단말 및 주요정보통신기반시설 보호 기준을 제시합니다.',
+    sections:[
+      {name:'제1절 국가 망 보안체계(N2SF) [본절신설 <2026.5.1.>]', articles:[
+        {num:'제39조의2', title:'업무정보의 등급 식별', isNew:true, note:'기밀(C)·민감(S)·공개(O) 등급 분류'},
+        {num:'제39조의3', title:'업무정보의 처리', isNew:true},
+        {num:'제39조의4', title:'정보시스템의 위치', isNew:true},
+        {num:'제39조의5', title:'보안통제', isNew:true}
+      ]},
+      {name:'제2절 정보통신망 보안 [본절개정 <2026.5.1.>]', articles:[
+        {num:'제40조', title:'내부망·인터넷망 분리(삭제)', isDel:true}, {num:'제41조', title:'클라우드컴퓨팅 보안'},
+        {num:'제42조', title:'보안·네트워크장비 보안'}, {num:'제43조', title:'무선랜 보안'},
+        {num:'제44조', title:'이동통신망·위성통신망 보안'}, {num:'제45조', title:'영상회의 보안'},
+        {num:'제46조', title:'인터넷전화 보안'}, {num:'제47조', title:'인터넷 사용제한'},
+        {num:'제48조', title:'외교통신 보안'}, {num:'제48조의2', title:'파견자용 정보통신망', isNew:true},
+        {num:'제49조', title:'재외사무소 사이버보안 점검'}
+      ]},
+      {name:'제3절 정보시스템 보안 [본절개정 <2026.5.1.>]', articles:[
+        {num:'제50조', title:'정보시스템 보안책임'}, {num:'제51조', title:'정보시스템 유지보수'},
+        {num:'제52조', title:'지정 단말기를 통한 온라인 유지보수'}, {num:'제52조의2', title:'통합인증체계', isNew:true},
+        {num:'제53조', title:'서버 보안'}, {num:'제53조의2', title:'제어시스템 보안', isNew:true},
+        {num:'제54조', title:'공개서버 보안'}, {num:'제55조', title:'로그기록 유지', note:'1년 이상 보관 및 백업'},
+        {num:'제56조', title:'업무용 통신단말기 보안'}, {num:'제57조', title:'모바일 업무 보안'},
+        {num:'제58조', title:'사물인터넷 보안'}, {num:'제59조', title:'원격근무 보안'},
+        {num:'제60조', title:'국제회의 보안'}, {num:'제61조', title:'저장매체 불용처리'}
+      ]},
+      {name:'제4절 자료 보안 [본절개정 <2026.5.1.>]', articles:[
+        {num:'제62조', title:'비밀의 전자적 처리'}, {num:'제63조', title:'비밀관리시스템 운용'},
+        {num:'제64조', title:'비밀의 전자적 처리 규격'}, {num:'제65조', title:'대외비의 전자적 처리'},
+        {num:'제66조', title:'기밀ㆍ민감등급 업무정보 처리'}, {num:'제66조의2', title:'특정 상황별 기밀ㆍ민감등급 업무정보 처리', isNew:true},
+        {num:'제67조', title:'행정전자서명인증서 등 관리'}, {num:'제68조', title:'기밀ㆍ민감등급 업무정보 유출 방지'},
+        {num:'제69조', title:'공개등급 업무정보 처리'}, {num:'제70조', title:'홈페이지 등 게시자료 보안'},
+        {num:'제71조', title:'정보통신망 현황자료 관리'}, {num:'제72조', title:'빅데이터 보안'},
+        {num:'제72조의2', title:'인공지능시스템 보안', isNew:true}
+      ]},
+      {name:'제5절 사용자 보안 [본절개정 <2026.5.1.>]', articles:[
+        {num:'제73조', title:'개별 사용자 보안'}, {num:'제74조', title:'단말기 보안'},
+        {num:'제75조', title:'계정 관리'}, {num:'제76조', title:'비밀번호 관리'},
+        {num:'제76조의2', title:'통합인증체계의 구축ㆍ운영', isNew:true}, {num:'제77조', title:'전자우편 보안'},
+        {num:'제78조', title:'휴대용저장매체 보안'}, {num:'제79조', title:'비인가기기 통제'}, {num:'제80조', title:'위규자 처리'}
+      ]},
+      {name:'제6절 주요정보통신기반시설 보호 [본절개정 <2026.5.1.>]', articles:[
+        {num:'제81조', title:'보호대책 수립'}, {num:'제82조', title:'지정기준 수립ㆍ지원'},
+        {num:'제83조', title:'지정 및 취소'}, {num:'제84조', title:'보호지침 수립ㆍ지원'},
+        {num:'제85조', title:'취약점 분석ㆍ평가 결과물 관리'}, {num:'제86조', title:'협의체 및 지원단 등 구성ㆍ운영'}
+      ]}
+    ]
+  },
+  {
+    id:'04', title:'융합보안', sub:'시설 및 기기 보호 · 전자파 보안',
+    tooltip:'정보통신실·CCTV·RFID·복합기·우주시스템 등 물리·융합 자산 보호와 대도청 측정·무선통신·EMP 등 전자파 보안을 규정합니다.',
+    sections:[
+      {name:'제1절 정보통신시설 및 기기 보호', articles:[
+        {num:'제87조', title:'정보통신시설 보호대책'}, {num:'제88조', title:'정보통신시설 출입관리'},
+        {num:'제89조', title:'영상정보처리기기 보안'}, {num:'제90조', title:'RFID 보안'},
+        {num:'제91조', title:'디지털복합기 보안'}, {num:'제92조', title:'재해복구체계'},
+        {num:'제92조의2', title:'우주시스템의 보안관리', isNew:true}
+      ]},
+      {name:'제2절 전자파 보안', articles:[
+        {num:'제93조', title:'대도청측정'}, {num:'제94조', title:'무선통신망 보안'}, {num:'제95조', title:'고출력전자파 보안'}
+      ]}
+    ]
+  },
+  {
+    id:'05', title:'훈련 및 평가', sub:'사이버보안 훈련 · 진단 · 실태 평가',
+    tooltip:'기관의 보안 수준을 점검하고 개선하기 위한 사이버보안 훈련, 수준측정, 취약 제품 긴급 대체, 실태 평가 절차를 다룹니다.',
+    sections:[
+      {name:'제1절 훈련 및 진단', articles:[
+        {num:'제96조', title:'사이버보안 훈련'}, {num:'제97조', title:'진단·점검 등'},
+        {num:'제97조의2', title:'제어시스템 안전성 확인', isNew:true}, {num:'제97조의3', title:'취약 정보통신제품의 긴급 대체', isNew:true},
+        {num:'제97조의4', title:'취약 상용 소프트웨어의 시정조치', isNew:true}
+      ]},
+      {name:'제2절 사이버보안 실태 평가', articles:[
+        {num:'제98조', title:'평가 실시'}, {num:'제99조', title:'자체 평가'},
+        {num:'제100조', title:'현장 실사'}, {num:'제101조', title:'평가결과 통보'}, {num:'제101조의2', title:'평가결과 공개', isNew:true}
+      ]}
+    ]
+  },
+  {
+    id:'06', title:'암호자재 및 암호알고리즘', sub:'개발 · 승인 · 운용 · 관리 · 정비 · 파기',
+    tooltip:'국가 비밀 보호를 위한 암호자재·암호장비 및 암호알고리즘의 개발, 지원요청, 운용·관리, 정비·파기 전 생애주기 규정입니다.',
+    sections:[
+      {name:'제1절 기본사항', articles:[
+        {num:'제102조', title:'사용 원칙'}, {num:'제103조', title:'취급인가자 지정'}, {num:'제104조', title:'정·부책임자 운영'},
+        {num:'제105조', title:'암호자재 설치·운영 장소'}, {num:'제106조', title:'암호실 관리'}, {num:'제107조', title:'암호문 관리'},
+        {num:'제108조', title:'제공 및 반출'}, {num:'제109조', title:'관련사항 공개 및 토의'},
+        {num:'제110조', title:'관련문서 생산·제출'}, {num:'제110조의2', title:'국방부 관련 사항의 위탁', isNew:true}
+      ]},
+      {name:'제2절 개발 및 제작', articles:[
+        {num:'제111조', title:'개발 및 제작'}, {num:'제112조', title:'소통 및 관리 등급'}
+      ]},
+      {name:'제3절 지원요청 및 사용승인', articles:[
+        {num:'제113조', title:'암호자재 지원 요청'}, {num:'제114조', title:'암호장비 사용 승인'},
+        {num:'제115조', title:'검사'}, {num:'제116조', title:'외국산 암호자재·장비 사용'}, {num:'제117조', title:'목적 외 사용금지'}
+      ]},
+      {name:'제4절 운용 및 관리', articles:[
+        {num:'제118조', title:'운용 및 관리'}, {num:'제119조', title:'기록부 등의 전자적 관리'},
+        {num:'제119조의2', title:'암호자재의 전자적 관리', isNew:true}, {num:'제120조', title:'배부·반납 및 운반'},
+        {num:'제121조', title:'변경 사용'}, {num:'제122조', title:'인계인수'},
+        {num:'제123조', title:'운용현황 통보'}, {num:'제124조', title:'운용관리실태 점검'}, {num:'제125조', title:'사고발생시 조치'}
+      ]},
+      {name:'제5절 정비 및 파기', articles:[
+        {num:'제126조', title:'정비'}, {num:'제127조', title:'파기'}
+      ]},
+      {name:'제6절 보칙 [본절신설 <2026.5.1.>]', articles:[
+        {num:'제127조의2', title:'암호자재 사용의 예외', isNew:true}
+      ]},
+
+    ]
+  },
+  {
+    id:'07', title:'사이버공격·위협 탐지 및 대응', sub:'보안관제 · 사고 대응',
+    tooltip:'부문·단위 보안관제센터 운영, 탐지규칙 관리, 사이버공격 초동 조치 및 침해사고 조사·재발방지 절차를 다룹니다.',
+    sections:[
+      {name:'제1절 보안관제', articles:[
+        {num:'제131조', title:'보안관제센터 설치·운영'}, {num:'제132조', title:'보안관제 인원'},
+        {num:'제133조', title:'탐지규칙정보 개발 및 배포'}, {num:'제134조', title:'공격정보 탐지·처리'},
+        {num:'제135조', title:'초동 조치'}, {num:'제136조', title:'조치결과 통보'},
+        {num:'제136조의2', title:'보안조치 이행여부 확인', isNew:true}, {num:'제137조', title:'운영현황 통보'},
+        {num:'제138조', title:'직원 교육'}, {num:'제139조', title:'협의회 구성·운영'}
+      ]},
+      {name:'제2절 사고 대응', articles:[
+        {num:'제140조', title:'사이버공격·위협으로 인한 사고'}, {num:'제141조', title:'정보통신보안 규정 위반 및 자료유출 사고'},
+        {num:'제142조', title:'재발방지 조치'}, {num:'제143조', title:'국방부·방사청 산하 공공기관 등에 대한 특례'}
+      ]}
+    ]
+  },
+  {
+    id:'08', title:'정보 협력', sub:'정보협조 · 기관 간 정보공유',
+    tooltip:'국정원의 정보협조 요청과 각급기관 간 사이버위협정보 공유 및 국가사이버위협 정보공유시스템 운영 기준입니다.',
+    sections:[
+      {name:'전체 조문', articles:[
+        {num:'제144조', title:'정보협조 요청'}, {num:'제145조', title:'기관간 정보공유 협력'},
+        {num:'제146조', title:'정보공유시스템 운영'}, {num:'제147조', title:'정보공유시스템의 정보 관리'},
+        {num:'제148조', title:'협의회 구성·운영'}
+      ]}
+    ]
+  },
+  {
+    id:'09', title:'보칙', sub:'협의회 · 관리감독 · 재검토 기한',
+    tooltip:'사이버보안 협의회 운영, 각급기관 외 단체 관리·감독, 서약서 징구 시 공익신고 고지 의무, 3년 주기 재검토 기한을 명시합니다.',
+    sections:[
+      {name:'전체 조문', articles:[
+        {num:'제149조', title:'협의회 등'}, {num:'제150조', title:'각급기관 이외 단체에 대한 관리·감독'},
+        {num:'제150조의2', title:'서약서 징구시 고지 사항', isNew:true}, {num:'제151조', title:'재검토 기한'}
+      ]}
+    ]
+  }
+];
+
+const resources = [
+  {id:'10', title:'별표·서식 및 참고자료', sub:'별표 3·4 및 서식 제4~12호', desc:'보안적합성 검증 제출물[별표3], 클라우드 중요도 등급[별표4], 정보시스템 관리대장 등 각종 서식.', icon:'▤', topics:['[별표 3] 보안적합성 검증 신청시 제출물','[별표 4] 클라우드 서비스 이용 시스템 중요도 등급 분류기준','[서식 제4호] 정보시스템 관리대장','[서식 제5호] 전파측정 결과보고서','[서식 제6호] 암호실 및 암호취급자 현황','[서식 제7호] 서약서','[서식 제8호] 암호자재 신청서','[서식 제9호] 지편자재 사용기록부','[서식 제10호] 암호자재 운용관리 현황','[서식 제11호] 암호실 출입자 기록부','[서식 제12호] 보안관제센터 운영현황']},
+  {id:'11', title:'용어사전 및 관련 법령', sub:'제2조 주요 용어 정의 및 근거 법령', desc:'국가정보원법, 사이버안보 업무규정, 전자정부법, 정보통신기반 보호법 등 연계 법령 및 용어 정의.', icon:'⌕', topics:['국가정보원법','사이버안보 업무규정','보안업무규정 및 시행규칙','전자정부법 및 시행령','정보통신기반 보호법','공공기록물 관리에 관한 법률']},
+  {id:'12', title:'법률·규정·지침·가이드 자료', sub:'연관 보안 가이드라인 통합 자료실', desc:'N2SF, 클라우드, AI, 우주시스템, 용역업체 보안관리 등 국정원 배포 가이드라인 연계.', icon:'▣', topics:['국가 망 보안체계(N2SF) 보안가이드라인','국가 클라우드컴퓨팅 보안가이드라인','AI 보안 가이드북','국가·공공기관 용역업체 보안관리 가이드라인','우주시스템 사이버보안 가이드라인','정보시스템 저장매체 불용처리지침']}
+];
+
+const allPages = [...chapters.map(x=>({...x,type:'chapter'})), ...resources.map(x=>({...x,type:'resource'}))];
+const workspaceNav = document.getElementById('workspaceNav');
+const guidelineNav = document.getElementById('guidelineNav');
+const referenceNav = document.getElementById('referenceNav');
+const content = document.getElementById('content');
+
+function countArticles(ch){
+  return ch.sections.reduce((sum, s) => sum + s.articles.length, 0);
+}
+
+function navButton(item){
+  const b=document.createElement('button');
+  b.dataset.page=item.id;
+  b.title=item.title;
+  b.innerHTML=`<span class="nav-num">${item.id==='home'?'00':item.id}</span><span class="nav-name">${item.title}</span>`;
+  b.addEventListener('click',()=>showPage(item.id));
+  return b;
+}
+
+workspaceNav.appendChild(navButton({id:'home',title:'통합 대시보드'}));
+chapters.forEach(x=>guidelineNav.appendChild(navButton(x)));
+resources.forEach(x=>referenceNav.appendChild(navButton(x)));
+
+function setActive(id){
+  document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+  document.getElementById('crumbCurrent').textContent=id==='home'?'통합 대시보드':(allPages.find(x=>x.id===id)?.title||'통합 대시보드');
+  document.getElementById('sidebar').classList.remove('open');
+}
+
+function dashboard(){
+  return `<div class="page-head">
+    <div><div class="eyebrow">NATIONAL CYBERSECURITY GUIDELINE · PORTAL v2.6</div><h2>통합 대시보드</h2><p>2026. 5. 1. 개정 국가 사이버보안 기본지침의 전체 9개 장·절·조문 체계를 탐색하고 실무에 적용합니다.</p></div>
+    <div class="date-chip">기준 문서 · 2026. 5. 1. 개정</div>
+  </div>
+  <div class="hero">
+    <div class="hero-kicker">SOURCE · INTERPRETATION · PRACTICE</div>
+    <h2>국가 사이버보안 기본지침 실무 교육</h2>
+    <p>원문 조항과 실무 해설, 권고사항을 명확히 구분하고 제2장(정보화사업)·제3장(N2SF·시스템)을 중심으로 업무 완결형 교육을 제공합니다.</p>
+    <div class="hero-meta"><span>국가정보원 지침</span><span>2026년 5월 1일 개정</span><span>총 9개 장 · 절·조문 DB 구축</span><span>제23조: 2028.3.31. 별도 시행</span></div>
+  </div>
+  <div class="section-title">
+    <span class="hint">01 — 09 · GUIDELINE</span>
+  </div>
+  <div class="chapter-grid">${chapters.map(c=>`
+    <article class="chapter" data-go="${c.id}">
+      <div class="chapter-tooltip"><strong>CHAPTER ${c.id} · ${c.title}</strong>${c.tooltip}</div>
+      <div class="chapter-top"><span class="chapter-num">CHAPTER ${c.id}</span><span class="chapter-count">${c.sections.length > 1 ? c.sections.length+'개 절 · ' : ''}${countArticles(c)}개 조문</span></div>
+      <h4>${c.title}</h4>
+      <p>${c.sub}</p>
+    </article>`).join('')}
+  </div>
+  <div class="section-title"><div><h3>학습 참고자료</h3><p>지침에 수록된 별표·서식 및 연계 법령·가이드라인입니다.</p></div><span class="hint">10 — 12 · REFERENCES</span></div>
+  <div class="resource-grid">${resources.map(r=>`
+    <article class="resource" data-go="${r.id}">
+      <div class="resource-icon">${r.icon}</div>
+      <h4>${r.id}. ${r.title}</h4>
+      <p>${r.sub}</p>
+    </article>`).join('')}
+  </div>
+  <div class="link-row">
+    <a class="link-chip" href="https://arche-do.github.io/N2SF-Study-Platform/" target="_blank" rel="noopener">N2SF 교육 포털 ↗</a>
+    <a class="link-chip" href="https://www.law.go.kr/" target="_blank" rel="noopener">국가법령정보센터 ↗</a>
+  </div>
+  <div class="notice"><b>이용 안내</b>　본 포털은 교육 및 실무 지원을 위한 참고 도구입니다. 공식적인 법령 해석이나 기관의 보안성 검토·승인 절차를 대체하지 않습니다. 실제 업무 적용 시 최신 법령, 지침 및 기관 내부 규정을 확인해야 합니다.</div>`;
+}
+
+const ch01RichData = {
+  '제1조': {
+    source: `제1조(목적) 이 지침은 다음 각 호의 법령에 따라 국가정보원장이 정하는 각급기관 사이버보안 기본업무를 규정함을 목적으로 한다. <개정 2020.7.1., 2021.11.1., 2026.5.1.>
+
+1. ｢국가정보원법｣ 제4조제1항제1호마목 및 같은 항 제4호 직무에 관련된 정보 및 보안업무의 기획ㆍ조정
+2. ｢사이버안보 업무규정｣ 제3조의2 제1항제2호에 따른 사이버보안 업무에 관한 기본지침의 수립ㆍ시행 <개정 2026.5.1.>
+3. 삭제 <2026.5.1.>
+
+4. ｢보안업무규정｣ 제3조의2에 따라 수립하는 기본정책중에서 사이버보안에 관한 사항 <개정 2026.5.1.>
+5. ｢전자정부법｣ 제56조제3항에 따른 ｢전자정부법 시행령｣ 제69조제3항 및 같은 영 제70조제3항에 따른 지침의 작성
+
+6. ｢정보통신기반 보호법｣ 제6조제4항에 따른 공공분야 보호대책ㆍ보호계획 수립지침의 작성
+7. ｢공공기록물 관리에 관한 법률 시행령｣ 제5조에 따른 보안조치
+8. 삭제 <2026.5.1.>`,
+    understanding: '국가정보원장이 공공분야 사이버보안 기본업무를 총괄·규율하는 법적 근거를 명확히 합니다.',
+    requirements: '각급기관은 기본지침을 최상위 실무 기준으로 삼아 자체 사이버보안내규 및 세부업무를 정합성 있게 운영해야 합니다.',
+    practice: '기관 규정 제·개정 시 제1조의 상위 법령 인용 현황을 반영하고, 소관 법률 개정 여부를 연 1회 점검합니다.',
+    evidence: '기관 사이버보안내규 제·개정 이력, 상위 법령 대조표'
+  },
+  '제2조': {
+    source: `제2조(정의) 이 지침에서 사용하는 용어의 정의는 다음과 같다.
+
+1. “사이버보안”이라 함은 각급기관의 기능 유지를 주 목적으로 정보통신망 및 정 보시스템을 통해 수집, 가공, 저장, 검색, 송ㆍ수신되는 정보의 유출, 위ㆍ변 조, 훼손 등을 방지하기 위하여 관리적ㆍ물리적ㆍ기술적 수단을 강구하는 일 체의 행위를 말한다. <개정 2021.11.1., 2026.5.1.>
+가. 삭제 <2026.5.1.>
+나. 삭제 <2026.5.1.>
+다. 삭제 <2026.5.1.>
+라. 삭제 <2026.5.1.>
+마. 삭제 <2026.5.1.>
+
+2. “각급기관”이라 함은 헌법과 법률에 의하여 설치된 국가기관ㆍ지방자치단체 ㆍ교육청 및 그 소속기관, 공공기관, 국ㆍ공립학교(｢초･중등교육법｣ 및 ｢고등교육법｣에 따른 국ㆍ공립학교를 말한다. 이하 같다) 및 군(軍)기관을 말한다.
+3. “상급기관”이라 함은 각급기관 중에서 중앙행정기관(대통령 소속기관 및 국무총리 소속기관을 포함한다. 이하 같다) 및 그 소속기관, 국가인권위원회, 고위공직자범죄수사처, 특별시ㆍ광역시ㆍ특별자치시ㆍ도ㆍ특별자치도(이하 “시ㆍ도"라 한다) 및 그 소속기관, 시ㆍ도 교육청 및 그 소속기관을 말한다. <개정 2021.11.1.>
+4. “하급기관”이라 함은 각급기관 중에서 공공기관, 시ㆍ군ㆍ자치구 및 그 소속기관, 교육지원청 및 그 소속기관, 국ㆍ공립학교 및 군(軍)기관을 말한다.
+5. “공공기관”이라 함은 ｢사이버안보 업무규정｣ 제7조 각 호의 기관을 말한다. <개정 2021.11.1., 2026.5.1.>
+가. 삭제 <2026.5.1.>
+나. 삭제 <2026.5.1.>
+다. 삭제 <2026.5.1.>
+라. 삭제 <2026.5.1.>
+
+5의2. “교육현장”이라 함은 다음 각 목의 어느 하나에 해당하는 기관 또는 기관의 정보통신환경을 말한다. <신설 2020.7.1.>
+가. ｢초･중등교육법｣에 따른 국ㆍ공립학교
+나. ｢고등교육법｣에 따른 국ㆍ공립학교의 교육 목적 정보통신환경
+다. ｢특정연구기관 육성법｣ 제2조에 따른 특정연구기관에 두는 학교ㆍ학 위과정에서의 교육 및 교육행정 목적 정보통신환경
+6. “사이버보안담당관”이라 함은 각급기관의 사이버보안업무를 총괄하기 위하여 각급기관의 장이 임명한 사람을 말한다. <개정 2026.5.1.>
+7. 삭제 <2026.5.1.>
+
+8. “정보통신망”이라 함은 ｢사이버안보 업무규정｣ 제2조제1호에 따른 정보통신망을 말한다. <개정 2021.11.1.>
+9. “기밀등급(Classified) 도메인(Domain)”이란 기밀등급 이하의 정보시스템ㆍ단말기가 위치하거나 기밀등급 이하의 업무정보를 처리하기 위한 목적으로 각급기관이 구축 ㆍ운영하는 정보통신망 영역을 말한다. <개정 2020.7.1., 2026.5.1.>
+9의2. “민감등급(Sensitive) 도메인 (Domain)”이란 민감등급 이하의 정보시스템ㆍ단말기가 위치하거나 민감등급 이하의 업무정보를 처리하기 위한 목적으로 각급기관이 구축ㆍ운영하는 정보통신망 영역이거나, 또는 각급기관이 이용하는 외부 클라우드컴퓨팅 영역을 말한다. <신설 2026.5.1.>
+10. “공개등급(Open) 도메인”이란 공개등급 정보시스템ㆍ단말기가 위치하거나 공개등급 업무정보를 처리하기 위한 목적으로 각급기관이 구축ㆍ운영하는 정보통신망 영역 이거나, 또는 각급기관이 이용하는 외부 정보통신망ㆍ클라우드컴퓨팅 영역을 말한다. (“상용 인터넷망”을 포함한다.) <개정 2020.7.1., 2026.5.1.>
+11. 삭제 <2026.5.1.>
+
+12. “정보시스템”이라 함은 각급기관이 구축ㆍ운영하는 ｢전자정부법｣ 제2조제13호에 따른 정보시스템을 말하며, 다음 각 목의 구분에 따른다. <개정 2026.5.1.>
+가. 기밀등급(Classified) 정보시스템 : 기밀등급 이하의 업무정보를 처리 <개정 2026.5.1.>
+나. 민감등급(Sensitive) 정보시스템 : 민감등급 이하의 업무정보를 처리 <개정 2026.5.1.>
+다. 공개등급(Open) 정보시스템 : 공개등급 업무정보만을 처리 <개정 2026.5.1.>
+
+13. “휴대용 저장매체”라 함은 CDㆍ외장형 하드디스크ㆍUSB메모리 등 정보를 저장할 수 있는 것으로 PCㆍ서버 등의 정보시스템과 분리할 수 있는 기억장치 를 말한다. <개정 2021.11.1.>
+14. “업무정보”라 함은 다음 각 목의 어느 하나에 해당하는 것을 말한다. <개정 2026.5.1.>
+가. ｢전자정부법｣ 제2조제6호에 따른 행정정보 및 같은 법 제2조제7호에 따른 전자문서 <개정 2020.7.1.>
+나. ｢공공기록물 관리에 관한 법률 시행령｣ 제2조제2호에 따른 전자기록물
+다. 기타 다른 법령에 의하여 공무원등이 직무상 작성ㆍ취득하였거나 보유 ㆍ관리하는 자료로서 전자적으로 처리되어 부호ㆍ문자ㆍ음성ㆍ음향ㆍ영상 등으로 표현된 것
+
+15. “기밀등급(Classified) 업무정보”라 함은 업무정보중에서 다음 각 목의 어느 하나에 해당하는 것을 말한다. <개정 2026.5.1.>
+가. ｢보안업무규정｣ 제4조에 따라 분류된 비밀(이하 “비밀”이라 한다)
+나. ｢보안업무규정 시행규칙｣ 제16조제3항에 따라 분류된 대외비(이하 “대외비”라 한다)
+다. 가목 및 나목 외에 ｢공공기관의 정보공개에 관한 법률｣ 제9조제1항제1호부터 제4호까지에 따른 비공개 대상 정보
+16. 삭제 <2026.5.1.>
+
+17. “민감등급(Sensitive) 업무정보”라 함은 업무정보중에서 다음 각 목의 어느 하 나에 해당하는 정보를 말한다. <개정 2026.5.1.>
+가. ｢공공기관의 정보공개에 관한 법률｣ 제9조제1항제5호부터 제8호까지에 따른 비공개 대상 정보
+나. 국회 소속 공무원(｢국회의원수당 등에 관한 법률｣ 제9조에 따른 보좌 직원을 포함한다) 또는 ｢지방자치법｣ 제30조에 따른 지방의회 소속 공무원 의 직무상 요구에 따라 작성 또는 취득한 자료
+다. 가목에 따른 비공개 대상 정보의 주요 내용이 기술된 문장 또는 문구
+
+18. “공개등급(Open) 업무정보”라 함은 다음 각 목의 어느 하나에 해당하는 정보를 말한다. <개정 2026.5.1.>
+가. 업무정보 중에서 기밀등급 및 민감등급 업무정보를 제외한 모든 정보(｢공공데이터의 제공 및 이용 활성화에 관한 법률｣ 제19조에 따라 공표된 공공데이터를 포함 한다)
+나. 관련 법령 등에서 규정하는 요건을 조치한 행정ㆍ민감정보
+다. 기간의 경과 등으로 비공개 필요성이 소멸되어 공개한 정보
+
+19. “정보통신실”이라 함은 서버ㆍ스위치ㆍ라우터ㆍ교환기 등 전산 및 통신장비 등이 설치ㆍ운용되는 장소 또는 전산실ㆍ통신실ㆍ데이터센터 등을 말한다.
+20. “정보보호시스템”이라 함은 ｢지능정보화 기본법｣ 제2조제15호에 따른 정보보호시스템을 말한다. <개정 2021.11.1.>
+21. “국가용 보안요구사항”이라 함은 ｢사이버안보 업무규정｣ 제9조제2항에 따른 정보보호시스템등의 도입ㆍ운영에 관한 보안대책의 일환으로 국가정보원장 이 정하는 보안 관련 요구사항을 말한다. <신설 2020.7.1., 2021.11.1., 2026.5.1.>
+22. “국가용 보호프로파일(Protect Profile)"라 함은 ｢지능정보화 기본법｣ 제58 조제1항 및 같은 법 시행령 제51조에 따라 과학기술정보통신부장관이 고 시한 ｢정보보호시스템 평가ㆍ인증 지침｣에 따른 보호프로파일 중에서 국가정보원장이 국가용 보안요구사항을 만족한다고 인정한 것을 말한다. <신설 2020.7.1., 2021.11.1.>
+23. “KOLAS 공인기관”이라 함은 ｢국가표준기본법｣ 제23조, 같은 법 시행령 제16조에 따라 규정된 ｢한국인정기구 운영요령(국가기술표준원 고시)｣ 제2조 제2항제2호에 따른 KOLAS 공인기관을 말한다. <신설 2020.7.1., 2021.11.1., 2026.5.1.>
+24. “국가보안기술연구소”라 함은 ｢과학기술분야 정부출연연구기관 등의 설 립ㆍ운영 및 육성에 관한 법률｣ 제8조제1항에 따라 설립된 한국전자통 신연구원 부설 국가보안기술연구소를 말한다. <신설 2020.7.1.>
+25. “안전성 검증필 제품”이라 함은 국가정보원장이 국가용 보안요구사항 만족여 부 등 안전성을 확인하여 제21조에 따른 안전성 검증필 제품 목록에 등재한 정보통신제품을 말한다. <신설 2020.7.1.>
+26. “보안적합성 검증”이라 함은 제20조제1항제3호의 보안기능이 있는 정 보통신제품에 대하여 실제 적용ㆍ운용 이전에 시험 등의 방법으로 안전 성을 검증하는 활동을 말한다. <개정 2020.7.1.>
+27. “공무원등”이라 함은 각급기관에 근무중인 다음 각 목의 어느 하나에 해당하는 사람을 말한다.
+가. ｢국가공무원법｣ 제2조에 따른 국가공무원
+나. ｢지방공무원법｣ 제2조에 따른 지방공무원
+다. ｢교육공무원법｣ 제2조에 따른 교육공무원
+라. ｢병역법｣ 제2조에 따른 상근예비역, 승선근무예비역, 사회복무요원, 공 중보건의사, 공익법무관, 병역판정검사전담의사, 공중방역수의사 및 전문연 구요원
+마. 공공기관 임직원
+바. 공무직 근로자 및 기간제 근로자
+
+28. “개별사용자”라 함은 각급기관의 장으로부터 정보통신망 또는 정보시스템 에 대한 접근 또는 사용 허가를 받은 공무원등과 각급기관의 장과 계약에 의하여 정보통신망 또는 정보시스템에 대한 접근 또는 사용 허가를 받 은 사람을 말한다.
+29. “전자파 보안”이라 함은 정보통신시설 및 기기 등을 대상으로 전자파에 의한 정보유출을 방지하고 파괴ㆍ오작동 유발 등의 위협으로부터 정보 를 보호하는 일체의 행위를 말한다.
+30. “대도청 측정(TSCM)”이라 함은 유ㆍ무선 도청탐지장비 등을 사용하여 은닉된 도청장치를 색출하거나 누설전자파(정보통신기기로부터 자유공 간 또는 전도성 경로를 통해 비(非)의도적으로 누출되는 정보를 포함한 전 자파) 등 각종 도청 위해(危害)요소를 제거하는 제반활동을 말한다.
+31. “고출력 전자파(EMP)”라 함은 지상 30km 이상에서 핵 폭발에 의해 생성되 는 고고도(高高度) 핵 전자파와 의도적으로 정보기기 등을 손상시키거나 오 동작을 유발할 수 있는 고출력 비핵 전자파를 말한다.
+32. “사이버보안 실태 평가”라 함은 ｢사이버안보 업무규정｣ 제13조 및 ｢전자정부법｣ 제56조 등에 따라 각급기관의 사이버보안 정책에 대한 이행여부를 확인하 기 위하여 실시하는 평가를 말한다. <개정 2021.11.1., 2026.5.1.>
+33. “암호자재”라 함은 비밀의 보호 및 정보통신 보안을 위하여 사용되는 암호기술이 적용된 장치나 수단으로서 Ⅰ급, Ⅱ급 및 Ⅲ급 비밀 소통용 암호자재로 구분되는 장치나 수단을 말한다. <개정 2020.7.1., 2021.11.1.>
+34. “암호장비”라 함은 암호자재 중에서 국가정보원장이 승인하여 개발ㆍ제작 ㆍ보급되는 암호자재를 말한다. <신설 2020.7.1., 2021.11.1>
+35. “암호알고리즘”이라 함은 정보의 유출, 위ㆍ변조, 훼손 등을 방지하기 위하여 기밀성ㆍ무결성ㆍ인증ㆍ부인방지 등의 기능을 제공하는 수학적 논리를 말한다.
+36. 삭제 <2026.5.1.>
+
+37. “암호모듈”이라 함은 암호알고리즘을 소프트웨어, 하드웨어, 펌웨어 또는 이를 조합한 형태로 구현한 것으로서 정보보호시스템, 암호장치, 보안기능이 있는 정보통신기기에 적용되는 장치나 수단을 말한다. <개정 2021.11.1., 2026.5.1.>
+38. “검증필 암호모듈”이라 함은 ｢사이버안보 업무규정｣ 제9조제2항 및 제3항, ｢전자정부법 시행령｣ 제69조와 ｢암호모듈 시험 및 검증지침｣(국가정보원 지침)에 따라 국가정보원장이 안전성을 확인하여 제22조에 따른 목록에 등재한 암호모듈을 말한다. <개정 2020.7.1., 2021.11.1., 2026.5.1.>
+39. “암호장비 제작업체”라 함은 암호장비 연구개발 결과물을 실용화하기 위하여 암호장비의 제작권을 획득한 업체를 말한다. <개정 2020.7.1., 2021.11.1.>
+40. “사이버공격ㆍ위협”이라 함은 ｢사이버안보 업무규정｣ 제2조제2호에 따른 행위를 말한다. <개정 2021.11.1., 2026.5.1.>
+41. “안보위해(危害) 공격”이라 함은 사이버공격ㆍ위협 중에서 다음 각 목의 어느 하나에 해당하는 행위 또는 활동을 말한다. <개정 2020.7.1., 2021.11.1., 2026.5.1.>
+가. 국제 및 국가배후 해킹조직의 활동 등 사이버안보 위협 행위
+나. 국가안보와 국익에 반하는 북한, 외국 및 외국인ㆍ외국단체ㆍ초국가행위자 또는 이와 연계된 내국인의 활동
+다. ｢산업기술의 유출방지 및 보호에 관한 법률｣ 제2조에 따른 국가핵심기술 또는 국가연구개발사업으로 개발한 산업기술 또는 ｢방위산업기술 보호법｣ 제2조제1호에 따른 방위산업기술을 부정한 방법으로 취득하는 행위
+라. ｢북한이탈주민의 보호 및 정착지원에 관한 법률 시행령｣ 제42조의2에 따른 보호대상자의 개인정보 유출 또는 신변을 위해(危害)할 우려가 있는 해킹
+마. ｢국민보호와 공공안전을 위한 테러방지법｣ 제2조제1호에 따른 테러 행위
+바. 국제범죄조직에 의한 사이버공격ㆍ위협 <개정 2026.5.1.>
+사. ｢형법｣ 중 내란(內亂)의 죄, 외환(外患)의 죄, ｢군형법｣ 중 반란의 죄, 암호 부정사용의 죄, ｢군사기밀 보호법｣ 에 규정된 죄, ｢국가보안법｣ 에 규정된 죄에 해당되는 행위
+아. 국가기밀에 속하는 문서ㆍ자재ㆍ시설 및 지역에 관한 정보를 유출하거나 그 운영을 방해하는 행위
+자. ｢전자정부법｣ 제56조제3항에 따른 보안조치 대상 정보통신망에서 전자문서를 위조ㆍ변조ㆍ훼손ㆍ절취하여 국가의 독립, 영토의 보전, 헌법과 법률의 기능, 헌법에 의하여 설치된 국가기관의 유지에 위해를 초래하는 행위
+차. ｢정보통신기반 보호법｣ 제3조에 따라 공공분야 실무위원회가 담당하는 주요정보통신기반시설 또는 같은 법 제7조제2항 각 호에 따른 주요 정보통신기반시설에 대한 같은 법 제12조에 따른 침해행위
+카. ｢국가자원안보특별법｣ 제20조제2항에 따른 공급기반시설 대상 사이버 보안 위협 <신설 2026.5.1.>
+
+42. “보안관제”라 함은 사이버공격ㆍ위협을 실시간으로 즉시 탐지 및 분석, 대응하는 일련의 활동을 말한다. <개정 2021.11.1., 2026.5.1.>
+43. “보안관제센터”라 함은 일정한 수준의 시설 및 장비와 이를 운영하기 위한 전문 또는 전담인력을 갖추고 보안관제업무를 수행하는 조직을 말한다.
+44. 삭제 <2026.5.1.>
+
+45. “부문보안관제센터”라 함은 ｢사이버안보 업무규정｣ 제14조제2항에 따라 설치ㆍ운영되는 보안관제센터 중에서 다음 각 목에 해당하는 기구를 말한다. <개정 2021.11.1.>
+가. 중앙행정기관의 장이 해당 기관 및 관할 하급기관의 정보통신망을 대상으로 운영하는 보안관제센터
+나. ｢책임운영기관의 설치ㆍ운영에 관한 법률｣ 제4조제1항에 따라 설치된 국가정보자원관리원(이하 “정보자원관리원”이라 한다)의 장이 국가기관ㆍ 지방자치단체의 공동 활용을 위하여 운영하는 정보통신망(이하 “국가 정보통신망”이라 한다) 및 정보자원관리원에 입주한 기관의 정보시스템을 대상으로 운영하는 보안관제센터
+다. 행정안전부장관이 지방자치단체의 정보통신망을 대상으로 운영하는 보안관제센터
+라. ｢전자정부법｣ 제54조제3항에 따라 행정안전부장관이 지정한 통합관리기관이 운영하는 보안관제센터 <신설 2021.11.1.> [시행일 : 2023.11.1.]
+마. 교육부장관이 시ㆍ도 교육청의 정보통신망을 대상으로 운영하는 보안 관제센터
+바. 한국인터넷진흥원이 운영하는 침해사고대응센터
+
+46. “단위보안관제센터”라 함은 ｢사이버안보 업무규정｣ 제14조제2항에 따라 설치ㆍ운영되는 보안관제센터 중에서 시ㆍ도, 시ㆍ도 교육청, 시ㆍ군ㆍ자치구, 교육지원청, 공공기관, 국ㆍ공립학교 및 군(軍)기관의 장이 해당 기관의 정보통신망을 대상으로 운영하는 보안관제센터를 말한다. <개정 2021.11.1.>
+47. “취약점”이라 함은 사이버공격ㆍ위협에 악용되어 관리자가 설정한 접근 권한外 정보를 열람ㆍ취득하게 하거나 보안기능을 회피 가능하게 하는 정보통신망ㆍ정보시스템의 결함을 말한다. <신설 2021.11.1.>
+48. “클라우드컴퓨팅(Cloud Computing)”이란 직접ㆍ공유된 정보통신기기, 정보통신설비, 소프트웨어 등 정보통신자원을 이용자의 요구나 수요변화에 따른 정보통신망을 통하여 신축적으로 이용할 수 있도록 하는 정보처리체계를 말한다. <신설 2023.1.31.>
+49. 삭제 <2026.5.1.>
+
+50. “인공지능(Artificial Intelligence)”이란「인공지능 발전과 신뢰기반 조성 등에 관한 기본법」제2조제1호에 따른 인공지능을 말한다. <신설 2026.5.1.>
+51. “인공지능시스템”이라 함은「인공지능 발전과 신뢰기반 조성 등에 관한 기본법」제2조제2호에 따른 인공지능시스템을 말한다. <신설 2026.5.1.>
+52. “우주시스템”이라 함은 우주탐사나 인공위성 운영 등 우주 환경에서 임무 수행을 위한 발사체, 지상국, 위성망, 위성본체, 탑재체, 통신장비 등 상호 작용하는 구성요소를 말한다. <신설 2026.5.1.>`,
+    understanding: '지침 전반의 해석 기준이 되는 핵심 용어와 등급 체계를 정의합니다.',
+    requirements: '기관 내 정책문서, 사업제안서, 보안대책서에서 지침 제2조의 용어 및 등급 명칭을 일관되게 사용해야 합니다.',
+    practice: '기존 내부망·업무망·인터넷망 중심 표현을 기밀·민감·공개등급 도메인 및 업무정보 기준으로 현행화합니다.',
+    evidence: '기관 용어·등급 매핑표, 내부 지침 개정안'
+  },
+  
+  '제3조': {
+    source: `제3조(적용범위) 이 지침은 각급기관의 사이버보안업무에 적용한다. 다만, 행정부 에 속하지 아니하는 국가기관의 경우 ｢국가정보원법｣ , ｢전자정부법｣ , ｢정보통신기반 보호법｣ , ｢공공기록물 관리에 관한 법률｣ 등 관계 법률에 따라 위임된 범위에 한한다. <개정 2021.11.1., 2026.5.1.>`,
+    understanding: '헌법기관·국회·법원 등 비행정부 기관은 법률 위임 범위 내에서 적용되며, 각급기관에는 원칙적으로 적용됩니다.',
+    requirements: '기관의 법적 지위(행정부/공공기관/비행정부)를 확인하여 적용 범위와 예외 조항을 구분해야 합니다.',
+    practice: '소속·산하기관 및 위탁기관 목록을 관리하고 지침 적용 대상을 명확히 고지합니다.',
+    evidence: '적용 대상 기관 현황표, 위탁·산하기관 관리대장'
+  },
+
+  '제4조': {
+    source: `제4조(책무) ① 각급기관의 장은 국가안보 및 국익과 관련된 정보(업무자료를 포함한다. 이하 같다)와 정보통신망을 보호하기 위하여 보안대책을 수립ㆍ 시행하여야 하며 사이버보안에 대한 책임을 진다. <개정 2026.5.1.>
+
+② 각급기관의 장은 소속 공무원등에 대한 근무성적 또는 성과 평가를 실시할 경우 사이버보안내규 준수여부 등을 반영할 수 있다. <개정 2026.5.1.>
+
+③ ｢국가정보원법｣ 제5조제1항에 따라 국가정보원장으로터 사이버보안 직무 수행과 관련하여 사실의 조회ㆍ확인, 자료의 제출 등 필요한 협조 또는 지원 요청을 받은 국가기관이나 그 밖의 관계 기관 또는 단체(다음 각 호의 민간단체를 포함한다)는 정당한 사유가 없으면 그 요청에 따라야 한다. <신설 2026.5.1.>
+1. 각급기관의 정보화사업을 수주하여 수행하는 용역업체
+2. 각급기관에 정보시스템, 정보보호시스템등을 공급하는 개발ㆍ제조업체 또는 공급업체
+3. 각급기관의 업무정보를 처리하기 위한 클라우드컴퓨팅서비스를 제공하 는 클라우드컴퓨팅서비스 제공자
+4. 각급기관에 전기통신 역무를 제공하는 전기통신사업자
+5. 각급기관에 정보통신서비스를 제공하는 정보통신서비스 제공자`,
+    understanding: '기관장의 최종 책임을 재확인하고, 2026년 개정에서 민간 사업자·CSP 등 외부 주체의 협조 의무를 명문화했습니다.',
+    requirements: '기관장 결재 기반 보안대책을 수립하고, 계약·협약서에 국정원 협조 및 자료제출 관련 사항을 반영해야 합니다.',
+    practice: '성과평가 연계 기준을 검토하고, 용역·클라우드 계약 시 협조 조항을 체크합니다.',
+    evidence: '기관장 승인 보안대책 문서, 계약서·협약서 특약 조항'
+  },
+  '제5조': {
+    source: `제5조(사이버보안담당관 운영) ① 각급기관의 장은 사이버보안업무를 효율적이 고 체계적으로 수행하기 위하여 사이버보안 전문지식을 보유한 적정인력을 확 보하여 사이버보안 전담조직을 구성ㆍ운영하여야 한다. <개정 2026.5.1.>
+
+② 각급기관의 장은 다음 각 호에 해당하는 업무를 전담할 사이버보안담당관 을 임명하여야 한다. 이 경우 ｢정보통신기반 보호법 시행령｣ 제9조제1항에 따 른 정보보호책임자, ｢정보통신망 이용촉진 및 정보보호 등에 관한 법률｣ 제45조의 2에 따른 정보보호 최고책임자, ｢개인정보 보호법｣ 제31조제2항에 따른 개인 정보 보호책임자(같은 법 제29조에 따른 안전성 확보조치를 수행하는 경우를 말한다)를 사이버보안담당관으로 겸임시킬 수 있다. <개정 2021.11.1., 2026.5.1.>
+1. 사이버보안 정책ㆍ계획의 수립ㆍ시행 및 사이버보안내규 제ㆍ개정
+2. 사이버보안 전담조직 관리, 전문인력 및 관련예산 확보
+3. 정보화사업 보안성 검토 및 보안적합성 검증 총괄
+4. 정보통신실, 정보통신망 현황자료 등에 관한 보안관리 총괄
+5. 소관 주요정보통신기반시설 보호
+6. 사이버공격ㆍ위협 대응훈련 및 사이버보안 실태 평가 총괄
+7. 보안관제, 사고대응 및 정보협력 업무 총괄
+8. 사이버보안교육 총괄 및 ‘사이버보안진단의 날’ 계획 수립ㆍ시행
+9. 해당 기관 및 관할 하급기관에 대한 사이버보안감사
+10. 관할 하급기관의 사이버보안업무 감독
+11. 부서 분임사이버보안담당관 업무 감독
+12. 그 밖에 사이버보안과 관련한 사항
+
+③ 각급기관의 장은 사이버보안담당관이 직무를 원활히 수행할 수 있도록 조 직, 인력(정보화업무 담당인력 대비 10% 이상) 및 예산(정보화 예산 대비 15% 이상)을 운영하여야 한다. <개정 2021.11.1., 2026.5.1.>
+
+④ 각급기관의 장은 사이버보안담당관이 직무를 효율적으로 수행할 수 있도록 각 부서의 공무원등 중에서 부서의 사이버보안업무를 수행할 수 있는 적정인력 을 분임사이버보안담당관으로 임명하여야 한다. 별도로 임명하지 아니할 경우 부서의 장을 분임사이버보안담당관으로 임명한 것으로 본다. <개정 2026.5.1.>
+
+⑤ 사이버보안담당관은 제2항 각 호에 해당하는 업무를 수행함에 있어 필요 한 경우 해당 업무의 일부를 부서 분임사이버보안담당관에게 위임할 수 있다. <개정 2026.5.1.>
+
+⑥ 사이버보안담당관과 분임사이버보안담당관의 업무에 관하여는 이 지침에 저촉 되지 아니하는 범위 내에서 각급기관의 장이 사이버보안내규로 정한다. <개정 2026.5.1.> [제목개정 2026.5.1.]`,
+    understanding: '사이버보안담당관(CISO/보안총괄)의 권한과 자원 기준(인력 10% 이상, 예산 15% 이상)을 명시합니다.',
+    requirements: '담당관 임명 공고, 전담조직 편성, 인력·예산 비율 관리 및 분임담당관 지정·위임 절차를 이행해야 합니다.',
+    practice: '연초 정보화예산·인력 편성 시 법정 비율 충족 여부를 사전 검증하고 부서별 분임담당관을 현행화합니다.',
+    evidence: '사이버보안담당관 임명장/공문, 인력·예산 산출내역서, 분임담당관 지정대장'
+  },
+  '제6조': {
+    source: `제6조(연도 추진계획 수립) ① 상급기관의 장은 매년 해당 기관 및 관할 하급 기관에 대한 ｢연도 사이버보안업무 추진계획｣ (｢국가사이버안전관리규정｣ 제9조 에 따른 사이버안전대책을 포함한다. 이하 같다)을 수립ㆍ시행하여야 한다. <개정 2026.5.1.>
+
+② 국가정보원장은 보안대책 수립 및 정보통신망 안전성 확인 등을 위하여 상급기관의 장에게 ｢연도 사이버보안업무 추진계획｣의 제출을 요청할 수 있다. <개정 2026.5.1.>
+③ 상급기관의 장은 사이버보안 정책 및 계획을 수립ㆍ시행함에 있어 다른 기관과 협의ㆍ조정할 필요가 있을 경우 국가정보원장에게 ｢사이버안보 업무규정｣ 제3조의2 제2항에 따른 조정을 요청할 수 있다. <개정 2026.5.1.>`,
+    understanding: '상급기관 중심의 연간 정책·사업 실행계획 수립 체계와 국정원 제출·조정 절차를 규정합니다.',
+    requirements: '연도 추진계획에 전년도 평가·감사 결과 및 신설 제도(N2SF, AI 등) 반영 사항을 포함해야 합니다.',
+    practice: '하급기관 의견을 취합해 연간 일정을 수립하고, 제출 요청 시 기한 내 보고합니다.',
+    evidence: '연도 사이버보안업무 추진계획서, 제출·조정 공문'
+  },
+  '제7조': {
+    source: `제7조(사이버보안 세부지침) ① 상급기관의 장은 ｢사이버안보 업무규정｣ 제8조에 따른 사이버보안 세부지침의 수립시에 관할 하급기관의 사이버보안 업무를 규정할 수 있으며, 이 범위내에서 하급기관은 세부지침을 별도로 수립하지 아니할 수 있다. <개정 2020.7.1., 2026.5.1.>
+
+② 제1항에 따라 사이버보안 세부지침을 제정할 경우 상급기관의 장은 국가정 보원장과 사전 협의하여야 하며 하급기관의 장은 관계 상급기관의 장과 사전 협의하여야 한다. 주요내용 개정시 협의가 필요하다고 판단하는 경우에도 같다. <개정 2020.7.1.>
+③ 삭제 <2026.5.1.> [제목개정 2026.5.1.]`,
+    understanding: '기본지침을 기관·분야 특성에 맞게 구체화하되, 임의 완화를 막기 위한 사전 협의 절차를 의무화합니다.',
+    requirements: '세부지침 제·개정 전 사전 협의 공문을 발송하고 협의 결과를 반영한 뒤 시행해야 합니다.',
+    practice: '기본지침 개정 시 내부 세부지침과의 충돌 여부를 선별해 협의 안건을 작성합니다.',
+    evidence: '사전 협의 요청 및 회신 공문, 세부지침 신·구조문대비표'
+  },
+  '제8조': {
+    source: `제8조(사이버보안감사 등) ① 각급기관의 장은 해당 기관 및 관할 하급기관의 사이버보안업무 및 활동을 조사ㆍ점검하기 위하여 연1회 이상 사이버보안감 사를 실시하여야 하며, 이를 위하여 필요한 경우 사이버보안담당관을 감사 또 는 감찰업무를 수행하는 부서에 배속하여 사이버보안감사를 수행하도록 할 수 있다. <개정 2026.5.1.>
+
+② 각급기관의 장이 해당 기관을 자체 감사하는 경우 이외 관할 하급기관에 대한 사이버보안감사의 대상 및 주관 기관은 다음 각 호와 같다. <개정 2026.5.1.>
+1. 산하 공공기관, 군(軍)기관 : 해당 중앙행정기관의 장 또는 지방자치단체의 장
+2. 시ㆍ도 : 행정안전부장관
+3. 시ㆍ군ㆍ자치구 : 행정안전부장관 또는 시ㆍ도 지사
+4. 시ㆍ도 교육청, 교육지원청, 국ㆍ공립학교 : 교육부장관 또는 시ㆍ도 교육감
+5. 특별법에 따라 설립된 법인(「지방문화원진흥법」에 따른 지방문화원 및 특 별법에 따라 설립된 조합ㆍ협회는 제외한다.): 법령 소관 중앙행정기관 <신설 2026.5.1.>
+
+③ 각급기관의 장은 제1항에 따른 사이버보안감사를 실시할 경우 제97조제1항 각 호의 사항을 활용할 수 있다. <개정 2020.7.1., 2026.5.1.>
+④ 각급기관의 장은 사이버보안감사를 효율적으로 수행하기 위하여 국가정보원장 에게 감사의 방향 및 중점사항, 감사관 지원 등 협조를 요청할 수 있다. <개정 2026.5.1.>
+⑤ 각급기관의 장은 사이버보안감사 담당자를 다음 각 호의 법규를 준용하여 우대하여야 한다. <개정 2026.5.1.>
+1. ｢공공감사에 관한 법률｣ 제18조에 따른 근무성적평정, 임용 등에서 우대
+2. ｢중앙행정기관 등의 자체감사 역량 강화에 관한 규정｣(국무총리훈령) 제 7조에 따른 전문역량 강화 및 제9조에 따른 근무성적평정ㆍ전보ㆍ수당 등에서 우대
+3. ｢자체감사활동의 지원 및 대행ㆍ위탁감사에 관한 규칙｣(감사원규칙) 제4조 제4호에 따른 근무여건 개선 및 사기제고
+4. ｢공기업ㆍ준정부기관 감사기준｣(재정경제부) 제16조에 따른 감사수당의 지급, 인사기준 별도 적용, 전보시 희망보직 우선 고려 <개정 2026.5.1.>
+5. 특별법에 따라 설립된 법인(「지방문화원진흥법」에 따른 지방문화원 및 특별법에 따라 설립된 조합ㆍ협회는 제외한다.): 법령 소관 중앙행정기관 <신설 2026.5.1.>
+
+⑥ 각급기관의 장은 사이버보안감사 이외 해당 기관 및 관할 하급기관의 사이버보안 업무에 필요한 경우 사이버보안 점검방문을 실시할 수 있으며, 점검방문의 대상, 주관기관 및 방식은 제2항부터 제4항까지를 준용한다. <개정 2026.5.1.>
+[제목개정 2026.5.1.]`,
+    understanding: '정기적 내부·상급기관 감사를 통해 이행력을 확보하고, 감사 인력의 전문성과 사기를 보호합니다.',
+    requirements: '연 1회 이상 감사를 실시하고 결과를 기록·관리하며, 감사 담당자 우대 규정을 검토해야 합니다.',
+    practice: '감사 체크리스트에 당해 연도 개정 조항(N2SF, 로그보관, 취약 SW 조치 등)을 반영합니다.',
+    evidence: '연간 감사계획서, 감사결과보고서, 시정조치 이행확인서'
+  },
+  '제9조': {
+    source: `제9조(사이버보안 교육) ① 각급기관의 장은 사이버보안에 대한 경각심을 제고 하기 위하여 사이버보안 교육계획을 수립하여 연1회 이상 모든 소속 공무원등을 대상으로 교육(온라인 교육을 포함한다)을 실시하여야 한다. <개정 2026.5.1.>
+
+② 제1항에 따라 모든 공무원등은 특별한 사유가 없는 한 연1회 이상 사이버보안교 육을 이수하여야 한다. <개정 2026.5.1.>
+
+③ 각급기관의 장은 제1항에 따라 사이버보안교육을 실시할 경우 해당 기관 의 실정에 맞는 교육자료를 작성 활용하여야 하며 필요한 경우 국가정보원장에게 자료 또는 강사 지원 등 협조를 요청할 수 있다. <개정 2026.5.1.>
+
+④ 각급기관의 장은 사이버보안담당관, 분임사이버보안담당관 및 사이버보안 담 당직원의 업무 전문성을 제고하고 소속 공무원등의 사이버보안 지식을 함양하기 위하여 전문기관의 교육 이수나 학술회의 참가 등을 장려하여야 한다. <개정 2026.5.1.> [제목개정 2026.5.1.]`,
+    understanding: '인적 보안 역량 강화를 위해 연 1회 의무교육과 담당자 전문교육을 병행하도록 규정합니다.',
+    requirements: '연간 교육계획을 수립하고 대상자별 이수 실적을 집계·관리해야 합니다.',
+    practice: '직군별(일반직원, 개발자, 관제·담당관) 맞춤형 교육과 해킹메일·위규 사례 교육을 편성합니다.',
+    evidence: '사이버보안 교육계획, 교육자료, 이수자 명부 및 통계'
+  },
+  '제10조': {
+    source: `제10조(사이버보안진단의 날) ① 각급기관의 장은 해당 기관의 실정에 맞게 매월 세 번째 수요일을 ‘사이버보안진단의 날’로 지정ㆍ시행하여야 한다. 다만, 부득이한 사유로 해당 일에 시행하지 못할 경우 같은 달 다른 날에 시행하여야 한다.
+
+② 부서 분임사이버보안담당관은 사이버보안담당관 총괄 하에 ‘사이버보안진단의 날’에 소속 부서의 정보통신망과 정보시스템의 보안취약 여부 확인 등 보안진 단을 실시하여야 한다. <개정 2026.5.1.>`,
+    understanding: '월례 자율진단 문화를 정착시켜 PC·단말·계정·공유폴더 등의 일상적 취약점을 조기에 제거합니다.',
+    requirements: '매월 세 번째 수요일에 진단을 실시하고 미조치 항목에 대한 보완 조치를 완료해야 합니다.',
+    practice: '진단 항목을 체크리스트화하여 당일 점검 및 익일 조치 확인 체계를 운영합니다.',
+    evidence: '월별 사이버보안진단의 날 점검표, 취약항목 조치 결과'
+  }
+};
+
+
+const ch02RichData = {
+  '제11조': {
+    source: `제11조(보안책임)
+
+① 각급기관에서 정보통신망 또는 정보시스템을 개발ㆍ구축ㆍ운용ㆍ유지보수하는 사업(「지능정보화 기본법」 제11조제1항에 따른 지능정보화계획에 따른 사업을 포함한다. 이하 “정보화사업”이라 한다)을 담당하는 정보화사업 담당관은 해당 정보화사업에 대한 보안관리를 수행하여야 한다. <개정 2021.11.1.>
+
+② 정보화사업을 추진하는 부서의 장은 정보화사업에 대한 보안관리 책임을 지고 관리ㆍ감독하여야 한다.
+
+③ 사이버보안담당관 및 보안담당관(「보안업무규정」 제43조에 따른 보안담당관을 말한다.)은 각종 정보화사업과 관련한 보안대책의 적절성을 평가하고 정보화사업 수행 전반에 대하여 보안대책의 이행 여부를 점검하여 필요한 경우 정보화사업을 추진하는 부서의 장에게 시정을 요구할 수 있다. <개정 2026.5.1.>`,
+    understanding: `사업담당관·추진부서장·보안담당관의 역할과 시정요구 권한을 규정합니다.`,
+    requirements: `사업별 담당관 지정, 보안대책 적절성 평가 및 이행점검 수행`,
+    practice: `사업 착수·중간·완료 단계별 보안점검 및 시정조치 반영`,
+    evidence: `보안대책 검토의견서, 이행점검 결과서, 시정조치 공문`
+  },
+  '제12조': {
+    source: `제12조(보안대책 수립)
+
+각급기관의 장은 정보통신망 또는 정보시스템을 구축ㆍ운용하기 위한 정보화사업계획을 수립할 경우 다음 각 호의 사항을 포함한 보안대책을 수립ㆍ시행하여야 한다. <개정 2020.7.1.>
+1. 보안관리체계(조직, 인원 등) 구축 등 관리적 보안대책
+2. 설치ㆍ운용 장소 보안관리 등 물리적 보안대책
+3. 정보통신망 또는 정보시스템의 구성요소별 기술적 보안대책
+4. 국가정보원장이 개발하거나 안전성을 확인한 암호자재, 검증필 암호모듈 및 정보보호시스템 도입ㆍ운용계획 <개정 2021.11.1.>
+5. 긴급사태 대비 및 재난복구계획
+6. 용역업체 작업장소에 대한 보안대책
+7. 온라인 개발 또는 온라인 유지보수가 필요하다고 판단할 경우 제28조의2 또는 제52조에 따른 보안대책 <개정 2020.7.1.>
+8. 누출금지정보 보안관리 방안`,
+    understanding: `정보화사업계획 수립 시 8대 영역의 보안대책을 의무 반영합니다.`,
+    requirements: `관리·물리·기술적 통제, 검증필 제품·암호모듈, 복구·작업장소·누출금지 대책 포함`,
+    practice: `사업계획서 내 보안대책 장절 체크리스트화 및 원격/온라인 개발 여부 명기`,
+    evidence: `정보화사업 보안대책서, 망구성도, 암호·보안제품 도입계획`
+  },
+  '제13조': {
+    source: `제13조(제안요청서 기재사항)
+
+① 각급기관의 장은 용역업체에 정보화사업을 발주하기 위하여 제안요청서, 과업지시서 등 계약상대방의 의무를 명시하는 서류를 작성할 경우 다음 각 호의 사항을 포함하여야 한다. <개정 2026.5.1.>
+1. 용역업체 작업장소에 대한 보안 요구사항
+2. 용역업체 인원 대상 자체 보안관리 방안 <신설 2026.5.1.>
+가. 비밀번호 관리 및 작업이력 점검
+나. 사업 수행과 관련한 보안교육
+다. 보안서약서 징구ㆍ존안
+라. 보안사고 발생 시 위규자 처리
+3. 온라인 개발 또는 온라인 유지보수가 필요하다고 판단할 경우 제28조의2 또는 제52조에 따른 보안 준수사항 <개정 2020.7.1., 2026.5.1.>
+4. 누출금지정보 목록 <개정 2026.5.1.>
+5. 용역업체가 누출금지정보를 제외한 소프트웨어 산출물을 제3자에게 제공하고자 할 경우 발주자의 승인 절차 <개정 2026.5.1.>
+
+② 제1항제4호에 따른 누출금지정보 목록을 작성할 경우 다음 각 호의 사항을 포함하여야 한다. <개정 2026.5.1.>
+1. 해당 기관의 정보시스템 내ㆍ외부 IP주소 현황
+2. 정보시스템 구성 현황 및 정보통신망 구성도
+3. 관리자 및 개별 사용자의 계정ㆍ비밀번호 등 정보시스템 접근권한 정보 <개정 2026.5.1.>
+4. 정보통신망 또는 정보시스템 취약점 분석ㆍ평가 결과물
+5. 정보화사업 용역 결과물 및 관련 프로그램 소스코드(외부에 유출될 경우 국가안보 및 국익에 피해가 우려되는 중요 용역사업에 해당)
+6. 암호자재 및 정보보호시스템 도입ㆍ운용 현황 <개정 2021.11.1., 2026.5.1.>
+7. 정보보호시스템 및 네트워크 장비 설정 정보
+8. 「공공기관의 정보공개에 관한 법률」 제9조제1항에 따라 비공개 대상 정보로 분류된 해당 기관의 내부문서
+9. 「개인정보 보호법」 제2조제1호에 따른 개인정보
+10. 「보안업무규정」 제4조에 따른 비밀 및 「보안업무규정 시행규칙」 제16조제3항에 따른 대외비 <개정 2020.7.1.>
+11. 그 밖에 해당 기관의 장이 공개가 불가하다고 판단한 자료`,
+    understanding: `발주 문서(RFP·과업지시서)에 인원보안·작업장소·누출금지정보·산출물 승인 기준을 명시합니다.`,
+    requirements: `제1항 의무사항 및 제2항 11개 누출금지정보 항목 누락 여부 확인`,
+    practice: `발주 전 보안담당관 RFP 사전검토 및 계약서·과업지시서 연계`,
+    evidence: `제안요청서(RFP), 과업지시서, 누출금지정보 목록`
+  },
+  '제14조': {
+    source: `제14조(검토 시기 및 절차)
+
+① 각급기관의 장은 정보화사업을 수행하고자 할 경우 정보화사업과 관련한 보안대책의 적절성을 평가하기 위하여 사업계획 단계(사업 공고 전)에서 보안성 검토 절차를 이행하여야 한다.
+
+② 각급기관의 장은 제1항에 따른 보안성 검토를 위하여 제15조제1항 및 제2항에 따른 보안성 검토기관의 장에게 검토를 의뢰하거나 자체적으로 실시하여야 한다. 하급기관의 장이 제15조제1항 각 호에 해당하는 정보화사업에 대하여 국가정보원장에게 보안성 검토를 의뢰하고자 할 경우 관계 상급기관의 장을 거쳐 의뢰하여야 한다.
+
+③ 보안성 검토는 서면 검토를 원칙으로 하며 보안성 검토기관의 장이 필요하다고 판단하는 경우 현장 확인을 병행 실시할 수 있다.`,
+    understanding: `사업 공고 전 보안성 검토를 완료하고, 하급기관은 상급기관 경유로 국정원에 의뢰합니다.`,
+    requirements: `검토기관(국정원/상급기관/자체) 구분 및 서면·현장 확인 대응`,
+    practice: `입찰공고 일정 전 보안성 검토 의뢰·회신 완료 게이트 운영`,
+    evidence: `보안성 검토 의뢰 공문, 상급기관 경유 문서, 검토 결과서`
+  },
+  '제15조': {
+    source: `제15조(검토기관)
+
+① 국가정보원장은 각급기관의 장이 추진하는 다음 각 호에 해당하는 정보화사업에 대하여 보안성 검토를 실시한다. 다만, 국가정보원장은 정보화사업의 규모ㆍ중요도 등을 고려하여 상급기관의 장에게 보안성 검토를 위임할 수 있다.
+1. 국가망 보안체계(N2SF) 정보서비스 모델 구축을 비롯한 N2SF 적용 사업 <개정 2026.5.1.>
+2. 국가정보원장이 개발하거나 안전성을 확인한 암호자재를 적용하는 정보통신망 또는 정보시스템 구축
+3. 외교ㆍ국방 등 국가안보상 중요한 정보통신망 또는 정보시스템 구축
+4. 100만 명 이상의 개인에 대한 「개인정보 보호법」상 민감정보 또는 고유식별정보를 처리하는 정보시스템 구축
+5. 주요정보통신기반시설로 지정이 필요한 정보통신기반시설 구축
+6. 제53조의2에 따른 제어시스템 도입 <개정 2020.7.1.>
+7. 재난관리ㆍ국민안전ㆍ치안유지ㆍ비상사태 대비 등 국가위기관리와 관련한 정보통신망 또는 정보시스템 구축
+8. 국가정보통신망 등 여러 기관이 공동으로 활용하기 위한 정보통신망 또는 정보시스템 구축
+9. 행정정보, 국가지리, 환경정보 등 국가 차원의 주요 데이터베이스 구축
+10. 정상회의, 국제회의 등 국제행사를 위한 정보통신망 또는 정보시스템 구축
+11. 삭제 <2026.5.1.>
+12. 삭제 <2026.5.1.>
+
+13. 통합데이터센터ㆍ보안관제센터 구축
+14. 제43조제1항제1호에 따른 무선랜의 구축 또는 제44조제1항에 따른 이동통신망ㆍ위성통신망(LTE, 5G, 6G 등)의 구축 및 이용 <개정 2021.11.1., 2026.5.1.>
+15. 제59조제4항에 따른 원격근무시스템 구축 <개정 2020.7.1.>
+16. 「전자정부법」 제54조의2 및 「클라우드컴퓨팅 발전 및 이용자 보호에 관한 법률」 제20조에 따라 클라우드컴퓨팅서비스 제공자의 클라우드컴퓨팅서비스(이하 “민간 클라우드컴퓨팅서비스”라 한다)를 이용하는 사업 <개정 2021.11.1.>
+17. 남북회담 및 협력사업 등을 위한 북한 지역 내 정보통신망 또는 정보시스템 구축
+18. 외국에 개설하는 사무소 운영을 위한 정보통신망 또는 정보시스템 구축
+19. 첨단정보통신기술을 활용하는 정보화사업으로서 국가정보원장이 해당 기술에 대하여 안전성 확인이 필요하다고 지정하는 사업
+20. 다른 기관의 정보통신망 또는 정보시스템과 연동하여 정보의 소통 또는 서비스를 제공하는 정보시스템 구축 <신설 2026.5.1.> [제15조제2항제4호에서 이동 <2020.7.1.>]
+21. 대규모 백업ㆍ재해복구센터 구축 <신설 2026.5.1.> [제15조제2항제9호에서 이동 <2020.7.1.>]
+22. 제52조제4항에 따라 국가재난 또는 위기상황 등에서의 온라인 유지보수 <신설 2026.5.1.>
+23. 인공지능을 활용하는 정보통신망 또는 정보시스템 구축 <신설 2026.5.1.>
+24. 우주시스템 관련 설계ㆍ개발, 운영ㆍ활용, 폐기 등 단계별 시스템을 구축하거나 도입하는 사업 <신설 2026.5.1.>
+
+② 상급기관의 장은 해당 기관 및 관할 하급기관의 장이 추진하는 다음 각 호에 해당하는 정보화사업에 대하여 보안성 검토를 실시한다. 다만, 하급기관의 장이 추진하는 제10호부터 제14호까지에 해당하는 정보화사업에 대한 보안성 검토는 사이버보안 세부지침에 따라 해당 하급기관의 장이 실시하도록 위임할 수 있다. <개정 2026.5.1.>
+1. 제1항 단서에 따라 국가정보원장으로부터 보안성 검토를 위임받은 사업
+2. 홈페이지 및 웹메일 등 웹 기반 정보시스템 구축
+3. 인터넷전화시스템 구축
+4. 삭제 <2026.5.1.>
+
+5. 제2조제10호에 따른 공개등급 도메인(제43조제1항제2호 또는 제3호에 따른 중계기 형태를 포함한다)의 구축 <개정 2021.11.1., 2026.5.1.>
+6. 삭제 <2026.5.1.>
+
+7. 주요정보통신기반시설 취약점 분석ㆍ평가, 사이버보안 컨설팅 등 용역사업
+8. 삭제 <2026.5.1.>
+9. 삭제 <2026.5.1.>
+
+10. 제45조제1항에 따른 영상회의시스템을 구축하는 경우 <개정 2021.11.1.>
+11. 제89조제3항에 따른 영상정보처리기기의 구축 <개정 2021.11.1., 2026.5.1.>
+12. 백업시스템 구축
+13. 대민(對民) 콜센터시스템 구축
+14. 기타 해당 기관의 장이 필요하다고 판단하는 정보통신망 또는 정보시스템 구축
+
+③ 상급기관의 장은 제2항에 따라 수행하는 하급기관 정보화사업 보안성 검토 대상 중에서 하급기관이 반복적으로 요청하는 유형에 대하여는 개별적 검토에 갈음하는 기준을 미리 작성ㆍ배포할 수 있으며, 하급기관의 장이 이를 준수하여 정보화사업계획을 수립하였을 경우 제2항에 따른 보안성 검토 절차를 이행한 것으로 본다. 다만, 상급기관의 장은 해당 정보화사업 현황을 파악하여 제19조에 따른 제출 시에 포함하여야 하며, 필요시 제18조제2항에 따른 현장점검을 실시한다. <신설 2021.11.1.>`,
+    understanding: `N2SF·AI·우주시스템·민간클라우드 등 국정원 검토 대상과 상급기관 검토·위임 대상을 구분합니다.`,
+    requirements: `사업 유형별 검토 주체 판별 및 상급기관 갈음기준·위임 여부 확인`,
+    practice: `사업 기획 초기 검토기관 매트릭스 점검 및 제19조 현황 집계 연계`,
+    evidence: `보안성 검토 대상 분류표, 위임/갈음기준 적용 기록`
+  },
+  '제16조': {
+    source: `제16조(검토 생략)
+
+① 각급기관의 장은 다음 각 호에 해당하는 정보화사업에 대하여는 보안성 검토 절차의 이행을 생략할 수 있다. 이 경우 각급기관의 장은 관련 매뉴얼ㆍ가이드라인 등을 준수하는 등 자체 보안대책을 수립ㆍ시행하여야 한다.
+1. 제15조제1항 및 제2항 각 호의 정보화사업에 해당하지 아니하는 단순 장비ㆍ물품 도입
+2. 제15조에 따른 보안성 검토를 거쳐 완료한 정보화사업에 대하여 정보통신망 구성을 변경하지 아니하는 범위 내에서 다음 각 목의 사항을 포함한 후속 운영ㆍ유지보수ㆍ컨설팅(단일 회선의 이중화는 본 호를 적용함에 있어 정보통신망 구성의 변경이 아닌 것으로 본다)
+가. 서버ㆍ스토리지ㆍ네트워크 장비 등 장비 노후화로 인한 단순 장비 교체
+나. 전화기ㆍ무전기ㆍCCTV 등 통신ㆍ영상기기의 노후화로 인한 단순 장비 교체
+다. 기존 운용하던 정보보호시스템을 동일한 보안기능을 보유한 다른 정보보호시스템으로 교체 <신설 2020.7.1.>
+라. 사업자 변경, 임대기한의 종료 등 단순 후속 운영을 위한 절차 <신설 2026.5.1.>
+3. 다년도에 걸쳐 계속되는 사업으로써 사업 착수 당시 보안성 검토를 완료한 후 사업 내용의 변동 없이 계속 추진하는 운영ㆍ유지사업
+4. PCㆍ프린터 및 상용소프트웨어 등 단순 제품 구매ㆍ교체ㆍ사용권한(라이선스) 기간 연장 또는 사용자 수 증감 <개정 2026.5.1.>
+
+② 각급기관의 장은 제1항제2호부터 제4호까지에 해당하는 정보화사업을 수행할 경우 기존 보안성 검토 결과를 준수하여야 한다.`,
+    understanding: `망 구성 변경 없는 단순 교체·유지보수·라이선스 연장 등은 검토를 생략하되 자체 보안대책을 수립합니다.`,
+    requirements: `생략 요건 충족 여부 및 기존 검토결과 준수·가이드라인 적용`,
+    practice: `검토 생략 시 사유서·자체 보안대책 기록 및 망 구성 변경 여부 확인`,
+    evidence: `검토 생략 판단서, 자체 보안대책서, 기존 검토결과서`
+  },
+  '제17조': {
+    source: `제17조(제출문서)
+
+각급기관의 장은 제14조제2항에 따라 보안성 검토를 의뢰할 경우 다음 각 호의 사항이 포함된 문서를 제출하여야 한다.
+1. 사업계획서(사업 목적 및 추진계획을 포함한다)
+2. 제안요청서
+3. 정보통신망 구성도(필요시 IP주소 체계를 추가한다)
+4. 자체 보안대책(N2SF, 클라우드 및 AI 관련 정보화사업은 해당 보안 가이드라인의 체크리스트ㆍ산출물 등을 포함한다) <개정 2026.5.1.>`,
+    understanding: `보안성 검토 의뢰 시 4대 필수 서류와 N2SF·클라우드·AI 체크리스트를 제출합니다.`,
+    requirements: `사업계획서·RFP·망구성도·자체보안대책 정합성 확보`,
+    practice: `제출 전 체크리스트·산출물 누락 여부 교차검증`,
+    evidence: `보안성 검토 제출 문서 일체(체크리스트·산출물 포함)`
+  },
+  '제18조': {
+    source: `제18조(검토결과 조치)
+
+① 각급기관의 장은 제15조에 따라 보안성 검토 결과를 통보받은 경우 검토 결과를 반영하여 보안대책을 보완하여야 한다.
+
+② 보안성 검토기관의 장은 제1항에 따른 보안성 검토 결과 반영 여부를 확인하기 위하여 현장점검을 실시할 수 있다.`,
+    understanding: `검토결과 반영·보완 의무 및 현장점검 수검 근거를 규정합니다.`,
+    requirements: `권고·조건부 사항 이행 및 현장점검 대비 증빙 유지`,
+    practice: `사업 착수·개통 전 조치사항 반영 여부 확인 및 기록`,
+    evidence: `보안성 검토 결과 반영표, 조치결과서, 현장점검 기록`
+  },
+  '제19조': {
+    source: `제19조(현황 제출)
+
+상급기관의 장은 전년도에 실시한 해당 기관 및 관할 하급기관의 정보화사업에 대한 보안성 검토 결과 현황을 매년 1.25까지 국가정보원장에게 제출하여야 한다. 다만, 국방부는 본부 및 소속기관에 한해 제출한다. <개정 2021.11.1.>`,
+    understanding: `상급기관은 전년도 보안성 검토 결과 현황을 매년 1월 25일까지 국정원에 제출합니다.`,
+    requirements: `관할 하급기관·갈음기준 적용 사업 포함 연간 집계 및 기한 준수`,
+    practice: `연초 취합 일정 운영 및 국방부 예외 범위 확인`,
+    evidence: `연간 보안성 검토 결과 현황 보고서 및 제출 공문`
+  },
+  '제19조의2': {
+    source: `제19조의2(보안기능시험)
+
+① 국가정보원장은 KOLAS 공인기관 또는 「과학기술분야 정부출연연구기관 등의 설립, 운영 및 육성에 관한 법률」에 근거하여 설립된 기관 중에서 보안기능이 있는 정보통신제품을 대상으로 다음 각 호의 어느 하나에 해당하는 시험(이하 “보안기능시험”이라 한다)을 수행할 수 있는 기관을 보안기능시험기관(이하 “보안기능시험기관”이라 한다)으로 지정하여 공지할 수 있다.
+1. 국가용 보안요구사항 만족 여부 시험
+2. 제1호를 제외한 시험기준 등의 만족 여부 시험
+
+② 국가정보원장은 제1항에 따른 보안기능시험을 검증하고 보안기능시험기관 관리ㆍ감독을 효율적으로 수행하기 위하여 검증기관을 지정할 수 있다. <신설 2026.5.1.> [종전 제2항은 제3항으로 이동 2026.5.1.]
+
+③ 국가정보원장은 각 호의 어느 하나에 해당하는 업무에 필요한 기준, 절차를 정하여 공지할 수 있다. <개정 2026.5.1.>
+1. 보안기능시험기관이 실시하는 보안기능시험
+2. 제1호에 따른 보안기능시험에 대한 검증기관의 검증
+[종전 제3항은 제4항으로 이동 2026.5.1.]
+
+④ 시험기관과 검증기관은 시험대상 정보통신제품이 제1항 각 호의 요건을 만족하는 경우에는 공동으로 ‘보안기능확인서’를 발급할 수 있다. <개정 2026.5.1.>
+[종전 제4항은 제5항으로 이동 2026.5.1.]
+
+⑤ 보안기능 확인서의 유효기간은 다음 각 호의 구분에 따른다. <개정 2026.5.1.>
+1. 제1항제1호의 경우: 발급일로부터 5년으로 하되 연장하지 아니한다.
+2. 제1항제2호의 경우: 발급일로부터 2년으로 하되 연장하거나 재발급되지 아니한다.`,
+    understanding: `보안기능시험·검증 체계와 공동 발급 보안기능확인서 유효기간(5년/2년)을 규정합니다.`,
+    requirements: `도입 제품 확인서의 시험유형 및 유효기간 만료 여부 확인`,
+    practice: `구매 전 확인서 발급기관·유효기간 대조`,
+    evidence: `보안기능확인서 사본, 유효기간 확인 기록`
+  },
+  '제20조': {
+    source: `제20조(정보통신제품 도입)
+
+① 각급기관의 장은 정보 및 정보통신망 등을 보호하기 위하여 보안기능이 있는 다음 각 호에 해당하는 정보통신제품을 도입할 수 있다. <개정 2021.11.1.>
+1. 제21조에 따른 안전성 검증필 제품목록에 등재되어 있는 제품
+2. 비밀이 아닌 업무자료의 암ㆍ복호화를 목적으로 한 경우 검증필 암호모듈 탑재 등 도입요건을 만족하는 제품 <개정 2026.5.1.> [제21조에서 이동 <2020.7.1.>]
+3. 제1호 및 제2호에 해당하지 않는 정보통신제품 중에서 국가정보원장이 별도로 공지하는 도입요건을 만족하는 제품
+4. 제품 유형의 특성상 보안기능의 비중이 미미하여, 각급기관의 장이 자유롭게 도입ㆍ운용이 가능한 ‘단순보안기능제품 유형’으로 국가정보원장이 공지한 제품 <신설 2021.11.1.>
+5. 제97조의3 제2항에 따라 취약 정보통신제품을 긴급 대체하기 위하여 도입하는 제품 <신설 2021.11.1.>
+
+② 제1항제3호에 해당하는 제품은 실제 적용ㆍ운용 이전에 제2장제5절에 따른 보안적합성검증을 받아야 한다.
+
+③ 제1항제5호에 해당하는 긴급대체제품을 도입한 기관의 장은 빠른 시일 내에 원(原) 제품과 동일 수준의 안전성 확인이 이루어질 수 있도록, 대체제품에 대하여 제1항제1호 또는 제2호에 따른 도입요건을 갖추도록 하거나 제3호 또는 제2장제5절에 따른 보안적합성검증 절차를 거치도록 하여야 하며, 필요시 국가정보원장에게 추가적인 검증을 요청할 수 있다. <신설 2021.11.1.> <개정 2026.5.1.>
+[전문개정 2020.7.1.]`,
+    understanding: `보안기능 보유 제품의 도입 경로(검증필 목록, 암호모듈, 검증대상, 단순보안기능, 긴급대체)를 정합니다.`,
+    requirements: `도입 경로별 사전검증·보안적합성검증 이행 및 긴급대체 후속 검증`,
+    practice: `계약 전 목록 등재 확인 및 긴급대체 제품 사후 검증 일정 관리`,
+    evidence: `검증필 제품 확인자료, 보안적합성검증 신청·결과서`
+  },
+  '제21조': {
+    source: `제21조(안전성 검증필 제품목록)
+
+① 국가정보원장은 다음 각 호의 어느 하나에 해당하는 정보통신제품을 안전성 검증필 제품목록에 등재하여 공지할 수 있다.
+1. 국가정보원장이 홈페이지 등을 통해 공지한 안전성 검증필 제품목록 등재 기본요건을 준수하는 제품 <개정 2026.5.1.> [제31조제2항에서 이동 <2020.7.1.>]
+2. 국가정보원장이 개발하고 안전성을 확인하여 기술이전한 정보통신제품
+
+② 안전성 검증필 제품목록에 등재되는 제품별 등재기간은 등재된 날로부터 다음 각 호의 날까지로 한다.
+1. 제1항제1호의 제품 중에서 보안기능확인서 또는 CC인증서를 발급받은 제품: 보안기능확인서 또는 CC인증서의 유효기간 만료일 <개정 2026.5.1.>
+2. 제1항제1호의 제품 중에서 성능평가서를 발급받은 제품: 성능평가서의 최초 발급일로부터 5년 <개정 2021.11.1.>
+3. 제1항제1호의 제품 중에서 제2장제5절에 따른 보안적합성검증을 받은 제품: 최초 등재된 날로부터 2년. 다만, 등재기간 중에 제품의 형상에 변경이 없음을 국가정보원장이 확인한 경우 1년씩 연장 <개정 2026.5.1.>
+4. 제1항제2호의 제품: 최초 등재된 날로부터 2년. 다만, 등재기간 중에 제품의 형상에 변경이 없음을 국가정보원장이 확인한 경우 1년씩 연장
+
+③ 안전성 검증필 제품목록에 등재되어 있는 제품이 정부정책ㆍ제도의 변화로 인하여 제1항에 따른 등재요건을 만족하지 못하게 된 경우에는 제4항제1호에도 불구하고 제2항에 따른 본래의 등재기간을 적용한다.
+
+④ 국가정보원장은 안전성 검증필 제품에서 다음 각 호의 어느 하나에 해당하는 사유가 발생한 때에는 그 사유가 없어질 때까지 제품목록에서 해당 제품의 등재를 중지하고 그 사유와 6개월 이상의 해소기한을 각급기관의 장에게 공지할 수 있다. <개정 2026.5.1.> [제31조제3항에서 이동 <2020.7.1.>]
+1. 제1항에 따른 요건에 더 이상 해당하지 않는 경우
+2. 국가정보원장이 홈페이지 등을 통해 공지한 안전성 검증필 제품목록 등재 기본요건에서 필요로 하는 서류의 효력이 중지되거나 취소된 경우 <개정 2021.11.1., 2026.5.1.>
+3. 다른 법령에서 정하고 있는 국내 수입ㆍ판매에 필요한 요건ㆍ절차상에 흠결이 있거나, 위계로서 흠결을 은닉하였다고 해당 행정절차의 주무관청이 판단한 경우 <개정 2021.11.1.>
+4. 제품이 안보 위해(危害) 공격을 행하거나 행할 우려가 있는 자와 경영상 또는 기술적 연계점이 있다고 국가정보원장이 판단한 경우 <개정 2026.5.1.>
+5. 제품 개발업체가 국가정보원장으로부터 제품에 취약점이 존재한다는 사실과 개선 또는 제거할 것을 요청받고도 요청받은 기간 내 조치를 취하지 않은 경우
+
+⑤ 국가정보원장은 제4항에 따른 제품 등재 중지의 사유가 해소된 경우에는 등재를 재개할 수 있다. 이 경우 등재기간은 본래의 기간 만료일까지로 한다.
+
+⑥ 제4항에 따라 공지한 등재 중지 사유가 해소기한까지 해소되지 않는 경우 국가정보원장은 해당 제품을 등재목록에서 삭제할 수 있다. <신설 2026.5.1.>
+
+⑦ 제6항에 따른 등재목록 삭제가 있을 경우, 검증기관은 해당 제품에 대한 보안기능확인서 발급을 취소할 수 있다. 이 경우 제19조의2제4항에 따라 시험기관과 공동으로 발급한 보안기능 확인서 발급이 취소된 것으로 본다. <신설 2026.5.1.> [본조신설 2020.7.1.] [종전 제21조는 제20조제1항제2호로 이동 <2020.7.1.>]`,
+    understanding: `검증필 목록 등재 기준·유효기간 및 중지·삭제·확인서 취소 절차를 규정합니다.`,
+    requirements: `등재 상태·중지·삭제 공지 모니터링 및 대체 대책 검토`,
+    practice: `도입·운영 중인 제품의 목록 등재 여부 정기 확인`,
+    evidence: `검증필 목록 조회 캡처, 중지·삭제 공지 대응 기록`
+  },
+  '제22조': {
+    source: `제22조(검증필 암호모듈 운용 및 관리)
+
+① 국가정보원장은 각급기관에 비밀이 아닌 업무자료 보호를 위해 검증필 암호모듈 등 안전한 암호기술을 활용토록 할 수 있다. <개정 2026.5.1.>
+
+② 각급기관의 장은 검증필 암호모듈을 활용함에 있어 검증 효력 유효기간 및 정지 여부 등을 확인하여야 한다. <개정 2026.5.1.>
+
+③ 국가정보원장은 검증필 암호모듈에서 다음 각 호의 어느 하나에 해당하는 사유가 발생한 때에는 그 사유를 공지하고 각급기관의 장에게 보안대책을 마련ㆍ시행토록 요청할 수 있다. <개정 2026.5.1.>
+1. 암호모듈의 명칭ㆍ소스코드(일부 또는 전부)ㆍ해시값이 무단 변경되어 제품의 동일성이 상실되었다고 국가정보원장이 판단한 경우
+2. 암호모듈이 안보 위해(危害) 공격을 행하거나 행할 우려가 있는 자와 경영상 또는 기술적 연계점이 있다고 국가정보원장이 판단한 경우 <개정 2026.5.1.>
+3. 암호모듈 개발업체가 국가정보원장으로부터 암호모듈에 취약점이 존재한다는 사실과 개선 또는 제거할 것을 통보받고도 요청받은 기간 내 조치를 취하지 않은 경우
+
+④ 삭제 <2026.5.1.>
+
+⑤ 국가정보원장은 제1항에 따른 검증필 암호모듈의 안전한 운용ㆍ관리를 위해 필요한 각종 매뉴얼ㆍ가이드라인 등을 각급기관의 장에게 배포할 수 있다. <신설 2021.11.1.>
+
+⑥ 국가정보원장은 검증필 암호모듈 등재 및 안전성 검증요건에 필요한 검증 기준 및 시험ㆍ검증 절차 등을 별도로 마련하여 공지할 수 있다. <신설 2021.11.1.> [전문개정 2020.7.1.] [제목개정 2021.11.1., 2026.5.1.]`,
+    understanding: `검증필 암호모듈의 효력·정지 여부 확인 및 이상 발생 시 보안대책 이행을 규정합니다.`,
+    requirements: `유효기간·동일성·연계성 공지 확인 및 가이드라인 준수`,
+    practice: `시스템 적용 전 암호모듈 검증번호·효력 검증 및 공지 반영`,
+    evidence: `암호모듈 관리대장, 효력 확인서, 보안대책 이행기록`
+  },
+  '제23조': {
+    source: `제23조(영상정보처리기기 도입)
+
+각급기관의 장은 제89조제1항에 따른 영상정보처리기기를 도입하고자 할 경우 제20조제1항제1호에 따른 제품을 도입하여야 한다. <개정 2020.7.1., 2026.5.1.> 
+[제목개정 2020.7.1.] [시행일: 2028.3.31.] 제23조`,
+    understanding: `영상정보처리기기 도입 시 안전성 검증필 제품 적용 의무(2028.3.31. 시행)를 정합니다.`,
+    requirements: `시행일 도래 전 구매계획·규격서에 검증필 요건 반영`,
+    practice: `중장기 CCTV/영상기기 도입 사업의 시행일 기준 사전 정비`,
+    evidence: `도입 규격서, 검증필 제품 확인서, 경과조치 검토서`
+  },
+  '제24조': {
+    source: `제24조(도입 현황 제출)
+
+상급기관의 장은 해당 기관 및 관할 하급기관이 도입한 제20조에 따른 정보통신제품에 대하여 국가정보원장이 홈페이지 등을 통해 공지한 정보통신제품 도입확인서(현황)와 국가정보원장이 제146조제2항의 방식으로 배포하는 제품 유형별 운용점검사항을 작성ㆍ존안하고, 제출이 필요한 경우 국가정보원장에게 제출하여야 한다. 다만, 교육현장 및 국방부 관할 하급기관에 관한 사항은 제외한다. <개정 2020.7.1., 2021.11.1., 2026.5.1.> [제38조에서 이동, 종전 제24조제1항ㆍ제3항ㆍ제4항ㆍ제5항은 제53조의2로 이동, 종전 제24조제2항은 제97조의2로 이동 <2020.7.1.>]`,
+    understanding: `도입확인서(현황) 및 제품 유형별 운용점검사항 작성·보관 및 제출 의무를 정합니다.`,
+    requirements: `관할 기관 도입 현황 취합·존안(교육현장·국방 하급기관 제외)`,
+    practice: `제품 도입 검수 시 도입확인서 작성 및 점검항목 반영`,
+    evidence: `정보통신제품 도입확인서(현황), 유형별 운용점검사항`
+  },
+  '제24조의2': {
+    source: `제24조의2(상용소프트웨어 도입)
+
+① 각급기관의 장은 「상용소프트웨어 제3자 단가계약 추가특수조건」(조달청 지침) 제2조제2호에 따른 제3자 단가계약으로 상용소프트웨어를 도입하고자 할 경우, 같은 지침 제10조제4항에 따른 판매 중지 여부를 확인하여야 한다. <개정 2026.5.1.>
+
+② 각급기관의 장은 상용소프트웨어 도입 시 다음 각 호의 사항을 계약사항에 포함하여야 한다. 다만, 조달청을 통한 구매에 이미 해당 사항이 반영된 경우에는 생략할 수 있다. <신설 2026.5.1.>
+1. SW 구매계약: 해당 제품에 보안취약점이 발견된 경우 제조사ㆍ판매사에 시정조치를 요구할 수 있다.
+2. 제조사와 최종사용자 간에 최종사용자 사용권 계약: 제조사는 최종사용자가 사용하는 제품의 보안취약점을 알게 될 경우 시정할 의무가 있다.
+3. ‘발주처-공급업체(판매자)-제조사’ 3자 간에 기술지원 확약서(또는 협약서): 해당 제품에 보안취약점이 발견된 경우 제조사ㆍ공급업체(판매자)에 기술지원을 요청할 수 있다. [본조신설 2020.7.1.]`,
+    understanding: `상용SW 도입 시 판매중지 확인 및 취약점 시정·기술지원 3자 계약요건을 규정합니다.`,
+    requirements: `조달청 단가계약 반영 여부 확인 및 미반영 시 계약특약 체결`,
+    practice: `SW 발주 전 판매중지 조회 및 3자 기술지원 확약서 징구`,
+    evidence: `판매중지 확인기록, EULA, 3자 기술지원 확약서`
+  },
+  '제24조의3': {
+    source: `제24조의3(클라우드컴퓨팅 도입 가능 목록)
+
+① 각급기관의 장이 도입ㆍ운영 또는 이용할 수 있는 클라우드컴퓨팅서비스는 다음 각 호의 모든 보안기준(이하 ‘국가클라우드컴퓨팅 보안기준’이라 한다)을 충족시키는 것을 말한다.
+1. 국내에 위치한 정보시스템(인증서버, 로그 및 백업서버 등)에 데이터가 저장ㆍ관리되고, 국내에 위치한 인력이 관리하는 서비스
+2. 다음 각 목의 요건을 충족하는 서비스
+가. 일반 이용자용 서비스와 데이터 및 프로세스 등의 간섭 없이 국가정보원 및 이용기관의 보안관제, 사고조사, 예방보안 활동 유지를 위한 제반 환경을 만족하도록 영역을 분리할 것
+나. 분리 방식: ‘시스템 중요도’에 따라 물리적 또는 논리적으로 구현
+다. ‘시스템 중요도’ 분류는 [별표 4]의 기준 준용
+3. 클라우드컴퓨팅서비스가 안보 위해 공격을 행하거나 행할 우려가 있는 자와 경영상 또는 기술적 연계점이 없을 것
+4. 그 밖에 「국가클라우드컴퓨팅 보안가이드라인」에 명시된 국가클라우드 보안기준 준수
+
+② 국가정보원장은 국가클라우드 보안기준을 준수하는 민간 클라우드컴퓨팅서비스를 「국가클라우드컴퓨팅 보안가이드라인」에 따라 클라우드컴퓨팅서비스 도입 가능 목록에 등재하여 공지할 수 있다.
+
+③ 국가정보원장은 클라우드컴퓨팅서비스 도입 가능 목록에 등재된 이후 정기적으로 보안기준 준수 여부를 확인할 수 있다.
+
+④ 국가정보원장은 클라우드 도입 가능 목록에 등재된 민간 클라우드컴퓨팅서비스 중에 다음 각 호의 어느 하나에 해당하는 사유가 발생한 때에는 그 사유가 없어질 때까지 클라우드컴퓨팅 도입 가능 목록 등재를 중지 또는 취소하고 그 사유를 각급기관의 장에게 공지할 수 있다.
+1. 국가클라우드 보안기준을 충족시키지 못하는 경우
+2. 거짓이나 그 밖의 부정한 방법으로 보안검증이 이루어진 경우
+3. 민간 클라우드컴퓨팅서비스의 제공자가 국가정보원장으로부터 민간 클라우드컴퓨팅서비스에 보안취약점이 존재한다는 사실과 개선 또는 제거할 것을 통보받고도 요청받은 기간 내 조치를 취하지 않을 경우 [본조신설 2026.5.1.]`,
+    understanding: `국가클라우드컴퓨팅 보안기준([별표 4] 중요도 분리·국내거주·연계성 배제) 및 목록 관리 기준입니다.`,
+    requirements: `보안기준 충족 및 목록 등재·중지·취소 여부 확인`,
+    practice: `CSP 선정 시 [별표 4] 중요도 산정 및 가이드라인 대조`,
+    evidence: `시스템 중요도 등급표, 목록 등재 확인서, 보안기준 점검표`
+  },
+  '제24조의4': {
+    source: `제24조의4(클라우드컴퓨팅 서비스의 도입ㆍ운영ㆍ이용)
+
+① 각급기관의 장은 민간 클라우드컴퓨팅서비스를 이용하고자 할 경우 제24조의3에 따라 클라우드컴퓨팅 도입 가능 목록에 등재된 민간 클라우드컴퓨팅서비스를 이용하여야 한다.
+
+② 각급기관의 장은 민간 클라우드컴퓨팅서비스 사업자와 계약 시 해킹사고 및 장애 대응, 재발 방지 등에 필요한 조치를 위해 국가정보원 및 이용기관의 보안관제 및 사고조사, 사이버공격 및 위협에 대한 예방 및 대응 활동 등에 적극 협조하도록 하는 내용을 계약사항에 명시하여야 한다.
+
+③ 교육현장에는 제1항 및 제2항을 적용하지 아니하며, 학교장 책임하에 민간 클라우드컴퓨팅서비스를 이용할 수 있다.[본조신설 2026.5.1.]`,
+    understanding: `도입 가능 목록 등재 CSP 이용 및 관제·조사 협조 계약 의무(교육현장 예외)를 규정합니다.`,
+    requirements: `목록 등재 여부 검증 및 계약서 협조조항 반영`,
+    practice: `CSP 계약 전 협조특약 포함 여부 확인 및 교육현장 예외 구분`,
+    evidence: `CSP 계약서(협조특약), 목록 등재 증빙`
+  },
+  '제25조': {
+    source: `제25조(계약특수조건)
+
+① 각급기관의 장은 「국가를 당사자로 하는 계약에 관한 법률 시행령」 제76조제2항제3호다목에 따른 정보통신망 또는 정보시스템 구축 및 유지보수 등의 계약을 체결하는 경우, 다음 각 호의 행위를 금지하는 계약특수조건을 계약서에 명시하여야 한다. <개정 2026.5.1.>
+1. 정보통신망 또는 정보시스템에 허가 없이 접속하거나 무단으로 정보를 수집할 수 있는 비인가 프로그램을 설치하는 행위
+2. 제1호의 행위에 악용될 수 있는 정보통신망 또는 정보시스템의 약점을 고의로 생성하거나 방치하는 행위
+
+② 각급기관의 장은 계약기간(하자보증기간을 포함한다) 내에 발생한 보안약점에 대하여 계약업체로 하여금 개선조치를 하도록 하여야 한다. <신설 2026.5.1.> [종전 제2항은 제3항으로 이동 <2026.5.1.>]
+
+③ 각급기관의 장은 필요한 경우 계약업체로부터 제1항과 관련한 행위가 없다는 대표자 명의의 확약서를 요구할 수 있다. <개정 2026.5.1.>`,
+    understanding: `비인가 프로그램·고의 약점 금지 특약 및 하자보증기간 포함 보안약점 개선 의무를 정합니다.`,
+    requirements: `계약서 특수조건 명시, 하자보증기간 약점 조치, 확약서 징구`,
+    practice: `구축·유지보수 계약 체결 시 표준특수조건 반영 및 검수 확인`,
+    evidence: `계약특수조건, 대표자 확약서, 보안약점 조치결과서`
+  },
+  '제26조': {
+    source: `제26조(용역업체 보안)
+
+① 각급기관의 장은 용역업체에 정보화사업을 발주할 경우 다음 각 호의 보안사항을 준수하도록 계약서에 명시하여야 한다.
+1. 제13조제1항 각 호에 따른 제안요청서에 포함된 사항
+2. 1의2. 제28조에 따른 원격지 개발, 제28조의2에 따른 원격지에서의 온라인 개발, 제52조에 따른 온라인 유지보수를 허용할 경우 보안 준수사항 <신설 2020.7.1.>
+3. 소프트웨어 개발보안에 필요한 사항
+4. 사업 참여인원의 보안 관련 준수사항과 위반할 경우 손해배상 책임에 관한 사항
+5. 사업기간 중 참여인원 임의 교체 금지 <개정 2026.5.1.>
+6. 정보통신망 구성도ㆍIP주소 현황 등 업체에 제공하는 자료는 자료 인계인수 대장을 비치하여 보안조치 후 인계ㆍ인수하고 무단 복사 및 외부 반출 금지
+7. 업체의 노트북ㆍ휴대용 저장매체 등 관련 장비는 반출ㆍ입 시마다 악성코드 감염 여부, 누출금지정보 무단 반출 여부 등 점검
+8. 사업 종료 시 업체의 노트북ㆍ휴대용 저장매체 등 관련 장비는 저장자료 복구가 불가하도록 완전 삭제
+9. 사업 종료 시 누출금지정보 전량 회수
+10. 그 밖에 해당 기관의 장이 보안관리가 필요하다고 판단하는 사항 또는 국가정보원장이 보안조치를 권고하는 사항
+
+② 각급기관의 장은 비밀 및 중요 용역사업을 수행할 경우 용역업체 참여인원이 다음 각 호에 해당되는 사실을 알게 된 경우 교체를 요구하여야 한다.
+1. 「국가공무원법」 제33조 각 호에 해당하는 사람 <개정 2020.7.1., 2026.5.1.>
+2. 「국가를 당사자로 하는 계약에 관한 법률」 제27조제1항 각 호의 행위를 한 사람
+
+③ 각급기관의 장은 다음 각 호에 따른 보안 준수사항의 이행 여부를 정기 또는 수시로 점검(불시점검을 포함한다)하고 미비점을 발견한 경우 용역업체로 하여금 시정조치하도록 하여야 한다. 이 경우 정보화사업 담당관이 점검한 후 그 결과를 사이버보안담당관에게 통보하여야 한다. <개정 2020.7.1., 2026.5.1.>
+1. 제1항에 따라 계약서에 명시된 보안 준수사항
+2. 제27조의2에 따른 발주기관 내 작업장소 보안 준수사항
+3. 제28조에 따른 원격지 개발 보안 및 제28조의2에 따른 원격지에서의 온라인 개발 시 보안 준수사항 <개정 2020.7.1.> [제28조제2항에서 이동 <2020.7.1.>]
+4. 제51조에 따른 정보시스템 유지보수 및 제52조에 따른 온라인 유지보수 시 보안 준수사항 <신설 2020.7.1.>
+
+④ 상급기관의 장은 해당 기관 및 관할 하급기관에 대하여 용역업체 보안관리 실태점검을 실시할 수 있으며, 필요한 경우 국가정보원장에게 지원을 요청할 수 있다. <신설 2020.7.1.> [종전 제4항은 제7항으로 이동 <2020.7.1.>]
+
+⑤ 각급기관의 장은 제3항 및 제4항에 따른 점검 결과, 용역업체 보안대책 준수가 미흡하고 시정조치가 어렵다고 판단할 경우 제28조에 따른 원격지 개발, 제28조의2에 따른 원격지에서의 온라인 개발 또는 제52조에 따른 온라인 유지보수 허가를 취소하거나 계약상 유보된 해지권리에 따라 계약을 해지할 수 있다. <개정 2020.7.1., 2026.5.1.> [제28조제3항에서 이동 <2020.7.1.>]
+
+⑥ 각급기관의 장은 제28조의2에 따른 원격지에서의 온라인 개발, 제52조에 따른 온라인 유지보수를 허용하고자 할 경우에는 용역업체의 온라인 접속을 통제하기 위한 온라인 용역 통제시스템을 구축ㆍ운영하여야 한다. <신설 2020.7.1.>
+
+⑦ 그 밖에 용역업체 보안과 관련한 사항은 국가정보원장이 배포한 「국가ㆍ공공기관 용역업체 보안관리 가이드라인」을 준수하여야 한다. [제4항에서 이동 <2020.7.1.>]`,
+    understanding: `계약 반영·인력 통제·장비 반출입·완전삭제·정기/불시점검·통제시스템 운영을 규정합니다.`,
+    requirements: `담당관 점검 후 보안담당관 통보, 미흡 시 허가취소·계약해지 및 가이드라인 준수`,
+    practice: `착수·수행·종료 단계별 점검표 운영 및 온라인 용역 통제시스템 연동`,
+    evidence: `자료 인계인수대장, 반출입 점검대장, 완전삭제 확인서, 점검결과 통보문`
+  },
+  '제27조': {
+    source: `제27조(소프트웨어 개발보안)
+
+각급기관의 장은 정보시스템을 개발할 경우 「전자정부법」 제45조제3항에 따라 규정된 「행정기관 및 공공기관 정보시스템 구축ㆍ운영지침」(행정안전부 고시) 제50조부터 제53조까지에 따라 보안약점이 발생하지 아니하도록 개발(이하 “소프트웨어 개발보안”이라 한다)하고 정보시스템 감리 등을 통해 보안약점을 진단하여야 한다. <개정 2020.7.1.>`,
+    understanding: `개발 단계 시큐어코딩 적용 및 감리 등을 통한 보안약점 진단을 의무화합니다.`,
+    requirements: `지침 제50~53조 준수, 취약점 진단 및 조치 후 사업 완료`,
+    practice: `설계·구현·감리 단계별 소스코드·웹취약점 진단 및 조치 이행 확인`,
+    evidence: `시큐어코딩 점검결과서, 감리보고서, 약점 조치확인서`
+  },
+  '제27조의2': {
+    source: `제27조의2(발주기관 내 작업장소 보안)
+
+① 각급기관의 장은 발주기관 내(기관장이 임차한 외부 사무실을 포함한다) 용역업체 작업장소를 설치할 경우 보안통제가 가능한 공간을 마련 운영하여야 한다.
+
+② 발주기관 내 용역업체 작업장소에 설치 운영하는 정보통신망은 발주기관의 정보통신망과 분리 구성하여야 한다. 다만, 용역업체가 사업 수행을 위하여 발주기관 정보시스템 이용이 불가피할 경우에는 필요한 정보시스템에 한해 지정된 단말기로부터의 제한적 접근을 허용하는 등 보안대책을 수립ㆍ시행하여야 하며, 이 경우 기밀등급 또는 민감등급 정보시스템에 대한 접근 허용에 관하여는 국가정보원장과 사전 협의하여야 한다. <개정 2026.5.1.>
+
+③ 작업장소 내 정보시스템은 용역사업 수행을 위해 필요한 경우 해당 정보화사업 담당관의 보안통제하에 인터넷에 연결할 수 있다. 다만, 제2항 단서에 따른 발주기관 정보시스템 접근용 단말기의 경우에는 인터넷 연결을 금지한다.
+
+④ 각급기관의 장은 용역업체가 발주기관 내 작업장소에서 개발작업을 수행하더라도 개발용 서버가 민간 클라우드컴퓨팅서비스를 이용하는 등으로 원격지에 위치할 경우 제28조에 따른 원격지 개발로 간주하고 제28조제1항에 따른 보안대책을 수립ㆍ시행하여야 한다. <개정 2020.7.1.> [제28조제4항에서 이동 <2020.7.1.>] [본조신설 2020.7.1.]`,
+    understanding: `기관 내 작업장소 망분리·접근단말 인터넷 차단·기밀/민감 접근 사전협의를 정합니다.`,
+    requirements: `원격지 서버 이용 시 제28조 준용 및 물리·네트워크 통제 유지`,
+    practice: `작업장소 개설 전 망분리·단말 인터넷 차단 확인 및 협의 공문 확보`,
+    evidence: `작업장소 배치도, 접근통제 대장, 국정원 협의 문서`
+  },
+  '제28조': {
+    source: `제28조(원격지 개발 보안)
+
+① 각급기관의 장은 「소프트웨어 진흥법」 제49조제3항 및 제4항, 「소프트웨어사업 계약 및 관리감독에 관한 지침」 제14조에 따라 용역업체가 발주기관 이외 장소(이하 “원격지”라 한다)에서 개발작업(유지보수는 제외한다)을 수행하고자 요청할 경우 제13조제1항제1호에 따른 용역업체 작업장소에 대한 보안 요구사항 등을 포함한 관리적ㆍ기술적 보안대책을 수립ㆍ시행하여야 한다. 이 경우 정보화사업 담당관은 보안대책을 수립한 후 사이버보안담당관의 승인을 받아야 한다. <개정 2021.11.1., 2026.5.1.>
+
+② 원격지 내 정보시스템은 개발작업을 위하여 필요한 경우 해당 정보화사업 담당관의 보안통제하에 인터넷에 연결할 수 있다. <신설 2020.7.1.> [종전 제28조제2항은 제26조제3항제3호로 이동 <2020.7.1.>]
+
+③ 삭제 [종전 제3항은 제26조제5항으로 이동 <2020.7.1.>]
+
+④ 삭제 [종전 제4항은 제27조의2제4항으로 이동 <2020.7.1.>]`,
+    understanding: `원격지 개발 보안대책 수립 및 사이버보안담당관 사전 승인을 의무화합니다.`,
+    requirements: `법령·지침 요건 반영 및 승인 후 착수·점검`,
+    practice: `원격지 개발 요청 시 보안대책서 결재·승인 및 현장/서면 점검`,
+    evidence: `원격지 개발 보안대책서, 사이버보안담당관 승인 문서`
+  },
+  '제28조의2': {
+    source: `제28조의2(원격지에서의 온라인 개발)
+
+제28조에 따른 원격지 개발 시 각급기관의 장이 필요하다고 판단하고 용역업체가 다음 각 호에 따른 보안대책에 서면으로 동의하는 경우에 한하여, 각급기관의 장은 용역업체에 원격지에서 인터넷을 통해 발주기관 정보시스템에 온라인 접속한 상태의 개발작업을 허용할 수 있다. <개정 2026.5.1.>
+1. 지정된 단말기에서만 접속 및 해당 단말기에 대한 접근인원 통제
+2. 지정 단말기는 다음 각 목의 어느 하나에 해당하는 경우에 접속을 허용하고 그 외의 접속은 차단 <개정 2026.5.1.>
+가. 제3호에 따른 온라인 용역 통제시스템
+나. 개발 수행에 불가피하고 신뢰성이 검증된 사전 보안대책이 마련된 인터넷 서비스
+3. 발주기관 내 온라인 용역 통제시스템을 경유하여 개발에 필요한 정보시스템에 접속하는 등 소통구간 보호ㆍ통제
+4. 접속 사실이 기록된 로그기록을 1년 이상 보관
+5. 계약 시행일로부터 종료 후 30일이 경과하는 날까지의 기간 중에 발주기관, 발주기관의 상급기관 및 국가정보원장의 정기 또는 수시 보안점검(불시점검을 포함한다) 수검
+6. 기타 국가정보원장이 배포한 「국가ㆍ공공기관 용역업체 보안관리 가이드라인」에서 제시된 온라인 개발에 관련된 보안대책의 준수 [본조신설 2020.7.1.]`,
+    understanding: `온라인 개발 시 서면동의·지정단말·통제시스템 경유·로그 1년 보관·종료 후 30일 점검을 규정합니다.`,
+    requirements: `접속경로 제한, 로그 장기보관 및 가이드라인 준수`,
+    practice: `온라인 개발 허용 전 서면동의서 징구 및 로그 백업 정책 확인`,
+    evidence: `서면동의서, 지정단말 목록, 접속로그(1년↑), 점검기록`
+  },
+  '제29조': {
+    source: `제29조(소프트웨어 산출물 제공)
+
+① 각급기관의 장은 용역업체가 「소프트웨어 진흥법」 제59조 및 「(계약예규) 용역계약 일반조건」(재정경제부 계약예규) 제56조에 따른 지식재산권을 행사하기 위하여 소프트웨어 산출물의 반출을 요청할 경우 제안요청서 또는 계약서에 명시된 누출금지정보에 해당하지 아니하면 제공하여야 한다. <개정 2021.11.1., 2026.5.1.>
+
+② 각급기관의 장은 제1항에 따라 소프트웨어 산출물을 용역업체에 제공할 경우 업체의 노트북ㆍ휴대용 저장매체 등 관련 장비에 저장되어 있는 누출금지정보를 완전 삭제하여야 하며 업체로부터 누출금지정보가 완전 삭제되었다는 대표자 명의의 확약서를 받아야 한다.
+
+③ 각급기관의 장은 용역업체가 소프트웨어 산출물을 제3자에게 제공하고자 할 경우 제공하기 이전에 승인을 받도록 하여야 한다.
+
+④ 그 밖에 소프트웨어 산출물 제공과 관련한 사항은 「소프트웨어사업 계약 및 관리감독에 관한 지침(과학기술정보통신부 고시)」 제32조를 준수하여야 한다. <개정 2021.11.1.>`,
+    understanding: `산출물 제공 전 누출금지정보 제외·완전삭제 확약·제3자 제공 사전승인을 정합니다.`,
+    requirements: `지식재산권 행사 범위 검토 및 지침 제32조 준수`,
+    practice: `반출 요청 시 누출금지정보 필터링 및 확약서 징구 후 인도`,
+    evidence: `산출물 반출 검토서, 완전삭제 확약서, 제3자 제공 승인서`
+  },
+  '제30조': {
+    source: `제30조(누출금지정보 유출 시 조치)
+
+① 각급기관의 장은 용역업체가 제안요청서 또는 계약서에 명시된 누출금지정보를 유출한 사실을 알게 된 경우 업체를 대상으로 계약위반에 따른 조치를 취하여야 한다. 이 경우 용역업체의 누출금지정보 유출 사실을 알게 된 정보화사업 담당관 또는 사업과 관계된 공무원 등은 즉시 사이버보안담당관을 거쳐 소속 기관의 장에게 보고하여야 한다. <개정 2026.5.1.>
+
+② 제1항에 따라 용역업체의 누출금지정보 유출 사실을 알게 되거나 보고를 받은 기관의 장은 그 사실을 관계 상급기관의 장 및 국가정보원장에게 통보하여야 하고 직접 또는 관계 상급기관의 장을 통하여 「국가를 당사자로 하는 계약에 관한 법률 시행령」 제76조 및 「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제92조에 따라 입찰참가자격 제한 등 관련 조치를 취하여야 한다.`,
+    understanding: `누출금지정보 유출 시 즉시 보고·통보 및 부정당업자 입찰참가자격 제한 조치를 규정합니다.`,
+    requirements: `계약위반 조치, 상급기관·국정원 통보 및 법령 기반 제재`,
+    practice: `사고 인지 즉시 보고체계 가동 및 계약·법무 부서 연계 제재`,
+    evidence: `유출 보고서, 통보 공문, 입찰참가자격 제한 조치 기록`
+  },
+  '제31조': {
+    source: `제31조(대상제품)
+
+각급기관의 장은 제20조제1항제3호에 따른 보안기능이 있는 정보통신제품을 도입하는 경우 실제 적용ㆍ운용 이전에 안전성을 확인하기 위하여 보안적합성검증을 받아야 한다. [전문개정 2020.7.1.] [종전 제2항은 제21조제1항제1호로 이동, 종전 제3항은 제21조제4항으로 이동 <2020.7.1.>]`,
+    understanding: `목록 미등재·별도요건 대상 보안기능 제품의 적용 전 보안적합성검증 의무를 정합니다.`,
+    requirements: `운용 전 검증 완료 게이트 적용`,
+    practice: `사업 일정표에 검증 소요기간 반영 및 미검증 투입 차단`,
+    evidence: `대상제품 검토서, 보안적합성검증 계획`
+  },
+  '제32조': {
+    source: `제32조(보안적합성검증 신청)
+
+각급기관의 장은 제31조에 따른 보안적합성검증을 받고자 할 경우 국가정보원장에게 검증을 신청할 수 있다. 다만 국방부는 자체 검증할 수 있다. [전문개정 2020.7.1., 2026.5.1.] [제목개정 2026.5.1.]`,
+    understanding: `보안적합성검증 신청 주체 및 국방부 자체검증 특례를 규정합니다.`,
+    requirements: `기관 소관에 따른 신청 경로 확인`,
+    practice: `검증 대상 확정 후 공문·시스템을 통해 신청`,
+    evidence: `보안적합성검증 신청서`
+  },
+  '제33조': {
+    source: `제33조(검증 신청 시 제출물)
+
+① 각급기관의 장은 제32조에 따라 보안적합성검증을 신청할 경우 국가정보원장에게 [별표 3] 보안적합성검증 신청 시 제출물에 해당하는 문서 등을 제출하여야 한다. <개정 2026.5.1.>
+
+② 제1항에 따라 검증을 신청한 기관의 장은 국가정보원장이 필요하다고 판단하여 추가자료를 요청할 경우 이를 제출하여야 한다. <개정 2026.5.1.>`,
+    understanding: `[별표 3] 제출물 제출 및 추가자료 보완 제출 의무를 정합니다.`,
+    requirements: `구성도·규격서·기능명세 등 제출물 완비 및 신속 보완`,
+    practice: `신청 전 [별표 3] 체크리스트 자가점검`,
+    evidence: `[별표 3] 제출물 일체, 추가자료 제출 공문`
+  },
+  '제34조': {
+    source: `제34조(안전성 시험)
+
+① 국가정보원장은 제33조에 따라 제출된 문서 내용의 적절성을 검토한 후 검증대상 제품에 대하여 보안기능 정상 동작 여부 등 안전성을 시험한다. 이 경우 국가정보원장은 시험에 필요한 사항을 검증 신청기관에 추가로 요청할 수 있다. 이때 검증 신청기관은 요청으로부터 10일(근무일수 기준) 이내에 관련 사항을 제출하여야 한다. <개정 2026.5.1.>
+
+② 국가정보원장은 제1항에 따른 안전성 시험 등 관련 업무를 국가보안기술연구소에 의뢰할 수 있다. <개정 2026.5.1.>
+
+③ 국가정보원장은 검증대상 제품의 제출 지연, 시험에 필요한 사항이 구비되지 않은 등의 사유로 시험을 진행할 수 없을 경우 검증 절차를 중단하거나 시험 신청을 취소할 수 있다. 이 경우 검증 신청기관의 장은 지연 사유를 해결한 후 재신청할 수 있다. <개정 2026.5.1.>
+
+④ 국가보안기술연구소는 제2항에 따라 의뢰받은 시험을 완료한 경우 그 결과를 국가정보원장에게 통보한다. <개정 2026.5.1.>`,
+    understanding: `안전성 시험 절차, 추가요청 10근무일 기한, 중단·취소 사유를 규정합니다.`,
+    requirements: `시험환경·시료 신속 제공 및 기한 내 대응`,
+    practice: `제조사·사업자 협조체계 사전 확보로 중단·취소 방지`,
+    evidence: `시험 협조자료, 추가제출 기록, 시험 진행 현황`
+  },
+  '제35조': {
+    source: `제35조(검증결과 통보 및 조치)
+
+① 국가정보원장은 제34조에 따른 시험 결과를 토대로 제품의 안전성을 종합 검토한 검증 결과를 검증 신청기관의 장에게 통보한다. <개정 2020.7.1., 2026.5.1.>
+
+② 제1항에 따라 검증 결과를 통보받은 기관의 장은 해당 조치를 실시하고 그 결과를 국가정보원장에게 통보하여야 한다. <개정 2020.7.1., 2026.5.1.>`,
+    understanding: `검증결과 수령 후 조건부·보완 조치 이행 및 결과 통보 의무를 정합니다.`,
+    requirements: `설정 강화·정책 반영 후 통보 기한 준수`,
+    practice: `개통 전 조치사항 반영 및 회신 공문 발송`,
+    evidence: `검증결과 통보서, 조치결과 통보 공문`
+  },
+  '제36조': {
+    source: `제36조(취약점 조치)
+
+① 각급기관의 장은 보안적합성검증이 완료된 제품에서 새로운 취약점이 발견된 경우 이를 제거 또는 보완하고 그 결과를 국가정보원장에게 통보하여야 한다. 다만, 국방부 관할 하급기관은 국방부장관에게 통보한다.
+
+② 국가정보원장은 보안적합성검증이 완료된 제품에서 새로운 취약점이 발견된 경우 해당 제품을 개발ㆍ유통하는 자 또는 도입ㆍ운용 중인 기관의 장에게 취약점의 제거 또는 보완 조치를 요청할 수 있다. <개정 2020.7.1., 2021.11.1.>
+
+③ 제2항에 따라 요청을 받은 기관의 장은 취약점의 제거 또는 보완 조치를 실시하고 그 결과를 국가정보원장에게 통보하여야 한다. 다만, 국방부 관할 하급기관은 국방부장관에게 통보한다.`,
+    understanding: `검증완료 제품 신규 취약점 발생 시 제거·보완 및 결과 통보를 규정합니다.`,
+    requirements: `패치·차단 조치 및 소관 기관 통보`,
+    practice: `보안권고 모니터링 및 긴급보완 절차 수행`,
+    evidence: `취약점 조치결과서, 통보 공문`
+  },
+  '제37조': {
+    source: `제37조(형상변경 및 용도변경 시 조치)
+
+각급기관의 장은 보안적합성검증이 완료된 제품의 보안기능 등 형상 변경이 필요하거나 도입 목적 이외 용도로 운용이 필요한 경우 국가정보원장과 협의하여 재검증 등 필요한 조치를 취하여야 한다. <개정 2020.7.1., 2026.5.1.>`,
+    understanding: `형상·용도 변경 시 사전 협의 및 재검증 의무를 규정합니다.`,
+    requirements: `임의 변경 금지 및 재검증 절차 이행`,
+    practice: `변경관리(CCB) 단계에 보안적합성 협의 게이트 포함`,
+    evidence: `형상·용도 변경 검토서, 재검증 협의/결과서`
+  },
+  '제38조': {
+    source: `제38조
+
+삭제 [종전 제38조는 제24조로 이동 <2020.7.1.>]`,
+    understanding: `종전 제38조(도입 현황 제출)는 제24조로 이동·삭제되었습니다.`,
+    requirements: `현행 기준 제24조 참조`,
+    practice: `내부 문서·양식 내 구 조문번호 정비`,
+    evidence: `조문 이동 매핑표`
+  },
+  '제39조': {
+    source: `제39조(이행 여부 확인)
+
+① 국가정보원장은 각급기관을 대상으로 보안적합성검증을 받은 제품의 운용 실태, 개선조치 이행 여부 등을 확인할 수 있다.
+
+② 국가정보원장은 제1항에 따라 이행 여부를 확인한 결과 미비점이 발견된 경우 해당 기관의 장에 시정조치를 요청할 수 있다. <개정 2020.7.1.>`,
+    understanding: `운용실태·개선조치 이행 확인 및 미비점 시정요청 근거를 규정합니다.`,
+    requirements: `설정·정책·로그 유지상태 상시 점검`,
+    practice: `정기 점검 시 검증조건 일치 여부 확인`,
+    evidence: `운용실태 점검표, 시정조치 이행확인서`
+  }
+};
+
+const ch03RichData = {
+  "제39조의2": {
+    "source": "① 각급기관의 장은 다음 각 호의 사항을 기준으로 해당 기관의 업무기능을 식별하고 분류하여야 한다.\n\n1. 「정부기능의 분류 및 관리에 관한 규정」(대통령훈령) 및 「정부기능분류시스템(BRM) 운영지침」(행정안전부예규)에 따라 행정안전부장관이 분류하는 ‘정부기능별 분류체계’ 및 ‘지방자치단체 기능분류체계’\n2. 「지방교육기능분류시스템 운영지침」(교육부예규)에 따른 지방교육기능분류체계\n3. 「공공기관의 데이터베이스 표준화 지침」(행정안전부고시)\n4. 기관 자체의 기능분류체계\n\n② 각급기관의 장은 제1항에 따라 분류된 업무기능별 취급되는 업무정보를 기밀등급·민감등급·공개등급으로 분류하여야 한다.\n\n③ 각급기관의 장은 제1항에 따른 업무기능을 분류함에 있어서는 해당 업무에서 취급하는 업무정보의 보안등급이 명확히 구별될 수 있을 정도로 가급적 소기능 수준까지 세분화하여야 한다.\n\n④ 제1항 및 제2항에도 불구하고 각급기관의 장은 업무정보의 등급을 분류하는 경우에 다음 각 호에 따라 그 등급을 상향 조정할 수 있다.\n\n1. 공개 또는 민감등급의 개별정보가 상위등급의 정보와 집합, 결합되거나 연계되는 경우\n2. 공개 또는 민감등급의 개별정보가 동일등급의 정보와 집합, 결합되거나 연계되어 중요도 내지 침해영향이 향상된 경우\n\n[본조신설 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제39조의3": {
+    "source": "① 각 업무정보는 해당 등급보다 같거나 높은 등급의 정보시스템 또는 도메인에서 처리되어야 한다. 다만, 「국가망보안체계 보안가이드라인」 내에 보안통제항목을 준수하는 경우 업무정보 등급보다 낮은 등급의 정보시스템 또는 도메인에서 처리할 수 있다.\n\n② 단일 정보시스템 또는 도메인 내에는 가급적 단일등급의 업무정보들이 처리되어야 한다. 이를 위해 단일 정보시스템 또는 도메인 내에서 서로 다른 등급의 업무정보의 혼용을 최소화하여야 한다.\n\n[본조신설 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제39조의4": {
+    "source": "단일한 도메인 내에서는 가급적 단일등급의 정보시스템이 위치하도록 하여야 한다. 이를 위해 단일한 도메인 내에서 서로 다른 등급의 정보시스템의 혼용을 최소화하여야 한다.\n\n[본조신설 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제39조의5": {
+    "source": "① 도메인(Domain), 정보시스템, 업무정보의 등급별 보안통제(이하 “국가망보안체계(N2SF, National Network Security Framework)”라 한다)에 관하여는 이 지침에서 별도로 정함이 없으면 국가정보원장이 배포한 「국가망보안체계 보안가이드라인」에 보안통제항목을 따른다.\n\n② 각급기관의 장은 제1항에 따른 국가망보안체계의 보안통제항목을 구현하기 위하여 서로 다른 등급의 도메인 또는 정보시스템 간 통신을 차단하거나 분리할 수 있다.\n\n③ 각급기관의 장은 제1항에 따른 국가망보안체계의 보안통제항목에 위배되지 않는 범위에서 공개등급 도메인·정보시스템을 외부 인터넷과 통신이 이루어지게 하거나, 공개등급 정보시스템을 외부 인터넷에 둘 수 있다.\n\n[본조신설 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제40조": {
+    "source": "삭제&#x20;",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제41조": {
+    "source": "① 각급기관의 장은 클라우드컴퓨팅을 자체 구축·운영하고자 할 경우(타 기관 등과 공동으로 구축·운영하는 경우를 포함한다.), 국가정보원장이 배포한 「국가 클라우드컴퓨팅 보안가이드라인」에 명시된 국가 클라우드 보안기준에 따라 보안대책을 수립·시행하여야 한다.&#x20;\n\n② 제24조의4에 따라 민간 클라우드컴퓨팅서비스를 이용하는 기관의 장은 클라우드컴퓨팅서비스 제공자에 의하여 누출금지정보가 유출된 경우 제30조에 따른 조치를 취하여야 한다.  [제5항에서 이동, 종전 제41조제2항은 제24조의4로 이동 ]\n\n③ 제24조의4제1항에 따른 민간 클라우드컴퓨팅서비스의 제공자는 해당 각급기관이 이용하는 클라우드 영역에 대해 정부기관에 준하는 보안관리 책임을 진다.  [제6항에서 이동, 종전 제41조제3항은 삭제 ]\n\n④ 교육현장에는 제1항을 적용하지 아니하며, 학교장 책임하에 자체 구축할 수 있다.  [제7항에서 이동, 종전 제41조제4항은 삭제 ]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제42조": {
+    "source": "① 각급기관의 장은 침입차단·탐지시스템, 스위치·라우터 등 기관 정보통신망 구성 또는 사이버보안 정책 전반에 영향을 미치는 보안·네트워크장비를 설치·운용하고자 할 경우 다음 각 호의 사항을 포함한 보안대책을 수립·시행하여야 한다.&#x20;\n\n1. 물리적으로 안전한 장소에 설치하여 비(非)인가자의 무단 접근 통제\n2. 콘솔에서 관리함을 원칙으로 하되, 다음 각 목의 경우 청사 내 지정 단말기로부터의 접속·관리 허용\n   가. 장비관리자의 접속\n   나. 제27조의2제2항 단서에 따른 발주기관 내 용역업체 작업장소에서의 접속\n3. 최초 설치할 경우 디폴트(default) 계정은 삭제하거나 변경 사용하고 장비 관리를 위한 관리자 계정을 별도로 생성·운영\n4. 불필요한 서비스 포트와 개별 사용자 계정은 차단 및 삭제\n5. 펌웨어 무결성과 컴퓨터 운영체제·소프트웨어의 취약점 및 버전 업데이트 여부를 정기적으로 점검하고 최신 버전으로 유지\n\n② 보안·네트워크장비 관리자는 로그기록을 1년 이상 유지하여야 하고 비(非)인가자의 접속 여부를 정기적으로 점검하여 그 결과를 사이버보안담당관에게 통보하여야 한다.&#x20;\n\n③ 보안·네트워크장비 관리자는 침입차단·탐지시스템의 침입차단·탐지규칙(rule)의 생성 근거를 유지하고 정기적으로 필요성 여부를 점검·갱신하여야 한다.&#x20;\n\n[제목개정 2020.7.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제43조": {
+    "source": "① 각급기관의 장은 기관 정보통신망 영역에서 다음 각 호의 상황에 따라 중계기(AP)를 구분하여 설치하는 방법으로 청사 내에 무선랜(WiFi)을 구축·운용할 수 있다.&#x20;\n\n1. 공개등급 및 민감등급 영역: 제74조제1항에 따라 해당 기관의 장이 지급한 단말기의 접속만을 허용하는 업무용 중계기(AP)\n2. 공개등급 영역: 제79조제1항 각 호에 따라 반입한 공무원 등의 개인 소유 이동통신단말기의 접속만을 허용하는 중계기(AP)\n3. 공개등급 영역상 별도 상용인터넷망: 외부인 전용(專用) 중계기(AP)\n\n② 각급기관의 장은 제1항에 따라 무선랜을 구축·운용하고자 할 경우 국가정보원장이 배포한 「국가망보안체계 보안가이드라인」을 준수하여 보안대책을 수립·시행하여야 한다.&#x20;\n\n③ 제2항에 따른 보안대책을 수립할 경우 제1항제1호 및 제2호에 따른 무선랜에 대하여는 다음 각 호의 사항을 포함하여야 한다.\n\n1. 네트워크 이름(SSID) 브로드캐스팅(broadcasting) 금지\n2. 추측이 어렵고 복잡한 네트워크 이름(SSID) 사용\n3. WPA2 이상(256비트 이상)의 암호체계를 사용하여 소통자료 암호화\n4. 비(非)인가 단말기의 무선랜 접속 차단 및 무선랜 이용 단말 식별기술을 적용하고, 관련 로그기록 유지\n5. IEEE 802.1X, AAA(Authentication Authorization Accounting) 등의 기술에 따라 상호인증을 수행하는 무선랜 인증제품 사용\n6. 무선침입방지시스템 설치 등 침입차단 대책\n7. 기관 내부에 해당하는 물리적 영역에서 사용하는 단말기가 해당 영역의 중계기(AP) 이외 중계기로의 접속을 차단하는 기술적 보안대책\n8. 그 밖에 무선랜 단말기·중계기(AP) 등 구성요소별 분실·탈취·훼손·오용·자료유출 등에 대비한 기술적·관리적·물리적 보안대책\n9. 기관의 공개등급 또는 민감등급 영역 중계기(AP)에 단말기를 접속하는 경우 공개등급 영역 중계기(AP)와 민감등급 영역 중계기(AP)에 혼용하여 접속되지 않도록 하는 기술적·관리적 보안대책\n\n④ 부서분임사이버보안담당관은 제2항 및 제3항에 따른 보안대책의 적절성을 수시로 점검·보완하여야 한다.&#x20;\n\n⑤ 교육현장에는 제1항부터 제3항까지를 적용하지 아니하며, 학교장 책임하에 무선랜을 구축·운용할 수 있다.&#x20;",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제44조": {
+    "source": "① 각급기관의 장은 이동통신망·위성통신망(LTE·5G·6G 등)을 이용하여 시스템을 구축하거나 기밀등급 또는 민감등급 업무자료를 소통하고자 할 경우 암호화 및 비인가 단말기의 이동통신망·위성통신망 접속 차단 등 기술적 보안대책을 수립·시행하여야 한다.&#x20;\n\n② 각급기관의 장은 제1항에 따라 이동통신망·위성통신망을 이용한 시스템을 구축·운용할 경우 해당 기관의 정보통신망과 혼용되지 않도록 하여야 한다.&#x20;\n\n③ 교육현장에는 제1항 및 제2항을 적용하지 아니하며, 학교장 책임하에 구축·운용할 수 있다.&#x20;\n\n[제목개정 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제45조": {
+    "source": "① 각급기관의 장은 영상회의시스템을 구축ㆍ운용하고자 할 경우 통신망(국가정보통신망ㆍ전용(專用)선ㆍ인터넷 등) 암호화 등 보안대책을 수립ㆍ시행하여야 한다.\n\n② 기타 영상회의시스템 보안과 관련한 사항은 국가정보원장이 배포한 ｢안전한 정보통신환경 구현을 위한 네트워크 구축 가이드라인｣을 준수하여야 한다.\n\n③ 각급기관의 장은 다음 각 호의 구분에 따라 상용 소프트웨어에 탑재된 영상회의 서비스를 이용할 수 있다. <신설 2020.7.1., 2021.11.1.>\n\n1. 민감등급 업무정보를 취급하거나 회의 내용이 민감등급 업무정보에 준하다고 판단할 경우: 영상ㆍ음성ㆍ업로드 데이터가 국내 서버로만 전송되는 상용 영상회의 소프트웨어(이하 “국내 영상회의 솔루션”이라 한다)를 활용. <개정 2026.5.1.>\n2. 공개등급 업무정보를 취급하거나, 회의 내용이 공개등급 업무정보에 준하다고 판단할 경우: 국내 영상회의 솔루션 또는 그 밖의 영상회의 소프트웨어를 활용 <개정 2026.5.1.>\n\n④ 전항 제1호에도 불구하고, 각급기관의 장은 다음 각 호의 어느 하나에 해당하는 등 정당한 사유가 있는 경우 국가정보원장과 협의하여 국내 영상회의 솔루션 外의 소프트웨어를 일시적 또는 정기적으로 활용할 수 있다. <신설 2021.11.1.>\n\n1. 안보ㆍ국익상 필요한 외국기관(외국軍을 포함한다)과의 영상회의 시에 상대방이 국내 영상회의 솔루션을 활용할 수 없거나, 상대방이 국내 영상회의 솔루션 外의 소프트웨어 활용을 제안할 경우\n2. 정책자문 등의 목적으로 민간인과 영상회의 시에 상대방이 국내 영상회의 솔루션을 활용할 수 없는 경우\n3. 국제기구 및 국제단체와의 상호협약 또는 합의에 따라 지정된 상용 영상회의 서비스를 활용해야 하는 경우 <신설 2026.5.1.>\n\n⑤ 기타 영상회의 보안과 관련한 사항은 국가정보원장이 배포한 ｢원격업무 통합보안매뉴얼｣을 준수하여야 한다. <신설 2020.7.1.>\n\n[제목개정 2020.7.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제46조": {
+    "source": "① 각급기관의 장(정부합동청사 등에 공통서비스를 제공하는 기관의 장을 포함한다. 이하 본 조에서 같다.)은 인터넷전화시스템을 구축ㆍ운용하거나 민간 인터넷전화 사업자망을 이용하고자 할 경우 다음 각 호의 사항을 포함한 보안대책을 수립ㆍ시행하여야 한다.\n\n1. 한국정보통신기술협회(TTA) verified ver.4 이상 보안규격으로 인증받은 행정기관용 인터넷전화시스템 설치ㆍ운용\n2. 인터넷전화기에 대한 장치 및 사용자 인증\n3. 제어신호 및 통화내용 등 데이터 암호화\n4. 인터넷전화망과 다른 정보통신망과의 분리\n5. 인터넷전화 전용(專用) 침입차단시스템 등 정보보호시스템 설치ㆍ운용\n6. 백업체제 구축\n\n② 각급기관의 장은 민간 인터넷전화 사업자망을 이용할 경우 해당 사업자로 하여금 서비스 제공 구간에 대한 보안대책을 수립하도록 하여야 한다.\n\n③ 외교ㆍ국방 등 국가안보 관련 기관의 장은 인터넷전화시스템을 구축ㆍ운용하고자 할 경우 국가정보원장이 별도로 정한 암호기술 규격을 준수하여야 한다.\n\n④ 기타 인터넷전화 보안과 관련한 사항은 국가정보원장이 배포한 ｢국가ㆍ공공기관 인터넷전화 보안 가이드라인｣을 준수하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제47조": {
+    "source": "① 각급기관의 장은 국가비상사태 및 대형 재해ㆍ재난의 발생, 사이버공격ㆍ위협 등으로부터 정보통신망과 정보시스템의 정상적인 운영을 보장하기 위하여 소속 공무원 등에 대한 인터넷 사용을 일부 제한할 수 있다. <개정 2026.5.1.>\n\n② 각급기관의 장은 공개등급 정보시스템 단말기의 효율적인 운영관리 및 악성코드 유입 차단을 위하여 게임ㆍ음란ㆍ도박 등 업무와 관련이 없는 인터넷 이용을 차단하여야 하며, 악성코드 유입 차단을 위하여 필요할 경우 제66조제4항에 따른 상용정보통신서비스의 접속을 제한할 수 있다. <개정 2020.7.1., 2026.5.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제48조": {
+    "source": "① 각급기관의 장은 재외공관과 비밀 등 중요자료를 소통하고자 할 경우 국가정보원장이 개발하거나 안전성을 확인한 암호자재를 사용하는 외교정보통신망을 사용하여야 한다.\n\n② 외교부장관은 외교정보통신망에 대하여 인터넷 등 다른 정보통신망 또는 현지고용원 PC와 연결을 차단하여야 한다.\n\n③ 재외공관의 장은 공개등급 정보시스템을 이용하여 기밀등급 또는 민감등급 업무정보를 작성ㆍ보관ㆍ소통하여서는 아니 된다. 다만, 불가피한 경우 국가정보원장이 안전성을 확인한 방법을 사용하여 한시적으로 작성ㆍ보관ㆍ소통할 수 있다. <개정 2020.7.1., 2026.5.1.>\n\n④ 재외공관의 장은 현지고용원이 외교정보통신망에서 운용하는 PC를 사용하게 하여서는 아니 된다. 다만, 공관의 업무수행을 위하여 불가피한 경우 외교부장관의 승인을 거쳐 제한된 범위 내에서 사용을 허가할 수 있다. 이 경우 외교부장관은 현지고용원의 인적사항 및 승인기록을 유지하여야 하며, 국가정보원장이 국가안전보장에 위해(危害) 요인이 있다고 판단하여 승인 취소를 요청할 경우 이를 취소하여야 한다.\n\n⑤ 외교부장관은 재외공관에서 운용하는 중요정보통신기기 및 시설을 보호하기 위하여 전자파 보안대책을 수립ㆍ시행하여야 한다.\n\n⑥ 외교부장관은 국가정보원장과 협의하여 재외공관의 정보통신망과 정보시스템 운용 전반에 대한 보안관리 실태를 정기적으로 점검ㆍ보완하여야 한다.\n\n⑦ 각급기관의 장은 재외공관에 직원을 파견하고자 할 경우 해당 직원에 대하여 파견 이전에 정보시스템 보안관리 방법 등 사이버보안 교육을 실시하여야 하며, 파견 후에는 사이버보안 업무에 대한 인계인수를 철저히 하여야 한다. <개정 2026.5.1.>\n\n⑧ 각급기관의 장은 주요 인사의 외국 방문 행사와 관련한 자료 및 장비 등을 수발하고자 할 경우 외교정보통신망 또는 외교행낭 등 안전한 수단을 이용하여야 하며 일반 국제전화ㆍ팩스ㆍ인터넷 등 보안성이 없는 정보통신수단을 이용하여서는 아니 된다. <개정 2020.7.1.>\n\n⑨ 재외공관의 장은 국가정보원장이 배포한 점검양식에 따라 연 1회 사이버보안 점검을 실시하여야 하고, 외교부장관은 그 점검 결과를 종합하여 매년 1.25까지 국가정보원장에게 통보하여야 한다. <개정 2026.5.1.>\n\n⑩ 기타 외교통신 보안과 관련한 세부사항은 국가정보원장이 제시하는 보안대책을 준수하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제48조의2": {
+    "source": "① 각급기관의 장은 다른 기관에 파견된 소속 공무원 등의 활용을 위하여 파견기관의 장과 협의하여 원(原) 소속기관의 정보통신망 전용(專用) 단말기를 파견기관에 설치ㆍ운영할 수 있다.\n\n② 각급기관의 장은 제1항에 따라 단말기를 설치할 경우 단말기와 기관 정보통신망 간 소통 내용을 보호하여야 한다.\n\n③ 제1항에 따라 각급기관의 기밀등급 또는 민감등급 업무정보를 처리하는 단말기는 이 지침을 적용함에 있어 각각 원(原) 소속기관의 해당 등급 정보시스템으로 본다. <개정 2026.5.1.>\n\n④ 제1항에 따라 각급기관의 공개등급 업무정보를 처리하는 단말기는 이 지침을 적용함에 있어 원(原) 소속기관의 해당 등급 정보시스템으로 본다. <개정 2026.5.1.>\n\n[본조신설 2020.7.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제49조": {
+    "source": "① 각급기관의 장은 외국에 사무소를 개설ㆍ운영할 경우 사이버보안담당관으로 하여금 해당 사무소의 정보통신망 및 정보시스템에 대한 보안관리 실태를 점검하고 취약요인을 개선하도록 하여야 한다. <개정 2026.5.1.>\n\n② 각급기관의 장은 제1항에 따른 보안관리 실태 점검을 위하여 필요한 경우 국가정보원장에게 중점 점검사항, 전문인력 지원 등 협조를 요청할 수 있다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제50조": {
+    "source": "① 각급기관의 장은 정보시스템(PCㆍ서버ㆍ네트워크 장비ㆍ정보통신기기 등을 포함한다)을 도입ㆍ운용할 경우 해당 정보시스템에 대하여 관리자 및 관리책임자를 지정ㆍ운영하여야 한다.\n\n② 정보시스템 관리자 및 관리책임자는 서버ㆍ네트워크 장비 등 부서가 공동으로 사용하는 정보시스템의 운용ㆍ관리에 대한 보안책임을 진다.\n\n③ 정보시스템 관리책임자는 정보시스템을 실제 운용하는 부서의 장이 되며, 관리책임자는 [서식 제4호]에 따른 정보시스템 관리대장을 수기 또는 전자적으로 작성ㆍ관리하여야 한다.\n\n④ 정보시스템 관리책임자는 해당 부서의 [서식 제4호]에 따른 정보시스템 관리대장에 정보시스템의 최종 변경 현황을 유지하여야 하며 사본 1부를 사이버보안담당관에게 제출하여야 한다. <개정 2026.5.1.>\n\n⑤ 사이버보안담당관은 정보시스템 운용과 관련하여 보안취약점을 발견하거나 보안대책 수립이 필요하다고 판단하는 경우 개별 사용자, 정보시스템 관리자 및 관리책임자에게 개선조치를 요구할 수 있으며, 조치가 완료될 때까지 정보시스템의 운용을 일시 제한할 수 있다. <개정 2026.5.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제51조": {
+    "source": "① 각급기관의 장은 정보시스템의 유지보수와 관련한 절차, 주기, 문서화 등과 관련한 사항을 자체 내규(또는 지침 등)에 포함하여야 한다. 정보시스템의 유지보수 절차 및 문서화를 수립할 경우 고려사항은 다음 각 호와 같다.\n\n1. 유지보수 인원에 대한 보안서약서 집행, 보안교육 등을 포함한 유지보수 인가절차를 마련하고 인가된 인원만 유지보수에 참여\n2. 결함이 의심되거나 발생한 결함, 예방 및 유지보수에 대한 기록 유지\n3. 유지보수를 위하여 정보시스템을 원래 설치 장소에서 다른 장소로 이동할 경우 통제수단 마련\n4. 유지보수 일시 및 담당자 인적사항, 출입통제 조치사항, 작업 수행 내용 등 기록 유지\n\n② 정보시스템 관리자는 용역업체 등이 유지보수와 관련한 장비ㆍ도구 등을 제27조의2제1항에 따른 발주기관 내 용역업체 작업장소로 반출ㆍ입할 경우 악성코드 감염 여부 및 자료 무단 반출 여부 확인 등 보안조치를 실시하고 그 결과를 분임 사이버보안담당관에게 제출하여야 한다. <개정 2020.7.1., 2026.5.1.>\n\n③ 정보시스템 관리자는 직접 또는 용역업체를 활용하여 정보시스템을 유지보수할 경우 콘솔 또는 지정된 단말기로부터의 접속만을 허용하여야 한다. <개정 2020.7.1.>\n\n④ 각급기관의 장은 소관 정보시스템에 대하여 중요도ㆍ가용성 등에 따라 등급을 분류하고 해당 등급에 맞게 정보보존 및 관리, 장애관리, 보안관리 등을 수행하여야 한다. [제5항에서 이동, 종전 제4항은 삭제 <2020.7.1.>]\n\n⑤ 삭제 [종전 제5항은 제4항으로 이동 <2020.7.1.>]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제52조": {
+    "source": "① 제51조제3항에 따른 지정된 단말기를 통해 유지보수를 함에 있어 각급기관의 장이 필요하다고 판단하고 용역업체가 다음 각 호에 따른 보안대책에 서면으로 동의하는 경우에 한하여, 각급기관의 장은 용역업체에게 민감등급 정보시스템을 포함한 소관 정보시스템(제42조제1항에 따른 보안ㆍ네트워크 장비는 제외한다)에 대하여 인터넷을 통한 온라인 유지보수를 허용할 수 있다. <개정 2021.11.1., 2026.5.1.>\n\n1. 지정된 장소에 설치된 지정된 단말기에서만 접속 및 다중인증 등을 통한 해당 단말기 대상 접근 인원 통제 <개정 2026.5.1.>\n2. 지정 단말기는 제3호에 따른 온라인 용역 통제시스템 접속 전용(專用)으로 운용하고 다른 목적의 인터넷 접속은 차단\n3. 발주기관 내 온라인 용역 통제시스템을 경유하여 유지보수 대상 정보시스템에 접속하는 등 소통 구간 보호ㆍ통제\n4. 접속 사실이 기록된 로그기록을 1년 이상 보관\n5. 유지보수 계약 시행일로부터 종료 후 30일이 경과하는 날까지의 기간 중에 발주기관, 발주기관의 상급기관 및 국가정보원장의 정기 또는 수시 보안 점검(불시 점검을 포함한다) 수검\n6. 기타 국가정보원장이 배포한 ｢국가ㆍ공공기관 용역업체 보안관리 가이드라인｣에서 제시된 온라인 유지보수에 관련된 보안대책의 준수\n\n② 전항 제2호 및 제3호에도 불구하고 온라인 용역 통제시스템이 구축되지 않은 각급기관의 장은 온라인 유지보수를 즉시 실시하지 않고서는 기관 업무 수행에 현저한 저해가 있다고 예상되는 경우에는 공개등급 정보시스템(인터넷망 정보시스템을 포함한다)에 한하여 직접 접속하는 온라인 유지보수를 일시적으로 허용할 수 있다. <신설 2021.11.1.> <개정 2026.5.1.>\n\n③ 기타 정보시스템 온라인 유지보수 보안과 관련한 사항은 제26조(용역업체 보안)를 준용한다.\n\n④ 제1항에도 불구하고 「재난 및 안전관리 기본법」 및 「감염병의 예방 및 관리에 관한 법률」 등에 따른 국가재난 또는 위기상황에 해당하는 경우 각급기관의 장은 국가정보원장의 보안성 검토를 통해 국가정보원장과 협의하여 유지보수를 허용할 수 있다. <신설 2026.5.1.>\n\n[전문개정 2020.7.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제52조의2": {
+    "source": "제76조의2에 따라 구축ㆍ운영하는 통합인증체계는 국가정보원장이 안전성을 검증한 제품을 도입하거나, 다음 각 호의 기술적 보안요건을 준수해야 한다.\n\n1. SAML, OAuth, OIDC 등 국제적으로 검증된 인증ㆍ권한부여 표준 사용\n2. 인증토큰 및 사용자 정보 전송 시에는 TLS 1.2 이상의 암호화 통신 구간을 형성\n3. 인증 세션의 유효기간을 설정하고, 일정 시간 활동이 없는 경우 세션 자동 종료(Timeout)\n4. 인증서버와 연계시스템 간 상호 신뢰 검증 및 세션 무결성 확보\n5. 인증ㆍ접근 이력에 대한 상시 모니터링을 통해 이상행위를 탐지하고, 수준에 따라 경고ㆍ추가인증ㆍ접근제한ㆍ차단 등 단계적 대응\n6. 인증ㆍ접근 이력(로그인 성공ㆍ실패 여부, 접속 IP, 시간 등을 포함)에 대한 로그는 1년 이상 보관\n\n[본조신설 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제53조": {
+    "source": "① 각급기관의 장은 서버를 도입ㆍ운용하고자 할 경우 사이버공격ㆍ위협으로 인한 자료 절취 및 위ㆍ변조 등에 대비하여 다음 각 호의 사항을 포함한 보안대책을 수립ㆍ시행하여야 한다. <개정 2026.5.1.>\n\n1. 서버 내 저장자료에 대하여 업무별ㆍ자료별 중요도에 따라 개별 사용자의 접근권한 차등 부여\n2. 개별 사용자별 자료 접근 범위를 서버에 등록하여 인가 여부를 식별하도록 하고 인가된 범위 이외 자료 접근 통제\n3. 서버 운용에 필요한 서비스 포트 이외 불필요한 서비스 포트 제거 및 관리자용 서비스와 개별 사용자용 서비스 분리ㆍ운용\n4. 관리자용 서비스 접속 시 특정 IP 주소가 부여된 관리용 단말기 지정ㆍ운용\n5. 서버 설정정보 및 저장자료에 대한 정기적 백업 실시\n6. 데이터베이스에 대하여는 개별 사용자의 직접 접속 차단, 개인정보 등 중요정보 암호화 등 데이터베이스별 보안조치 실시\n7. 컴퓨터 운영체제ㆍ소프트웨어의 취약점 및 버전 업데이트 여부를 정기적으로 점검하고 최신 버전으로 유지 <신설 2026.5.1.>\n\n② 서버 관리자는 제1항에 따른 보안대책의 적절성을 수시 확인하여야 하며 연 1회 이상 서버 설정정보와 저장자료의 절취 및 위ㆍ변조 가능성 등 보안 취약점을 점검ㆍ보완하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제53조의2": {
+    "source": "① 각급기관의 장은 공항ㆍ항만ㆍ전력ㆍ가스ㆍ운송설비 등을 중앙에서 감시ㆍ제어하기 위한 정보시스템(이하 “제어시스템”이라 한다)을 구축ㆍ운용하고자 할 경우 최신 백신소프트웨어 설치, 응용프로그램 보안패치 및 침해사고 대응방안 등 보안대책을 수립ㆍ시행하고 정기적으로 취약점을 점검ㆍ제거하여야 한다. 다만, 백신소프트웨어 등 보안소프트웨어를 설치함으로써 제어시스템의 정상 운영에 차질을 초래할 경우 국가정보원장과 협의하여 설치하지 아니할 수 있다.\n\n② 각급기관의 장은 교통ㆍ에너지ㆍ원전 등 국가안보상 중요한 제어시스템을 운용할 경우 공개등급 정보시스템 및 일반 사무 목적의 기밀등급ㆍ민감등급 정보시스템으로부터 접속할 수 없도록 분리ㆍ구축하여야 한다. <개정 2026.5.1.>\n\n③ 각급기관의 장은 제2항에도 불구하고 제어시스템을 공개등급 정보시스템과의 통신을 허용할 필요가 있는 경우 상이한 등급의 도메인 간 검증된 방식으로 데이터를 안전하게 전송하고 정보 흐름을 통제하는 보안기술인 Cross Domain Solution(이하 “CDS”라 한다)을 활용한 일방향 통신 통제 등 안전한 연동 수단을 설치ㆍ운용하여야 하며, 국민의 생명 구조 등 국민 안전에 불가피한 경우에는 국가정보원장과 협의하여 CDS를 활용한 양방향 통신을 구현할 수 있다. <개정 2021.11.1., 2026.5.1.>\n\n④ 기타 제어시스템 보안과 관련한 사항은 국가정보원장이 배포한 ｢국가ㆍ공공기관 제어시스템 보안 가이드라인｣ 등을 준수하여야 한다. <개정 2026.5.1.>\n\n[전문개정 2020.7.1.]\n\n[제24조제1항ㆍ제3항ㆍ제4항ㆍ제5항에서 이동 <2020.7.1.>]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제54조": {
+    "source": "① 각급기관의 장은 외부인에게 공개할 목적으로 웹서버 등 공개서버를 구축ㆍ운용하고자 할 경우 공개등급 도메인에 설치하여야 한다. <개정 2026.5.1.>\n\n② 각급기관의 장은 비(非)인가자의 공개서버 저장자료 절취 및 위ㆍ변조, 분산서비스거부(DDoS) 공격 등에 대비하여 침입차단ㆍ탐지시스템 및 DDoS 대응장비 설치 등 보안대책을 수립ㆍ시행하여야 한다.\n\n③ 공개서버 관리자는 비(非)인가자의 공개서버 내 비공개 정보에 대한 무단 접근을 방지하기 위하여 서버에 접근할 수 있는 개별 사용자를 제한하고 불필요한 계정은 삭제하여야 한다.\n\n④ 공개서버 관리자는 공개서버 서비스에 필요한 프로그램을 개발ㆍ시험하기 위하여 사용한 도구(컴파일러 등) 및 서비스와 관계가 없는 산출물은 개발 완료 후 삭제하여야 한다.\n\n⑤ 기타 공개서버 보안과 관련한 사항은 제53조(서버 보안)를 준용한다.\n\n⑥ 각급기관의 장은 공공웹사이트를 구축ㆍ운영하는 경우, 이용자의 접속 단말에 플러그인 소프트웨어 설치를 강제하거나 유도하는 방식을 최소화하여야 한다. <신설 2026.5.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제55조": {
+    "source": "① 각급기관의 장은 정보시스템의 효율적인 통제ㆍ관리 및 사고 발생 시 추적 등을 위하여 로그기록을 유지ㆍ관리하여야 한다.\n\n② 제1항에 따른 로그기록에는 다음 각 호의 사항이 포함되어야 한다.\n\n1. 접속자, 정보시스템ㆍ응용프로그램 등 접속 대상\n2. 로그온ㆍ오프, 자료의 열람ㆍ출력 등 작업 종류 및 시간\n3. 접속 성공ㆍ실패 등 작업 결과\n4. 전자우편 사용 등 외부 발송 정보 등\n\n③ 정보시스템 관리자는 로그기록을 생성하는 정보시스템의 경우 시간 동기화 프로토콜(NTP) 적용 등을 통해 정확한 기록을 유지하여야 한다.\n\n④ 정보시스템 관리자는 로그기록을 정기적으로 점검하고 점검 결과 비(非)인가자의 접속 시도, 자료의 위ㆍ변조 및 삭제 등의 의심스러운 정황이나 위반한 사실을 발견한 경우 즉시 사이버보안담당관에게 통보하여야 한다.\n\n⑤ 정보시스템 관리자는 로그기록을 1년 이상 보관하여야 하며 로그기록의 위ㆍ변조 및 외부 유출 방지 대책을 수립ㆍ시행하여야 한다.\n\n⑥ 정보시스템 관리자는 제5항에 따라 보관되는 로그기록의 유출을 방지하기 위한 백업체계를 구축하는 등 대책을 마련하여야 한다. <신설 2026.5.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제56조": {
+    "source": "① 각급기관의 장은 업무용 통신단말기를 이용하여 업무자료 등 중요정보를 소통ㆍ관리하고자 할 경우 다음 각 호의 사항을 포함한 보안대책을 수립ㆍ시행하여야 한다.\n\n1. 통신단말기에 대한 장치 및 개별 사용자 인증\n2. 제어신호 및 통화내용 등 데이터 암호화\n3. 분실ㆍ탈취ㆍ훼손 등에 대비한 관리적ㆍ물리적ㆍ기술적 보안대책\n\n② 각급기관의 장은 제1항에 따른 보안대책을 수립하기 위하여 국가정보원장에게 취약점 점검 및 기술 지원을 요청할 수 있다.\n\n③ 각급기관의 장은 제1항제1호에 따른 통신단말기 개별 사용자를 대상으로 인증 및 암호화에 필요한 디지털 정보를 발급할 수 없을 경우 국가정보원장이 배포한 「정보통신기기 암호기술 적용지침」을 준수하여야 한다.\n\n④ 각급기관의 장은 해당 기관의 주요 보직자가 안전한 통화를 위하여 사용하는 공용(公用) 휴대폰(이하 “안보폰”이라 한다)이 분실ㆍ훼손되지 않도록 현황을 관리하여야 한다. 이 경우 각급기관의 장은 국가정보원장이 예외로 허용하는 운용 방식 이외에는 제118조에 따라 보안대책을 수립ㆍ시행하여야 한다. <개정 2021.11.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제57조": {
+    "source": "① 각급기관의 장은 휴대폰ㆍ태블릿 PC 등을 이용한 모바일 업무 환경(내부 행정업무, 현장 행정업무 및 대민 서비스 업무 등)을 구축ㆍ운용하고자 할 경우 보안대책을 수립ㆍ시행하여야 한다.\n\n② 기타 모바일 업무 보안과 관련한 사항은 국가정보원장이 배포한 「국가ㆍ공공기관 모바일 활용 업무에 대한 보안 가이드라인」을 준수하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제58조": {
+    "source": "① 각급기관의 장은 사물인터넷을 이용한 시스템을 구축ㆍ운용하고자 할 경우 사물인터넷 기기 및 중요 데이터 등을 보호하기 위하여 보안대책을 수립ㆍ시행하여야 한다.\n\n② 각급기관의 장은 사물인터넷을 이용한 시스템을 구축ㆍ운용하고자 할 경우 공개등급 정보시스템 및 일반 사무 목적의 기밀등급ㆍ민감등급 정보시스템으로부터 접속할 수 없도록 분리하여야 한다. 다만, 기밀등급ㆍ민감등급 정보시스템과 통신이 필요한 경우에는 CDS를 활용한 보안대책을 수립하여야 한다. <개정 2026.5.1.>\n\n③ 각급기관의 장은 사물인터넷 서비스를 위한 소프트웨어를 개발할 경우 제27조(소프트웨어 개발 보안)를 준수하여야 한다.\n\n④ 기타 사물인터넷 보안과 관련한 사항은 국가정보원장이 배포한 「국가ㆍ공공기관 사물인터넷(IoT) 보안 가이드라인」을 준수하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제59조": {
+    "source": "① 각급기관의 장은 소속 공무원 등이 재택근무, 출장지 현장 근무 또는 파견근무(제48조의2에 따라 기관 정보통신망 전용(專用) 단말기를 설치 운영하는 경우는 제외한다) 시 인터넷을 통해 본인 인증을 거쳐 기관 정보시스템에 접속하여 온라인상으로 업무를 수행(이하 “원격근무”라 한다)하게 할 수 있다.\n\n② 제1항에 따른 원격근무를 위해 접속할 수 있는 기관 정보시스템은 다음 각 호의 구분에 따른다. <개정 2021.11.1., 2026.5.1.>\n\n1. 소속 또는 근무 중인 기관의 장이 지급한 ‘온북’ 단말기(「행정기관 온북 도입 가이드(행정안전부)」에 따라 언제 어디서나 사무실과 동일한 환경으로 업무와 인터넷 등을 사용할 수 있는 보안성이 강화된 업무용 노트북을 말한다. 이하 같다.) 또는 국가정보원장이 보안성을 확인한 단말기: 공개등급 정보시스템 및 민감등급 정보시스템에 직접 접속 <개정 2026.5.1.>\n2. 개인 단말기: 다음 각 목에 따른 시스템 <개정 2026.5.1.>\\n   가. 공개등급 업무정보 처리가 가능한 가상 PC 또는 이에 준하는 정보 서비스\\n   나. 제39조의5에 따른 방법을 통해 민감등급 업무정보 처리가 가능한 가상 PC 또는 이에 준하는 정보 서비스\n\n③ 제1항에 따른 원격근무로 취급할 수 있는 업무정보의 범위는 공개등급 또는 민감등급 업무정보로 한다. <개정 2026.5.1.>\n\n④ 각급기관의 장은 원격근무를 시행하고자 할 경우 다음 각 호의 사항을 포함한 보안대책이 강구된 정보시스템(이하 “원격근무시스템”이라 한다)을 구축ㆍ운영하여야 한다.\n\n1. 검증필 암호모듈이 탑재된 정보보호시스템을 사용해 원격근무시스템과 원격근무자의 단말기 간 소통 구간 암호화\n2. 문서 암호화 제품(DRM) 사용 등 문서 보호 대책 강구\n3. 원격근무자를 식별ㆍ인증하기 위하여 소유 기반 인증(모바일 신분증, OTP, SMS 등) 및 생체 기반 인증(지문ㆍ홍체 인식 등) 등 서로 다른 인증 방식을 다중 적용 <개정 2026.5.1.>\n4. 원격근무자로 하여금 원격근무시스템 접속 과정에서 제1호부터 제3호까지의 보안대책을 준수토록 조치\n5. 원격근무시스템에 대한 보안 취약점 정기 점검\n\n⑤ 원격근무자는 각급기관의 장 등이 원격근무용 단말기(개인 소유의 정보통신기기를 포함한다)의 보안을 위하여 취하는 다음 각 호의 조치에 적극 협조하여야 한다.\n\n1. 제4항에 따라 각급기관의 장이 제공하는 보안 소프트웨어 설치ㆍ운영\n2. 사이버공격ㆍ위협 등으로 인한 자료 유출 사고 발생 시 각급기관의 장이 요청하는 점검 및 제141조제3항에 따른 자료 제출 요청 협력 <개정 2026.5.1.>\n3. 소속된 기관에서 지급받은 단말기의 경우 제74조에 따른 단말기 보안대책 준수\n\n⑥ 각급기관의 장은 원격근무자에게 제5항에 따른 보안 조치 등이 포함된 보안서약서를 징구하고 직위ㆍ임무에 부합한 정보시스템 접근 권한 부여 및 보직 변경ㆍ퇴직 등 변동사항이 발생 시 접근 권한 조정 등의 절차를 마련ㆍ시행하여야 한다.\n\n⑦ 기타 원격근무 보안과 관련한 사항은 국가정보원장이 배포한 「원격업무 통합 보안 매뉴얼」을 준수하여야 한다.\n\n[전문개정 2020.7.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제60조": {
+    "source": "① 각급기관의 장은 국제협상 등 중요 국제회의를 위하여 PCㆍ노트북 등 정보시스템을 국외 현지에서 설치ㆍ운용하고자 할 경우 관련 정보ㆍ자료가 유출되지 아니하도록 다음 각 호의 사항을 포함한 보안대책을 수립ㆍ시행하여야 한다.\n\n1. 설치 장소에 대한 물리적 접근 통제\n2. 정보시스템 접근 통제 및 분실 방지 등 보안 관리\n3. 정보시스템 저장 자료 암호화 등 자료 접근 통제\n4. 전화기ㆍ팩스 등 통신 장비에 대한 도청 방지\n\n② 국제회의 참가자는 회의 상대방이 제공한 PCㆍ노트북ㆍ휴대용 저장매체 등 정보시스템을 사용하여서는 아니 된다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제61조": {
+    "source": "① 각급기관의 장은 정보시스템 또는 저장매체(하드디스크ㆍ반도체 기반 저장장치(SSD) 등)를 외부 수리ㆍ교체ㆍ반납ㆍ양여ㆍ폐기ㆍ불용처리하고자 할 경우 정보시스템 및 저장매체에 저장된 자료가 외부에 유출되지 않도록 자료 삭제 등 보안 조치를 실시하여야 한다. 이 경우 정보시스템 관리자 및 개별 사용자는 분임 사이버보안담당관과 협의하여야 한다. <개정 2026.5.1.>\n\n② 제1항에 따라 자료를 삭제할 경우 해당 기관의 실정에 맞게 저장매체별ㆍ자료별 차별화된 삭제 방법을 적용할 수 있다.\n\n③ 비밀ㆍ대외비를 저장하거나 암호화 키를 저장한 저장매체는 소각ㆍ파쇄ㆍ용해 등의 방법으로 완전 파괴하여야 한다.\n\n④ 기타 정보시스템 및 저장매체의 불용처리와 관련한 사항은 국가정보원장이 배포한 「정보시스템 저장매체 불용처리 지침」을 준수하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제62조": {
+    "source": "① 각급기관의 장은 「보안업무규정」에 따라 비밀의 생산, 분류, 보관, 열람, 출력, 송ㆍ수신, 이관, 파기 등을 전자적으로 처리할 수 있다.\n\n② 국가정보원장은 비밀을 전자적으로 처리하는 데 필요한 관련 기술을 개발하여 보급할 수 있다.\n\n③ 각급기관의 장은 비밀을 전자적으로 처리하는 전(全) 과정에서 기밀성, 무결성, 인증, 부인 방지 등 보안성을 확보하여야 하며 이를 위하여 국가정보원장이 개발하거나 안전성을 확인한 암호자재를 사용하여야 한다.\n\n④ 제1항에 따라 비밀을 전자적으로 처리할 경우 제39조의5제2항에 따라 서로 다른 등급의 도메인 또는 정보시스템을 분리한 기관은 분리된 기밀등급 영역에서 처리할 수 있으며 그 밖의 기관은 인터넷망과 분리된 별도의 기밀등급 정보시스템에서 처리하여야 한다. <개정 2026.5.1.>\n\n⑤ 종이문서로 출력된 비밀의 관리에 관하여는 「보안업무규정」을 준수하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제63조": {
+    "source": "① 국가정보원장은 비밀을 전자적으로 안전하게 처리하기 위하여 비밀관리시스템을 개발ㆍ보급할 수 있으며 각급기관의 장은 이 시스템을 도입ㆍ운용할 수 있다.\n\n② 각급기관의 장은 관리할 비밀이 적은 경우 「보안업무규정」 제21조제3항에 따라 국가정보원장이 구축ㆍ운영하는 통합 비밀관리시스템을 활용할 수 있다. <신설 2020.7.1., 2021.11.1.> [종전 제2항은 제3항으로 이동 <2020.7.1.>]\n\n③ 비밀관리시스템을 구축한 기관의 장은 비밀의 생산ㆍ보관ㆍ유통 등 전반에 대하여 비밀관리시스템을 활용하여 비밀을 안전하게 관리하여야 한다. [제2항에서 이동, 종전 제3항은 제4항으로 이동 <2020.7.1.>]\n\n④ 국가정보원장은 비밀관리시스템의 안전한 운용ㆍ관리를 위하여 필요한 사항을 정하여 각급기관의 장에게 배포할 수 있다. [제3항에서 이동, 종전 제4항은 제5항으로 이동 <2020.7.1.>]\n\n⑤ 각급기관의 장은 비밀관리시스템을 자체적으로 개발ㆍ운용하고자 할 경우 국가정보원장과 사전 협의한 후 제64조에 따른 비밀의 전자적 처리 규격을 준수하여 개발하여야 한다. <개정 2026.5.1.> [제4항에서 이동, 종전 제5항은 제6항으로 이동 <2020.7.1.>]\n\n⑥ 국가정보원장은 「보안업무규정」 제3조의2에 따라 각급기관의 장이 자체적으로 개발한 비밀관리시스템에 대하여 보안성 및 적절성을 확인할 수 있다. <개정 2020.7.1.> [제5항에서 이동 <2020.7.1.>]\n\n⑦ 국가정보원장은 「보안업무규정」 제45조제4항에 따라 행정안전부장관에게 제2항의 통합 비밀관리시스템(군(軍)기관은 제외한다.)을 구축ㆍ운영하게 할 수 있다. <신설 2020.7.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제64조": {
+    "source": "국가정보원장은 비밀관리시스템의 개발에 필요한 다음 각 호의 사항을 포함한 비밀의 전자적 처리 규격을 정한다.\n\n1. 비밀의 생산, 분류, 보관, 열람, 출력, 송ㆍ수신, 이관, 파기 등 전(全) 과정에서 요구되는 보안 기능\n2. 비밀의 관리를 위한 기능\n3. 비밀을 표시하기 위한 양식 및 외형 정의\n4. 비밀을 전자적으로 처리하면서 발생하는 각종 로그기록ㆍ관리 기능\n5. 비밀을 관리하기 위한 각종 대장 및 카드 정의\n6. 개별 사용자 및 시스템 관리 기능\n7. 그 밖에 비밀을 전자적으로 처리하는 데 필요한 보안ㆍ관리 기능",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제65조": {
+    "source": "① 각급기관의 장은 대외비를 전자적으로 처리하고자 할 경우에는 검증필 암호모듈을 사용하여 위조·변조·훼손 및 유출 등을 방지하기 위한 보안대책을 강구하여야 하며, 보호기간이 만료된 대외비는 제66조에 따른 기밀(비밀을 제외한다)ㆍ민감등급 업무정보의 처리 기준을 적용하여야 한다. <개정 2020.7.1., 2021.11.1., 2026.5.1.>\n\n② 각급기관의 장은 업무와 관계되지 아니한 사람이 대외비를 열람, 복제ㆍ복사, 배부할 수 없도록 보안대책을 수립ㆍ시행하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제66조": {
+    "source": "① 공무원 등은 기밀(비밀을 제외한다)ㆍ민감등급 업무정보를 다음 각 호의 어느 하나에 해당하는 방법으로만 처리하여야 한다. <개정 2026.5.1.>\n\n1. 소속 또는 근무 중인 기관의 기밀(비밀을 제외한다)ㆍ민감등급 정보시스템에 작성 및 저장ㆍ보관 <개정 2026.5.1.>\n2. 소속 또는 근무 중인 기관의 장이 지급한 휴대용 저장매체에 작성 및 저장ㆍ보관\n3. 다음 각 목의 어느 하나에 해당하는 수단(이하 “업무자료 공식 소통 수단”이라 한다)을 이용한 수ㆍ발신 또는 등재ㆍ열람 <개정 2020.7.1.>\n   가. 소속 또는 근무 중인 기관의 장이 자체적으로 구축ㆍ운용하는 전자우편 시스템(이하 “기관 전자우편”이라 한다)\n   나. 공무원 등이 공동으로 사용할 목적으로 문화체육관광부장관이 구축ㆍ운용하는 전자우편 시스템(이하 “공직자 통합메일”이라 한다)\n   다. 공무원 등이 다른 공무원 등과 자료를 공유하거나 소통하기 위하여 사용하는 전용(專用) 소프트웨어(이하 “공공 전용(專用) 메신저”라 한다)\n   라. 국회사무처가 구축ㆍ운용하는 의정자료 전자유통시스템 등 기관 간 업무자료의 소통 또는 공동 활용을 위해 구축한 정보시스템\n4. 그 밖에 다른 법규에 따라 허용되는 처리 방법\n\n② 공무원 등은 제1항에도 불구하고 다음 각 호의 어느 하나에 해당하는 경우 소속 또는 근무 중인 기관의 장이 지급한 인터넷 PC 또는 출장용 노트북을 이용하여 기밀(비밀을 제외한다)ㆍ민감등급 업무정보를 처리할 수 있다. <개정 2026.5.1.>\n\n1. 업무자료 공식 소통 수단의 발신 또는 등재 기능을 이용하여 제2조제17호다목의 문장 또는 문구 작성 <개정 2020.7.1.>\n2. 업무자료 공식 소통 수단의 수ㆍ발신 또는 등재ㆍ열람 과정에서의 일시적 저장 <개정 2020.7.1.>\n3. 다음 각 목의 보안대책이 구비된 인터넷 PC에 작성ㆍ저장 <개정 2026.5.1.>\\n   가. 정보시스템 및 개별 사용자 PC 영역 등에 대한 접근 통제 대책\n   나. 인터넷 PC의 악성코드 감염 최소화를 위한 인터넷 사용 통제 대책\n   다. 인터넷 PC의 악성코드 감염에 따른 기밀ㆍ민감등급 정보시스템으로의 피해 확산 차단 대책\n   라. 사이버공격ㆍ위협 탐지ㆍ대응 등 안전한 업무 환경을 위한 보호 대책\n4. 제45조제3항 및 제4항에 따라 영상회의 솔루션을 활용하여 기밀(비밀을 제외한다)ㆍ민감등급 업무정보의 화면 영상을 공유하기 위한 일시적 저장 <신설 2021.11.1.> <개정 2026.5.1.>\n\n③ 공무원 등은 제1항에도 불구하고 다음 각 호의 어느 하나에 해당하는 경우 개인이 소유한 PCㆍ휴대용 저장매체ㆍ휴대폰 등을 이용하여 기밀(비밀을 제외한다)ㆍ민감등급 업무정보를 처리할 수 있다. <개정 2026.5.1.>\n\n1. 업무자료 공식 소통 수단의 발신 기능 또는 등재 기능을 이용하여 제2조제17호다목의 문장 또는 문구 작성 <개정 2020.7.1.>\n2. 업무자료 공식 소통 수단의 수ㆍ발신 또는 등재ㆍ열람 과정에서의 일시적 저장 <개정 2020.7.1.>\n3. 제59조제4항에 따른 원격근무시스템에 접속하여 작성 <개정 2020.7.1.>\n4. 「감염병의 예방 및 관리에 관한 법률」 제34조제1항에 따른 감염병 위기관리 조치 등 대규모 질병ㆍ재난 발생 등 특별한 사정으로 재택근무를 명받았으나 소속 또는 근무 중인 기관에 제59조제4항에 따른 원격근무시스템이 구축되지 아니한 경우 <신설 2020.7.1.> [시행일: 2020.2.23. 소급]\n5. 제45조제3항 및 제4항에 따라 영상회의 솔루션을 활용하여 기밀(비밀을 제외한다)ㆍ민감등급 업무정보의 화면 영상을 공유하기 위한 일시적 저장 <신설 2020.7.1.> <개정 2021.11.1., 2026.5.1.>\n6. 국민의 생명ㆍ신체, 국가안보 및 공공의 안전 등을 위하여 긴급히 작성, 저장, 수ㆍ발신이 필요하다고 소속 또는 근무 중인 기관의 장이 인정하는 경우\n\n④ 공무원 등은 제3항제5호 및 제6호에 해당하는 경우를 제외하고는 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제2조제1항제2호에 따른 정보통신서비스(전자우편ㆍ메신저 등을 포함한다) 및 인공지능을 활용한 상용 정보통신서비스 또는 국외에서 제공하는 이와 유사한 서비스(이하 “상용 정보통신서비스”라 한다)를 이용하여 기밀(비밀을 제외한다)ㆍ민감등급 업무정보를 작성, 저장, 수ㆍ발신하여서는 아니 된다. <개정 2020.7.1., 2026.5.1.>\n\n⑤ 공무원 등은 제2항부터 제4항까지에 따라 작성ㆍ저장한 기밀ㆍ민감등급 업무정보는 활용이 종료된 후에는 삭제하여야 한다. <개정 2020.7.1., 2026.5.1.>\n\n⑥ 교육 현장에서 기밀ㆍ민감등급 업무정보를 처리할 경우 제1항부터 제5항까지를 적용하지 아니한다. 다만, 교육부장관과 시ㆍ도교육감은 상호 협의하여 기밀(비밀을 제외한다)ㆍ민감등급 업무정보 보안관리 방안을 별도 수립ㆍ시행할 수 있다. <개정 2020.7.1., 2026.5.1.>\n\n[제목개정 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제66조의2": {
+    "source": "① 모든 공무원 등은 ｢국회법｣ 제128조제2항, ｢국정감사 및 조사에 관한 법률｣ 제10조제2항, ｢국회증언감정법｣ 제2조 및 제4조에 따라 국회ㆍ정부 간 기밀(비밀을 제외한다)ㆍ민감등급 업무정보를 소통할 경우에는 우선적으로 제66조제1항제3호라목의 의정자료전자유통시스템을 활용하여 처리하여야 하며, 시스템 장애 등 부득이한 사유로 활용이 곤란할 경우에 한해 제66조에 허용된 다른 방법으로 처리할 수 있다. <개정 2026.5.1.>\n\n② 감독ㆍ감사ㆍ조사 등의 관계 법령에 따라 기밀(비밀을 제외한다)ㆍ민감등급 업무정보를 제출받을 권한이 있는 공무원 등은 업무자료를 제출할 상대방 공무원 등에게 제66조에 위반되는 방법으로 자료 제출을 요구하여서는 아니 된다. <개정 2026.5.1.>\n\n③ 공무원 등이 자문 등의 목적으로 기밀(비밀을 제외한다)ㆍ민감등급 업무정보를 업무자료 공식 소통 수단을 활용할 수 없는 민간인에게 발신하거나 민간인으로부터 수신받고자 할 경우에는 공무원 등의 소속 기관 전자우편 또는 공직자 통합메일을 활용해 발신하거나 수신받아야 한다. <개정 2026.5.1.>\n\n[본조신설 <2020.7.1.>] [제목개정 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제67조": {
+    "source": "① 공무원 등은 기밀(비밀을 제외한다)ㆍ민감등급 업무정보를 처리하기 위하여 ｢전자정부법｣ 제29조에 따른 행정전자서명의 인증서(이하 “행정전자서명인증서”라 한다)를 인터넷 PC 또는 개인이 소유한 PCㆍ휴대용 저장매체ㆍ휴대폰 등에 저장ㆍ보관할 수 있다.\n\n② 공무원 등은 행정전자서명인증서 및 인증서의 비밀번호, 기관 전자우편 또는 공직자 통합메일의 비밀번호 등을 상용정보통신서비스를 이용하여 수ㆍ발신하거나 저장ㆍ보관하여서는 아니 된다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제68조": {
+    "source": "① 각급기관의 장은 제66조에 따른 기밀(비밀을 제외한다)ㆍ민감등급 업무정보 처리 절차 준수 여부를 관리ㆍ통제할 수 있는 보안체계를 구축ㆍ운영하여야 하며, 검증필 암호모듈 등을 사용하여 기밀(비밀을 제외한다)ㆍ민감등급 업무정보의 위조ㆍ변조ㆍ훼손 및 유출 등을 방지하기 위한 보안대책을 강구하여야 한다. <개정 2021.11.1., 2026.5.1.>\n\n② 행정안전부장관은 다음 각 호에 해당하는 소프트웨어를 개발ㆍ보급할 수 있다.\n\n1. 제1항에 따른 보안체계 구축ㆍ운영을 위한 공통 소프트웨어\n2. 원격근무시스템 구축ㆍ운용을 위한 소프트웨어\n3. 공공전용(專用) 메신저\n\n③ 각급기관의 장은 소속 공무원 등이 공공전용(專用) 메신저 이용을 활성화할 수 있도록 노력하여야 한다.\n\n④ 행정안전부장관은 제2항 각 호에 해당하는 소프트웨어의 효율적인 운영 및 이용을 위하여 각급기관에 필요한 교육을 지원할 수 있다.\n\n[제목개정 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제69조": {
+    "source": "공무원 등은 관계 법규에 위배되지 않는 범위 내에서 인터넷 PC나 개인이 소유한 PCㆍ휴대용 저장매체ㆍ휴대폰(기관 청사 내에서는 제79조제1항 각 호에 따라 반입한 경우를 말한다), 상용정보통신서비스(기관 청사 내에서는 제47조제2항에 따른 제한이 없는 경우를 말한다) 등을 이용하여 공개등급 업무정보를 처리할 수 있다. <개정 2020.7.1., 2026.5.1.>\n\n[제목개정 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제70조": {
+    "source": "① 각급기관의 장은 기밀ㆍ민감등급 업무정보가 홈페이지 또는 외부 웹사이트(이하 “홈페이지 등”이라 한다)에 무단 게시되지 않도록 게시자료의 범위, 자료의 게시 방법 등을 규정한 자체 홈페이지 정보공개 보안지침을 수립ㆍ시행하여야 한다. <개정 2026.5.1.>\n\n② 부서 분임 사이버보안담당관은 해당 부서에서 홈페이지 등에 업무자료를 게시하고자 할 경우 자료 내용을 사전 검토하여 기밀ㆍ민감등급 업무정보가 게시되지 아니하도록 하여야 한다. <개정 2026.5.1.>\n\n③ 부서 분임 사이버보안담당관은 소속 부서에서 운용하는 홈페이지에서 기밀ㆍ민감등급 업무정보가 무단 게시되었는지 여부를 정기적으로 점검하여야 한다. <개정 2026.5.1.>\n\n④ 각급기관의 장은 홈페이지 등에 기밀ㆍ민감등급 업무정보가 무단 게시된 사실을 알게 된 경우 즉시 삭제 또는 차단 등 보안 조치를 취하여야 한다. <개정 2026.5.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제71조": {
+    "source": "① 각급기관의 장은 다음 각 호에 해당하는 자료를 ｢공공기관의 정보공개에 관한 법률｣ 제9조제1항에 따른 비공개 대상 정보로 지정ㆍ관리하여야 한다. <개정 2020.7.1.> [제2항에서 이동, 종전 제1항은 제2항으로 이동 <2020.7.1.>]\n\n1. 정보통신망 구성 현황(IP 주소 할당 현황을 포함한다. 이하 본 조에서 같다.)\n2. 정보시스템 운용 현황\n3. 취약점 분석ㆍ평가 결과물(｢정보통신기반 보호법｣ 제9조에 따른 취약점 분석ㆍ평가 결과를 포함한다. 이하 본 조에서 같다.)\n4. 주요 정보화사업 추진 현황\n\n② 제1항에도 불구하고 각급기관의 장은 다음 각 호에 해당하는 자료는 ｢보안업무규정 시행규칙｣ 제17조에 의거 국가정보원장이 배포한 ｢비밀 세부분류지침｣에 따라 비밀로 분류ㆍ관리하여야 한다. <개정 2020.7.1.> [제1항에서 이동, 종전 제2항은 제1항으로 이동 <2020.7.1.>]\n\n1. 국방 연구개발 및 정보통신 관련 자료\n2. 암호자재 운용 현황\n3. ｢보안업무규정｣ 제32조에 따른 국가보안시설 및 국가보호장비의 운영ㆍ관리에 필요한 정보통신망 구성 현황 및 그에 대한 취약점 분석ㆍ평가 결과물\n4. 그 밖에 제1항의 자료 중에서 국가정보원장이 비밀로 분류할 것을 요청한 자료\n\n③ 각급기관의 장은 제1항 및 제2항에도 불구하고 다른 기관과 협력하여 정보통신망 및 정보시스템 운용 또는 사이버보안 업무를 수행할 필요가 있는 경우 제1항 및 제2항 각 호에 해당하는 자료를 다른 기관의 장에게 제공할 수 있다. <개정 2026.5.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제72조": {
+    "source": "① 각급기관의 장은 빅데이터와 관련한 시스템을 구축ㆍ운용하고자 할 경우 다음 각 호의 사항을 포함한 보안대책을 수립ㆍ시행하여야 한다.\n\n1. 데이터의 수집 출처 확인 및 데이터 오ㆍ남용 방지\n2. 데이터 수집을 위한 정보통신망 보안체계 수립\n3. 수집된 데이터의 저장 및 보호체계 수립\n4. 중요 데이터 암호화\n5. 사용자별(데이터 제공자ㆍ수집자ㆍ분석 요청자 및 분석 결과 제공자 등) 권한 부여 체계 수립\n6. 데이터 파기 절차 수립\n\n② 그 밖에 빅데이터 보안과 관련한 사항은 개인정보보호위원회가 고시한 ｢개인정보의 안전성 확보조치 기준｣ 및 국가정보원장이 배포한 ｢국가ㆍ공공기관 빅데이터 보안 가이드라인｣을 준수하여야 한다. <개정 2021.11.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제72조의2": {
+    "source": "① 각급기관의 장은 인공지능시스템을 구축ㆍ운용하고자 할 경우 보안대책을 수립ㆍ시행하여야 한다.\n\n② 제1항에 따른 보안대책 수립ㆍ시행 시 국가정보원장이 배포한 ｢AI 보안 가이드북｣ 등 AI 보안 관련 가이드라인을 활용하도록 노력하여야 한다.\n\n[본조신설 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제73조": {
+    "source": "① 각급기관의 장은 소관 정보통신망 또는 정보시스템의 사용과 관련하여 다음 각 호의 사항을 포함한 개별 사용자 보안에 관한 절차 및 방법을 마련하여야 한다. <개정 2021.11.1.>\n\n1. 직위ㆍ임무별 정보통신망 접근 권한 부여 심사\n2. 비밀 취급 시 비밀 취급 인가, 보안서약서 징구 등 보안 조치\n3. 암호자재 취급 시 제103조에 따라 암호취급자 지정ㆍ관리\n4. 보직 변경, 퇴직 등 변동사항 발생 시 정보시스템 접근 권한 조정\n\n② 개별 사용자는 본인이 PC 등 정보시스템을 사용하거나 정보통신망에 접속하는 행위와 관련하여 스스로 보안책임을 진다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제74조": {
+    "source": "① 개별 사용자는 소속된 기관에서 지급받은 PCㆍ노트북ㆍ스마트폰ㆍ태블릿ㆍ온북 등 단말기(이하 “단말기”라 한다) 사용과 관련한 일체의 보안관리 책임을 진다. <개정 2026.5.1.>\n\n② 개별 사용자는 단말기에 대하여 다음 각 호에 해당하는 보안대책을 준수하여야 한다.\n\n1. CMOSㆍ로그온 비밀번호 설정 <개정 2020.7.1., 2026.5.1.>\n2. 단말기 작업을 일정 시간 중단 시 비밀번호 등을 적용한 화면 보호 조치 <개정 2020.7.1.>\n3. 최신 백신 소프트웨어 설치\n4. 운영체제 및 응용프로그램에 대한 최신 버전 및 보안 패치 유지 <개정 2026.5.1.>\n5. 출처, 유통 경로 및 제작자가 불분명한 응용프로그램의 사용 금지\n6. 인터넷을 통해 자료(파일) 획득 시 신뢰할 수 있는 인터넷 사이트를 활용하고 자료(파일) 다운로드 시 최신 백신 소프트웨어로 검사 후 활용\n7. 승인되지 않은 인터넷 파일 공유ㆍ메신저ㆍ대화방 프로그램 등 업무상 불필요한 프로그램의 설치 금지 및 공유 폴더 삭제 <개정 2026.5.1.>\n8. 웹브라우저를 통해 서명되지 않은 프로그램이 실행되지 않도록 보안 설정\n9. 삭제 <2026.5.1.>\n10. 그 밖에 국가정보원장이 안전성을 확인하여 배포한 프로그램의 운용 및 보안권고문 이행\n\n③ 공개등급 정보시스템에 속하는 단말기(기관 인터넷망 등 인터넷 접속이 가능한 단말기를 포함한다)에서 제39조의5제1항에 따른 보안대책을 적용하는 경우에 한해 문서편집 프로그램 설치 및 자료 작성할 수 있다. <신설 2026.5.1.> [종전 제74조제3항은 제74조제4항으로 이동 <2026.5.1.>]\n\n④ 부서 분임 사이버보안담당관은 사이버보안담당관 총괄하에 개별 사용자의 제2항 각 호 및 제3항에 해당하는 보안대책의 준수 여부를 정기적으로 점검하고 개선 조치하여야 한다. <개정 2026.5.1.> [종전 제74조제4항은 제74조제5항으로 이동 <2026.5.1.>]\n\n⑤ 교육 현장에는 제1항부터 제4항까지를 적용하지 아니하며, 단말기 보안과 관련한 사항을 학교장이 별도로 정할 수 있다. <개정 2020.7.1., 2026.5.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제75조": {
+    "source": "① 각급기관의 장은 개별 사용자에게 소관 정보통신망 또는 정보시스템의 접속에 필요한 사용자별 계정(아이디)을 부여하고자 할 경우 다음 각 호에 해당하는 사항을 준수하여야 한다. <개정 2026.5.1.>\n\n1. 개별 사용자별 또는 그룹별 접근 권한 부여\n2. 외부인에게 계정을 부여하지 아니하되 업무상 불가피한 경우 기관의 장 책임하에 보안 조치 후 필요한 업무에 한하여 일정 기간 동안 접속 허용\n3. 특별한 사유가 없는 한 용역업체 인원에게 관리자 계정 부여 금지\n4. 비밀번호 등 식별 및 인증 수단이 없는 사용자 계정은 사용 금지\n\n② 정보시스템 관리자는 개별 사용자가 시스템 접속(로그온)에 5회 이상 실패할 경우 해당 계정을 잠근 후 다음 각 호 중 어느 하나의 대응 조치를 시행하고 비(非)인가자의 침입 여부를 점검하여야 한다. <개정 2026.5.1.>\n\n1. 관리자가 설정한 시간 경과 후 잠금 해제\n2. 추가적인 식별 및 인증 수단을 통한 추가 인증 후 잠금 해제\n\n③ 정보시스템 관리자는 개별 사용자의 보직 변경, 퇴직, 계약 종료 등 변동사항이 발생할 경우 신속히 사용자 계정을 삭제하거나 부여된 접근 권한을 회수하여야 한다. <개정 2026.5.1.>\n\n④ 정보시스템 관리자는 사용자 계정 부여 및 관리의 적절성을 연 2회 이상 점검하고 그 결과를 사이버보안담당관에게 통보하여야 한다. <개정 2026.5.1.>\n\n⑤ 정보시스템 관리자는 제1항 및 제3항에 의한 접근 권한 부여, 변경, 회수 또는 삭제 등에 대한 내역을 기록하고 3년 이상 보관하여야 한다. <개정 2026.5.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제76조": {
+    "source": "① 개별 사용자 및 정보시스템 관리자는 각종 비밀번호를 다음 각 호에 해당하는 사항을 반영하고 숫자ㆍ문자ㆍ특수문자 등을 혼합하여 안전하게 설정하고 정기적으로 변경ㆍ사용하여야 한다. <개정 2026.5.1.>\n\n1. 사용자 계정(아이디)과 동일하지 않은 것\n2. 개인 신상 및 부서 명칭 등과 관계가 없는 것\n3. 일반 사전에 등록된 단어의 사용을 피할 것\n4. 동일한 단어 또는 숫자를 반복하여 사용하지 말 것\n5. 사용된 비밀번호는 재사용하지 말 것\n6. 동일한 비밀번호를 여러 사람이 공유하여 사용하지 말 것\n7. 응용프로그램 등을 이용한 자동 비밀번호 입력 기능을 사용하지 말 것\n8. 키보드 배열상 연속된 문자열(예: qwerty, 12345 등)을 사용하지 말 것 <신설 2026.5.1.>\n\n② 정보시스템 관리자는 서버 등 정보시스템에 보관되는 비밀번호가 복호화되지 아니하도록 일방향 암호화하여 저장하여야 한다. <개정 2026.5.1.>\n\n③ 각급기관의 장은 정보시스템에서 개별 사용자의 식별 및 인증을 위하여 비밀번호에 갈음하거나 병행하여 지문 인식 등 생체인증 기술 및 일회용 비밀번호 생성기(OTP) 등을 안전성 확인 후 사용할 수 있다. 이 경우 생체인증 정보는 안전하게 보관하여야 한다. <개정 2026.5.1.>\n\n④ 정보시스템의 관리자 권한 인증은 정보통신망 또는 정보시스템의 특성상 불가피한 경우를 제외하고, 다중인증을 적용하여야 한다. <신설 2026.5.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제76조의2": {
+    "source": "각급기관의 장은 정보시스템의 안전한 접근 통제와 사용자 편의성 제고를 위해 제52조의2에 따른 도입 요건을 만족하는 방법으로 통합인증체계를 구축ㆍ운영할 수 있다.\n\n[본조신설 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제77조": {
+    "source": "① 각급기관의 장은 전자우편을 컴퓨터 바이러스ㆍ트로이목마 등 악성코드로부터 보호하기 위하여 백신 소프트웨어 설치, 해킹메일 차단시스템 구축 등 보안대책을 수립ㆍ시행하여야 한다.\n\n② 각급기관의 장은 기관 전자우편을 구축ㆍ운용할 경우 다른 전자우편과 자료를 안전하게 소통하기 위하여 전자우편시스템에 검증필 암호모듈 등의 암호화 기술을 적용하여야 한다. <개정 2026.5.1.>\n\n③ 각급기관의 장은 기관 전자우편을 구축ㆍ운용할 경우 수신된 전자우편의 발신지 IP 주소 및 국가명이 표시되고 해킹메일로 의심될 경우 해킹메일 원본을 전송하여 신고할 수 있는 기능을 갖추어야 한다.\n\n④ 개별 사용자는 수신된 전자우편에 포함된 첨부파일이 자동 실행되지 아니하도록 기능을 설정하고 첨부파일을 다운로드할 경우 최신 백신 소프트웨어로 악성코드 은닉 여부를 검사하여야 한다.\n\n⑤ 개별 사용자는 출처가 불분명하거나 의심되는 제목의 전자우편은 열람하지 말고 해킹메일로 의심될 경우 즉시 사이버보안담당관에게 신고하여야 한다. 사이버보안담당관은 해킹메일로 판단될 경우 국가정보원장과 관계 중앙행정기관의 장에게 통보하여야 한다. <개정 2026.5.1.>\n\n⑥ 각급기관의 장은 전자우편 발신자 조작 등을 통한 기관 사칭 전자우편의 유포를 차단하기 위하여 보안대책을 수립ㆍ시행하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제78조": {
+    "source": "① 각급기관의 장은 휴대용저장매체를 사용하여 업무자료를 보관하고자 할 경우 자료의 위ㆍ변조, 저장매체의 훼손ㆍ분실 등에 대비한 보안대책을 수립ㆍ시행하여야 한다.\n\n② 각급기관의 장은 교육현장 등 휴대용저장매체 통제가 불가능한 환경을 제외하고 휴대용저장매체 관리시스템을 구축ㆍ운영하여야 하며, 국가정보원장이 안전성을 검증한 제품을 도입하여야 한다. 사이버보안담당관은 이를 활용하여 휴대용저장매체 현황을 유지하고, 개별 사용자의 사용이력 및 이동자료 정보 등에 관한 로그는 최소 1년 이상 보관하여야 한다. <개정 2026.5.1.>\n\n③ 사이버보안담당관은 개별 사용자가 휴대용저장매체를 PCㆍ서버 등에 연결할 경우 자동 실행되지 아니하고 최신 백신소프트웨어로 악성코드 감염 여부를 자동 검사하는 등의 보안정책을 수립ㆍ시행하도록 관리하여야 한다. <개정 2026.5.1.>\n\n④ 휴대용저장매체 관리자는 휴대용저장매체를 비밀용ㆍ일반용으로 구분ㆍ관리하고 수량 및 보관상태를 정기적으로 점검하며 외부 반출ㆍ입을 통제하여야 한다.\n\n⑤ 휴대용저장매체 관리자는 비밀이 저장된 휴대용저장매체별로 비밀등급 및 관리번호를 부여하고 비밀관리기록부에 등재ㆍ관리하여야 한다. 이 경우 매체 전면에 비밀등급 및 관리번호가 표시되도록 하여야 한다. <개정 2021.11.1., 2026.5.1.>\n\n⑥ 휴대용저장매체 관리자는 비밀용 휴대용저장매체를 다른 등급의 비밀용 또는 일반용으로 변경 사용하고자 할 경우 저장자료가 복구 불가하도록 완전삭제 소프트웨어 등을 이용하여 삭제하여야 한다. 다만, 완전삭제가 불가할 경우 변경 사용하여서는 아니된다.\n\n⑦ 휴대용저장매체 관리자는 휴대용저장매체를 폐기ㆍ불용처리하고자 할 경우 저장자료가 복구 불가하도록 완전삭제 소프트웨어 등을 이용하여 삭제하여야 한다. 다만, 완전삭제가 불가할 경우 파쇄하여야 한다.\n\n⑧ 부서분임사이버보안담당관은 사이버보안담당관 총괄하에 소속 부서에 대하여 개별 사용자의 휴대용저장매체 무단 반출, 미(未)등록 휴대용저장매체 사용 여부 등 보안관리 실태를 정기적으로 점검하여야 한다. <개정 2026.5.1.>\n\n⑨ 그 밖에 휴대용저장매체 보안과 관련한 사항은 국가정보원장이 배포한 ｢USB메모리 등 휴대용저장매체 보안관리 지침｣을 준수하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제79조": {
+    "source": "① 공무원 등은 다음 각 호의 경우를 제외하고는 개인 소유의 정보통신기기를 소속된 기관으로 무단 반입ㆍ사용하여서는 아니된다. <개정 2020.7.1.>\n\n1. 보편적 통신 목적의 개인 소유 이동통신단말기(스마트폰ㆍ태블릿ㆍ스마트워치): 반입하여 개인 용도로만 사용. <개정 2026.5.1.>\n2. 제1호를 제외한 정보통신기기: 제1호에 따른 반입ㆍ사용만으로는 보편적 활용 곤란 등 특별한 사정이 있는 경우에 한하여 소속 부서의 분임사이버보안담당관을 거쳐 사이버보안담당관의 승인을 받아 반입 후 개인 용도로만 사용. <개정 2026.5.1.>\n\n② 공무원 등은 제1항 각 호에 따라 반입한 개인 소유의 정보통신기기를 소속된 기관의 도메인 등급을 불문하고 기관 정보통신망(제43조제1항제1호에 따른 무선랜 형태를 포함한다)에 연결하여서는 아니되며, 등급을 불문하고 기관 정보시스템을 다른 정보통신망에 연결하는 수단으로 사용하여서는 아니된다. 부서 분임사이버보안담당관은 이에 대하여 수시로 점검하여야 한다. <개정 2020.7.1., 2026.5.1.>\n\n③ 사이버보안담당관은 개인 소유의 정보통신기기가 기관 정보시스템 또는 기관 정보통신망 연결 시 자동 차단되도록 조치하고, 업무자료를 외부로 유출하는 데 악용될 수 있거나 소속된 기관의 정보통신망 운영에 위해(危害)가 된다고 판단될 경우 반출ㆍ입 통제, 보안소프트웨어 설치 후 반입 등 보안대책을 수립ㆍ시행하여야 한다. <개정 2020.7.1., 2026.5.1.>\n\n④ 교육현장에는 제1항부터 제3항까지를 적용하지 아니하며, 개인 소유의 정보통신기기 반입과 관련한 사항을 학교장이 별도로 정할 수 있다. <신설 2020.7.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제80조": {
+    "source": "각급기관의 장은 ｢국가공무원 복무ㆍ징계 관련 예규｣(인사혁신처) 중 “비밀엄수의 의무 위반 처리” 부분 및 국가정보원장이 배포한 ｢정보보안사고(위규) 처리기준(안)｣을 참고하여 사이버보안 위규자에 대한 처리기준을 마련하여야 한다. <개정 2020.7.1., 2026.5.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제81조": {
+    "source": "① ｢정보통신기반 보호법｣ 제5조에 따른 주요정보통신기반시설을 관리하는 기관(이하 “관리기관”이라 한다)의 장은 같은 법 제5조 및 같은 법 시행령 제8조에 따라 주요정보통신기반시설(이하 “주요기반시설”이라 한다)에 대한 보호대책을 수립ㆍ시행하여야 한다. <개정 2020.7.1.>\n\n② 관리기관의 장은 제1항에 따른 보호대책을 수립할 경우 다음 각 호에 해당하는 사항을 포함하고 전년도 추진실적 평가 및 개선사항을 다음 연도의 보호대책에 반영하여야 한다.\n\n1. 소관 주요기반시설별 시스템 현황 및 기능\n2. 전년도 보호업무 추진실적 및 해당 연도 추진계획\n3. 취약점 분석ㆍ평가 결과 및 도출된 문제점에 대한 개선사항\n4. ｢정보통신기반 보호법｣ 제2조제2호에 따른 전자적 침해행위 예방을 위한 관리적ㆍ물리적ㆍ기술적 보안대책\n5. ｢정보통신기반 보호법｣ 제2조제3호에 따른 침해사고가 발생할 경우 대응 및 복구대책\n\n③ 관리기관의 장은 매년 소관 주요기반시설의 지정범위 및 기능 변경 여부를 평가하여 변경사항을 보호대책에 반영하여야 한다.\n\n④ 국가정보원장은 ｢정보통신기반 보호법｣ 제5조의2에 따른 보호대책 이행 여부의 확인이 필요하다고 판단하는 경우 관리기관의 장이 수립한 보호대책을 사전 제출받아 그 적절성을 검토할 수 있다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제82조": {
+    "source": "① 국가정보원장은 중앙행정기관의 장이 ｢정보통신기반 보호법｣ 제8조에 따른 주요기반시설의 지정 업무에 활용할 수 있도록 공공분야 주요기반시설에 대한 지정권고기준을 마련하여 중앙행정기관의 장에게 통보할 수 있다.\n\n② 중앙행정기관의 장은 제1항에 따라 국가정보원장이 통보한 지정권고기준을 반영하여 해당 기관의 실정에 맞는 지정기준을 마련하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제83조": {
+    "source": "① 중앙행정기관의 장은 ｢정보통신기반 보호법｣ 제8조제1항에 따라 주요기반시설을 신규 지정하거나 같은 법 제8조제3항에 따라 취소하고자 할 경우 같은 법 시행령 제14조에 따른 자체평가 및 같은 법 시행령 제15조에 따른 심사절차를 거친 후 정보통신기반보호위원회의 심의를 통해 지정 및 취소 여부를 결정하여야 한다. <개정 2020.7.1., 2026.5.1.>\n\n② 제1항에 따른 주요기반시설의 지정 및 취소를 위한 심의 관련 자료에는 다음 각 호에 해당하는 사항이 포함되어야 한다.\n\n1. 지정번호\n2. 주요기반시설 명칭\n3. 관리기관 명칭\n4. 수행업무\n5. 지정 또는 취소 사유\n6. 신규 지정ㆍ범위변경ㆍ취소 대상 시스템 구성 및 현황 <신설 2026.5.1.>",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제84조": {
+    "source": "① 국가정보원장은 중앙행정기관의 장이 ｢정보통신기반 보호법｣ 제10조에 따른 보호지침의 제ㆍ개정 업무에 활용할 수 있도록 공공분야 주요기반시설 보호지침 기준을 마련하여 중앙행정기관의 장에게 통보할 수 있다.\n\n② 중앙행정기관의 장은 제1항에 따라 국가정보원장이 통보한 보호지침 기준을 반영하여 소관 분야 주요기반시설에 대한 보호지침을 수립하여야 한다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제85조": {
+    "source": "① 관리기관의 장은 ｢정보통신기반 보호법｣ 제9조제3항 각 호의 기관에 소관 주요기반시설의 취약점 분석ㆍ평가를 의뢰하고자 할 경우 정보통신망 구성도 등 중요자료의 유출 방지를 위한 보안대책을 수립ㆍ시행하여야 한다.\n\n② 관리기관의 장은 제1항에 따른 취약점 분석ㆍ평가를 완료한 경우 취약점 분석ㆍ평가 결과물에 대하여 적절성을 검증하여야 한다.\n\n③ 관리기관의 장은 제2항에 따른 취약점 분석ㆍ평가 결과물을 중요성 및 가치의 정도를 평가하여 비밀 또는 비공개 대상 정보로 지정ㆍ관리하고 인터넷ㆍ학회지 등 외부에 공개하거나 발표하여서는 아니된다. 다만, 기술교류나 학문연구 등을 목적으로 하는 비공개 회의 등의 경우에는 자체 보안성 검토 후 발표할 수 있다.\n\n④ 관리기관의 장은 취약점 분석ㆍ평가의 효율적인 수행을 위하여 필요한 경우 국가정보원장에게 평가방향 및 중점사항, 평가 결과물의 적절성 검증, 취약점 분석ㆍ평가기관 보안점검 등의 지원을 요청할 수 있다.",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제86조": {
+    "source": "국가정보원장은 ｢정보통신기반 보호법 시행령｣ 제5조에 따른 공공분야 실무위원회의 효율적인 운영을 지원하기 위하여 공공분야 실무위원회 산하에 각급기관 관계자로 구성된 협의체 및 지원단 등을 구성ㆍ운영할 수 있다. <개정 2026.5.1.>\n\n[제목개정 2026.5.1.]",
+    "understanding": "붙여넣은 기준 텍스트의 조문 원문을 수록했습니다. 별도의 해설 문구는 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 서식은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  }
+};
+
+function formatCh01Text(text, preserveRevision = false){
+  if(!text) return '';
+  let formatted = text.replace(/([①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮])/g, '\n$1').replace(/^\n/, '');
+  const lawLinks = {
+    '보안업무규정': 'https://www.law.go.kr/법령/보안업무규정',
+    '통신비밀보호법': 'https://www.law.go.kr/법령/통신비밀보호법',
+    '전자정부법 제56조의2': 'https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261203&lsiSeq=286423',
+    '공공기관의 정보공개에 관한 법률': 'https://www.law.go.kr/법령/공공기관의정보공개에관한법률',
+    '국가 공공기관 영상정보처리기기 도입ㆍ운영 가이드라인': 'https://www.ncsc.go.kr',
+    '안전한 정보통신환경 구현을 위한 네트워크 구축 가이드라인': 'https://www.ncsc.go.kr',
+    'RFID 보안관리 실무매뉴얼': 'https://www.ncsc.go.kr',
+    '정보시스템 저장매체 불용처리 지침': 'https://www.ncsc.go.kr',
+    '우주시스템 사이버보안 가이드라인': 'https://www.ncsc.go.kr',
+    '도청탐지ㆍ방어활동 가이드라인': 'https://www.ncsc.go.kr',
+    '(계약예규) 용역계약 일반조건': 'https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/(%EA%B3%84%EC%95%BD%EC%98%88%EA%B7%9C)%EC%9A%A9%EC%97%AD%EA%B3%84%EC%95%BD%EC%9D%BC%EB%B0%98%EC%A1%B0%EA%B1%B4',
+    'AI 보안 가이드북': 'https://www.nis.go.kr/common/download.do?seq=E6521054BD4487C1CF1FDAADA00F3A07',
+    '감염병의 예방 및 관리에 관한 법률': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%90%EC%97%BC%EB%B3%91%EC%9D%98%EC%98%88%EB%B0%A9%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0',
+    '개인정보 보호법': 'https://www.law.go.kr/법령/개인정보보호법',
+    '개인정보의 안전성 확보조치 기준': 'https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%9D%98%EC%95%88%EC%A0%84%EC%84%B1%ED%99%95%EB%B3%B4%EC%A1%B0%EC%B9%98%EA%B8%B0%EC%A4%80',
+    '고등교육법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%A0%EB%93%B1%EA%B5%90%EC%9C%A1%EB%B2%95',
+    '공공감사에 관한 법률': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EA%B3%B5%EA%B0%90%EC%82%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0',
+    '공공기관의 데이터베이스 표준화 지침': 'https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%EC%9D%98%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%ED%91%9C%EC%A4%80%ED%99%94%EC%A7%80%EC%B9%A8/',
+    '공공기관의 정보공개에 관한 법률': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%EC%9D%98%EC%A0%95%EB%B3%B4%EA%B3%B5%EA%B0%9C%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0',
+    '공공기록물 관리에 관한 법률 시행령': 'https://www.law.go.kr/법령/공공기록물관리에관한법률시행령',
+    '공공기록물 관리에 관한 법률': 'https://www.law.go.kr/법령/공공기록물관리에관한법률',
+    '공공데이터의 제공 및 이용 활성화에 관한 법률': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%95',
+    '공기업ㆍ준정부기관 감사기준': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%EC%9D%98%20%ED%9A%8C%EA%B3%84%EA%B0%90%EC%82%AC%20%EB%B0%8F%20%EA%B2%B0%EC%82%B0%EA%B0%90%EC%82%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99',
+    '과학기술분야 정부출연연구기관 등의 설 립ㆍ운영 및 육성에 관한 법률': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EB%B6%84%EC%95%BC%EC%A0%95%EB%B6%80%EC%B6%9C%EC%97%B0%EC%97%B0%EA%B5%AC%EA%B8%B0%EA%B4%80%EB%93%B1%EC%9D%98%EC%84%A4%EB%A6%BD%E3%86%8D%EC%9A%B4%EC%98%81%EB%B0%8F%EC%9C%A1%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0',
+    '과학기술분야 정부출연연구기관 등의 설립, 운영 및 육성에 관한 법률': 'https://www.law.go.kr/법령/과학기술분야정부출연연구기관등의설립운영및육성에관한법률',
+    '교육공무원법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B2%95',
+    '국가 사이버보안 기본지침': 'https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf',
+    '국가 클라우드컴퓨팅 보안가이드라인': 'https://www.nanet.go.kr/detail/MONO12025000034155',
+    '국가공무원 복무ㆍ징계 관련 예규': 'https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B3%B5%EB%AC%B4%EC%A7%95%EA%B3%84%EA%B4%80%EB%A0%A8%EC%98%88%EA%B7%9C',
+    '국가공무원법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B2%95',
+    '국가를 당사자로 하는 계약에 관한 법률 시행령': 'https://www.law.go.kr/법령/국가를당사자로하는계약에관한법률시행령',
+    '국가를 당사자로 하는 계약에 관한 법률': 'https://www.law.go.kr/법령/국가를당사자로하는계약에관한법률',
+    '국가망보안체계 보안가이드라인': 'https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNssCyKZu6ZLfUXAiW9SUOAvKlgmp4pbcUcyETJn6NrHSIACCUP_xvUj35ZGb7sJqI4',
+    '국가보안법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EA%B0%80%EB%B3%B4%EC%95%88%EB%B2%95',
+    '국가사이버안전관리규정': 'https://www.law.go.kr/LSW/admRulLsInfoP.do?chrClsCd=&admRulSeq=2000000100482',
+    '국가자원안보특별법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EA%B0%80%EC%9E%90%EC%9B%90%EC%95%88%EB%B3%B4%ED%8A%B9%EB%B3%84%EB%B2%95',
+    '국가정보원법': 'https://www.law.go.kr/법령/국가정보원법',
+    '국가클라우드컴퓨팅 보안가이드라인': 'https://www.nanet.go.kr/detail/MONO12025000034155',
+    '국가표준기본법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EA%B0%80%ED%91%9C%EC%A4%80%EA%B8%B0%EB%B3%B8%EB%B2%95',
+    '국가ㆍ공공기관 모바일 활용 업무에 대한 보안 가이드라인': 'https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000012&nttId=48387',
+    '국가ㆍ공공기관 빅데이터 보안 가이드라인': 'https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulId=68855&efYd=0',
+    '국가ㆍ공공기관 사물인터넷(IoT) 보안 가이드라인': 'https://www.kisa.or.kr/2060205/form?postSeq=2&lang_type=KO&page=',
+    '국가ㆍ공공기관 용역업체 보안관리 가이드라인': 'https://www.mois.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_00075194EQGTiOX&fileSn=1',
+    '국가ㆍ공공기관 인터넷전화 보안 가이드라인': 'https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do;jsessionid=7kYsht03-UodyzitfAZoKes8kWrjriv4-VFdpIqE.node30?bbsId=BBSMSTR_000000000045&nttId=128047',
+    '국민보호와 공공안전을 위한 테러방지법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%85%8C%EB%9F%AC%EB%B0%A9%EC%A7%80%EB%B2%95',
+    '국정감사 및 조사에 관한 법률': 'https://www.law.go.kr/LSW/lsInfoP.do?lsId=001412',
+    '국회법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%ED%9A%8C%EB%B2%95',
+    '국회증언감정법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%ED%9A%8C%EC%97%90%EC%84%9C%EC%9D%98%EC%A6%9D%EC%96%B8%E3%86%8D%EA%B0%90%EC%A0%95%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0',
+    '군사기밀 보호법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%B0%EC%82%AC%EA%B8%B0%EB%B0%80%EB%B3%B4%ED%98%B8%EB%B2%95',
+    '군형법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%B0%ED%98%95%EB%B2%95',
+    '방위산업기술 보호법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EB%B3%B4%ED%98%B8%EB%B2%95',
+    '병역법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B3%91%EC%97%AD%EB%B2%95',
+    '보안업무규정 시행규칙': 'https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EB%B3%B4%EC%95%88%EC%97%85%EB%AC%B4%EA%B7%9C%EC%A0%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99',
+    '보안업무규정': 'https://www.law.go.kr/법령/보안업무규정',
+    '북한이탈주민의 보호 및 정착지원에 관한 법률 시행령': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC%EC%9D%98%20%EB%B3%B4%ED%98%B8%20%EB%B0%8F%20%EC%A0%95%EC%B0%A9%EC%A7%80%EC%9B%90%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9',
+    '비밀 세부분류지침': 'https://www.law.go.kr/LSW/flDownload.do?flSeq=161066877&flNm=%5B%EB%B3%84%EC%A7%80+14%5D+%EB%B9%84%EB%B0%80%EC%84%B8%EB%B6%80%EB%B6%84%EB%A5%98%EC%A7%80%EC%B9%A8+%EC%9E%90%EB%A3%8C&bylClsCd=200203',
+    '사이버보안진단의 날': 'https://www.law.go.kr/LSW/flDownload.do?flSeq=168963367/',
+    '사이버안보 업무규정': 'https://www.law.go.kr/법령/사이버안보업무규정',
+    '산업기술의 유출방지 및 보호에 관한 법률': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EC%9D%98%EC%9C%A0%EC%B6%9C%EB%B0%A9%EC%A7%80%EB%B0%8F%EB%B3%B4%ED%98%B8%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0',
+    '상용소프트웨어 제3자 단가계약 추가특수조건': 'https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulId=64698&efYd=0',
+    '소프트웨어 진흥법': 'https://www.law.go.kr/법령/소프트웨어진흥법',
+    '소프트웨어사업 계약 및 관리감독에 관한 지침(과학기술정보통신부 고시)': 'https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulId=33440&efYd=0',
+    '소프트웨어사업 계약 및 관리감독에 관한 지침': 'https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulId=33440&efYd=0',
+    '암호모듈 시험 및 검증지침': 'https://www.law.go.kr/행정규칙/암호모듈시험및검증지침',
+    '연도 사이버보안업무 추진계획': 'https://www.law.go.kr/LSW/flDownload.do?flSeq=159087791',
+    '원격업무 통합 보안 매뉴얼': 'https://www.boho.or.kr/kr/bbs/view.do?searchCnd=1&bbsId=B0000127&searchWrd=%EB%B9%84%EB%8C%80%EB%A9%B4&menuNo=205021&pageIndex=1&categoryCode=&nttId=35467',
+    '인공지능 발전과 신뢰기반 조성 등에 관한 기본법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5+%EB%B0%9C%EC%A0%84%EA%B3%BC+%EC%8B%A0%EB%A2%B0+%EA%B8%B0%EB%B0%98+%EC%A1%B0%EC%84%B1+%EB%93%B1%EC%97%90+%EA%B4%80%ED%95%9C+%EA%B8%B0%EB%B3%B8%EB%B2%95',
+    '자체감사활동의 지원 및 대행ㆍ위탁감사에 관한 규칙': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EC%B2%B4%EA%B0%90%EC%82%AC%ED%99%9C%EB%8F%99%EC%9D%98%20%EC%A7%80%EC%9B%90%20%EB%B0%8F%20%EB%8C%80%ED%96%89%E3%86%8D%EC%9C%84%ED%83%81%EA%B0%90%EC%82%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99',
+    '자체감사활동의 지침': 'https://www.law.go.kr/행정규칙',
+    '재난 및 안전관리 기본법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%AC%EB%82%9C+%EB%B0%8F+%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC+%EA%B8%B0%EB%B3%B8%EB%B2%95',
+    '전자정부법 시행령': 'https://www.law.go.kr/법령/전자정부법시행령',
+    '전자정부법': 'https://www.law.go.kr/법령/전자정부법',
+    '정보보안사고(위규) 처리기준(안)': 'https://www.law.go.kr/LSW//flDownload.do?flSeq=133221283&flNm=%5B%EB%B3%84%ED%91%9C+5%5D+%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%93%B1+%EC%A0%95%EB%B3%B4%EB%B3%B4%EC%95%88+%EC%82%AC%EA%B3%A0%28%EC%9C%84%EA%B7%9C%29+%EC%B2%98%EB%A6%AC%EA%B8%B0%EC%A4%80&bylClsCd=200201',
+    '정보보호시스템 평가·인증 등에 관한 고시': 'https://www.law.go.kr/행정규칙',
+    '정보보호시스템 평가ㆍ인증 지침': 'https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulId=33891&efYd=0',
+    '정보시스템 저장매체 불용처리 지침': 'https://www.law.go.kr/LSW/flDownload.do?flSeq=157601189&flNm=%5B%EB%B6%80%EB%A1%9D+3%5D+%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%80%EC%9E%A5%EB%A7%A4%EC%B2%B4+%EB%B6%88%EC%9A%A9%EC%B2%98%EB%A6%AC%EC%A7%80%EC%B9%A8&bylClsCd=200205',
+    '정보통신기기 암호기술 적용지침': 'https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf',
+    '정보통신기반 보호법 시행령': 'https://www.law.go.kr/법령/정보통신기반보호법시행령',
+    '정보통신기반 보호법': 'https://www.law.go.kr/법령/정보통신기반보호법',
+    '정보통신망 이용촉진 및 정보보호 등에 관한 법률': 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률',
+    '정부기능분류시스템(BRM) 운영지침': 'https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do;jsessionid=557VztwBimAhYftvIYsc4Fo3.node30?bbsId=BBSMSTR_000000000016&nttId=18935',
+    '정부기능의 분류 및 관리에 관한 규정': 'https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EC%A0%95%EB%B6%80%EA%B8%B0%EB%8A%A5%EC%9D%98%EB%B6%84%EB%A5%98%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95',
+    '중앙행정기관 등의 자체감사 역량 강화에 관한 규정': 'https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulId=9012423&efYd=0',
+    '지능정보화 기본법': 'https://www.law.go.kr/법령/지능정보화기본법',
+    '지방공무원법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B2%95',
+    '지방교육기능분류시스템 운영지침': 'https://infosnake.net/services/law_search/detail.php?kind=admrul&id=2100000001615',
+    '지방문화원진흥법': 'https://www.law.go.kr/LSW/lsInfoP.do?urlMode=lsInfoP&lsId=000832',
+    '지방자치단체를 당사자로 하는 계약에 관한 법률 시행령': 'https://www.law.go.kr/법령/지방자치단체를당사자로하는계약에관한법률시행령',
+    '책임운영기관의 설치ㆍ운영에 관한 법률': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B1%85%EC%9E%84%EC%9A%B4%EC%98%81%EA%B8%B0%EA%B4%80%EC%9D%98%EC%84%A4%EC%B9%98%E3%86%8D%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0',
+    '초･중등교육법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B4%88%C2%B7%EC%A4%91%EB%93%B1%EA%B5%90%EC%9C%A1%EB%B2%95',
+    '클라우드컴퓨팅 발전 및 이용자 보호에 관한 법률': 'https://www.law.go.kr/법령/클라우드컴퓨팅발전및이용자보호에관한법률',
+    '클라우드컴퓨팅': 'https://www.law.go.kr/법령/클라우드컴퓨팅발전및이용자보호에관한법률',
+    '특정연구기관 육성법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%8A%B9%EC%A0%95%EC%97%B0%EA%B5%AC%EA%B8%B0%EA%B4%80+%EC%9C%A1%EC%84%B1%EB%B2%95',
+    '한국인정기구 운영요령(국가기술표준원 고시)': 'https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulId=76956&efYd=0',
+    '한국인정기구 운영요령': 'https://www.knab.go.kr/',
+    '행정기관 및 공공기관 정보시스템 구축ㆍ운영지침': 'https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80%EB%B0%8F%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B5%AC%EC%B6%95%E3%86%8D%EC%9A%B4%EC%98%81%EC%A7%80%EC%B9%A8',
+    '행정기관 온북 도입 가이드(행정안전부)': 'http://gcsa.or.kr/bbs/board.php?bo_table=notice&wr_id=1412&sst=wr_hit&sod=desc&sop=and&page=1',
+    '형법': 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%98%95%EB%B2%95',
+  
+};
+    '사이버안보업무규정': 'https://www.law.go.kr/법령/사이버안보업무규정',
+    '비상대비자원관리법': 'https://www.law.go.kr/법령/비상대비자원관리법',
+    '보안업무규정 시행규칙': 'https://www.law.go.kr/법령/보안업무규정시행규칙',
+    '국가보안기술연구개발지침': 'https://www.ncsc.go.kr',
+  // 긴 명칭부터 처리하여 짧은 명칭과 중복 링크가 발생하지 않도록 한다.
+  for(const [name, url] of Object.entries(lawLinks).sort((a,b)=>b[0].length-a[0].length)){
+    const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re = new RegExp(`([｢「]${escaped}[｣」])`, 'g');
+    formatted = formatted.replace(re, `<a class="law-link" href="${url}" target="_blank" rel="noopener">$1</a>`);
+  }
+  if(preserveRevision){
+    // 개정 이력 표시 규칙:
+    // 개정·전문개정은 파란색, 신설·본조신설은 초록색, 삭제는 빨간색,
+    // 제목개정은 보라색 배지로 표시한다.
+    formatted = formatted.replace(/<\s*(개정|전문개정|신설|본조신설|삭제)\s*([^>]*)>/g, (match, kind, dates) => {
+      const cls = (kind === '개정' || kind === '전문개정') ? 'revision-amend'
+        : (kind === '신설' || kind === '본조신설') ? 'revision-new' : 'revision-delete';
+      const detail = (dates || '').trim();
+      return `<span class="revision-mark ${cls}">${kind}${detail ? ` ${detail}` : ''}</span>`;
+    });
+    formatted = formatted.replace(/\[(제목개정|전문개정|본조신설)\s*([^\]]*)\]/g, (match, kind, detail) => {
+      const cls = (kind === '제목개정' || kind === '본조제목개정') ? 'revision-title'
+        : kind === '전문개정' ? 'revision-amend' : 'revision-new';
+      return `<span class="revision-mark ${cls}">${kind}${detail ? ` ${detail.trim()}` : ''}</span>`;
+    });
+  } else {
+    // 01 총칙은 기존 표시 방식 유지
+    formatted = formatted.replace(/&lt;(개정|신설|삭제)[^&]*&gt;|<(개정|신설|삭제)[^>]*>/g, '');
+    formatted = formatted.replace(/\[제목개정[^\]]*\]/g, '');
+  }
+  formatted = formatted.replace(/(?<![가-힣])N2SF(?![가-힣])/g, '<a class="law-link" href="https://arche-do.github.io/N2SF-Study-Platform/" target="_blank" rel="noopener">N2SF</a>');
+  return formatted;
+}
+
+const ch05RichData = {
+  "제96조": {
+    "source": "① 상급기관의 장은 관할 하급기관에 대하여 ｢사이버안보업무규정｣ 제11조에 따른 사이버보안훈련 및 시정조치가 원활히 이루어질 수 있도록 지도ㆍ감독하여야 한다. <개정 2026.5.1.>\n\n② 국가정보원장은 ｢사이버안보업무규정｣ 제11조제2항에 따른 통합훈련을 ｢비상대비자원관리법｣ 제14조에 따른 비상대비훈련과 함께 실시할 수 있다.\n\n[전문개정 2021.11.1.]\n[제목개정 2026.5.1.]",
+    "understanding": "제공된 제5장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제97조": {
+    "source": "① 각급기관의 장은 ｢사이버안보업무규정｣ 제12조제1항에 또는 그 밖의 법규에 따라 자체 진단ㆍ점검을 실시할 경우, 다음 각 호를 준수하여야 한다. <개정 2020.7.1., 2021.11.1., 2026.5.1.>\n\n1. 정보통신기기, 정보통신망 또는 이와 관련된 정보시스템의 취약요소를 발굴할 수 있는 전문인력(자체 인력 또는 외부업체 등) 확보 <개정 2026.5.1.>\n2. 국가정보원이 ｢사이버안보업무규정｣ 제6조에 따른 정보공유시스템으로 공유하는 보안권고문 및 진단ㆍ점검 관련 매뉴얼ㆍ가이드라인ㆍ체크리스트 등을 활용 <개정 2026.5.1.>\n3. 기관이 운용 중인 시스템의 중요도ㆍ시급성 등에 따라 중장기 점검계획을 수립 <개정 2026.5.1.>\n4. 위 제1호 내지 제3호에 필요한 관련 예산 등 확보 <신설 2026.5.1.>\n\n② 국가정보원장은 다음 각 호의 어느 하나에 해당하는 경우 ｢사이버안보업무규정｣ 제9조제5항에 따라 사이버보안관리 수준 측정을 실시할 수 있다. 이 경우 사이버공격ㆍ위협행위를 모사(模寫)한 방식으로 취약점을 발굴할 수 있다. <개정 2026.5.1.>\n\n1. ｢사이버안보업무규정｣ 제9조제1항 후단에 따른 보안성 검토 결과의 이행 여부 확인 또는 같은 영 제13조에 따른 사이버보안 실태를 평가하는 경우 <개정 2021.11.1., 2026.5.1.>\n2. ｢전자정부법｣ 제56조제3항 및 ｢공공기록물 관리에 관한 법률 시행령｣ 제5조 등에 따른 보안조치 이행 여부를 확인하고자 하는 경우 <개정 2021.11.1.>\n3. ｢보안업무규정｣ 제35조에 따른 보안측정을 실시하는 경우\n4. 삭제 <2021.11.1.>\n5. 삭제 <2021.11.1.>\n6. 삭제 <2021.11.1.>\n7. 각급기관의 장이 정보통신망에 대한 보안취약점 점검 또는 종합진단이 필요하다고 판단하여 요청하는 경우\n8. 그 밖에 국가정보원장이 국가안보상 필요하다고 판단하는 경우\n\n③ 국가정보원장은 제2항에 따라 사이버보안관리 수준 측정을 실시할 경우 해당 기관의 장에게 측정항목ㆍ일정ㆍ준비사항ㆍ측정 완료 후 조치 등이 포함된 측정계획을 사전 통보하여야 한다. 다만, 정보통신망의 안전성을 확보하여야 할 긴급한 사유가 발생한 경우 사전 통보를 생략할 수 있다. <개정 2026.5.1.>\n\n④ 국가정보원장은 사이버보안관리 수준 측정을 실시한 결과 개선이 필요하다고 판단하는 경우 해당 기관의 장에게 개선조치를 요청할 수 있다. 이 경우 해당 기관의 장은 정당한 사유가 없으면 다음 각 호의 사항을 포함한 조치를 취하여야 한다. <개정 2021.11.1., 2026.5.1.>\n\n1. 기존에 알려지지 않은 새로운 취약점일 경우, 취약점 제거를 위한 관리적ㆍ물리적ㆍ기술적 조치\n2. 해당 보안취약점이 소속 공무원 등의 고의 또는 중과실로 인하여 발생한 경우, 해당 공무원 등에 대한 징계 검토 및 개선조치의 지시\n3. 제2호의 경우 유사 보안위규행위 방지를 위한 소속 공무원 등에 대한 교육 실시\n\n⑤ 국가정보원장은 제한된 기한 내 효과적으로 사이버보안관리 수준 측정을 수행하기 위하여 해당 기관의 장에게 정보통신망 구성도 등의 시스템 정보 제공과 측정용 IP에 대한 시스템 접근권한 등을 요청할 수 있다. 국가정보원장은 측정 종료 시 제출받은 자료를 반납하여야 한다. <신설 2026.5.1.>",
+    "understanding": "제공된 제5장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제97조의2": {
+    "source": "국가정보원장은 각급기관의 장이 제53조의2에 따른 제어시스템을 신규 도입하거나, 중대한 시스템 변경 시 운용 전 단계에서 제어시스템의 안전성을 확인하여야 한다. <개정 2020.7.1., 2026.5.1.>\n\n[제24조제2항에서 이동 <2020.7.1.>]\n[제목개정 2026.5.1.]",
+    "understanding": "제공된 제5장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제97조의3": {
+    "source": "① 국가정보원장은 제20조에 따른 보안기능이 있는 정보통신제품 중에서 다음 각 호 중의 어느 하나에 해당하는 정보통신제품을 도입한 각급기관의 장에게 운용중지를 요청할 수 있다. <개정 2026.5.1.>\n\n1. 사이버안보 위해(危害) 국가ㆍ단체가 개발ㆍ유통에 연계된 경우\n2. 취약점으로 인해 사이버보안을 침해할 수 있는 상당하고 명백한 보안위협이 식별되어 시급한 조치가 필요하다고 판단한 경우\n\n② 제1항에 따라 요청을 받은 기관의 장은 가능한 예산 범위에서 지체 없이 운용을 중단하고 동일 성능의 정보통신제품을 도입하여 대체하여야 한다.\n\n[본조신설 2021.11.1.]",
+    "understanding": "제공된 제5장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제97조의4": {
+    "source": "보안취약점이 발생한 제품에 대하여는 제24조의2제2항에 따른 계약에 따라 시정조치를 하여야 한다.\n\n[본조신설 2026.5.1.]",
+    "understanding": "제공된 제5장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제98조": {
+    "source": "① 국가정보원장은 ｢사이버안보업무규정｣ 제13조, ｢전자정부법｣ 제56조 및 같은 법 시행령 제69조ㆍ제70조, ｢공공기록물 관리에 관한 법률 시행령｣ 제5조 등에 따라 각급기관의 사이버보안실태평가를 실시한다. 다만, 국방부 관할 하급기관에 대해서는 국방부장관과 협의한다. <개정 2020.7.1., 2021.11.1., 2026.5.1.>\n\n② 국가정보원장은 제1항에 따라 평가를 실시할 경우 매년 평가항목ㆍ절차ㆍ시기 등을 정하여 해당 기관의 장에게 통보하여야 한다. <개정 2026.5.1.>",
+    "understanding": "제공된 제5장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제99조": {
+    "source": "① 각급기관의 장은 제98조제2항에 따른 국가정보원장이 배포한 평가항목에 따라 자체평가를 실시하여야 한다. <개정 2026.5.1.>\n\n② 각급기관의 장은 자체평가의 적절성을 입증하기 위하여 필요하다고 판단하는 경우 평가항목별 증빙자료를 국가정보원장에게 제출할 수 있다. <개정 2026.5.1.>",
+    "understanding": "제공된 제5장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제100조": {
+    "source": "① 국가정보원장은 각급기관이 실시한 자체평가에 대한 객관성ㆍ공정성을 확보하기 위하여 해당 기관을 방문하여 자체평가 결과를 검증(이하 “현장실사”라 한다)할 수 있으며 이 경우 관계 전문가를 참여시킬 수 있다. 다만, 국방부 관할 하급기관에 대해서는 국방부장관과 협의한다.\n\n② 국가정보원장은 현장실사를 효율적으로 수행하기 위하여 해당 기관의 장에게 자체평가에 대한 증빙자료 제출, 담당자 면담 등 협조를 요청할 수 있다.\n\n③ 국가정보원장은 현장실사를 할 경우 다음 각 호에 해당하는 사항을 수행할 수 있다.\n\n1. 사이버위기 대응능력 점검\n2. 정보통신망 및 정보시스템 사이버보안관리 수준 측정 <개정 2026.5.1.>\n3. PC 등 단말기ㆍ휴대용저장매체 보안관리 실태 확인\n4. 공무원 등의 사이버보안 기본수칙 숙지 여부 확인 <개정 2026.5.1.>\n\n④ 국가정보원장은 현장실사를 종료한 경우 해당 기관이 제출한 자료를 반납하여야 한다. 다만, 필요한 경우 해당 기관의 장 협조하에 사본 1부를 제출받을 수 있다.",
+    "understanding": "제공된 제5장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제101조": {
+    "source": "① 국가정보원장은 사이버보안실태평가 결과의 적정성 여부를 확인하기 위하여 민ㆍ관 전문가를 활용할 수 있다. <개정 2026.5.1.>\n\n② 국가정보원장은 평가결과를 해당 기관의 장 및 관계기관의 장에 통보하고 정부업무평가에 반영할 수 있다.\n\n③ 제2항에 따라 평가결과를 통보받은 기관의 장은 평가결과에 따른 미비점을 개선ㆍ보완하여 사이버보안 수준을 제고하여야 한다. <개정 2026.5.1.>\n\n④ 국가정보원장으로부터 개선대책을 요청받은 기관의 장은 제3항에 따른 문제점 개선ㆍ보완 결과를 3개월 이내에 국가정보원장에게 통보해야 한다. <신설 2026.5.1.>",
+    "understanding": "제공된 제5장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제101조의2": {
+    "source": "국가정보원장은 국가안보, 국익 및 정부정책에 반영하기 위하여 ｢사이버안보업무규정｣ 제13조제6항에 따라 사이버보안 예산ㆍ인력 현황, 관련 인증ㆍ평가ㆍ점검 등에 관한 사항, 교육 현황 등을 포함한 사이버보안실태평가 결과를 공개할 수 있다.\n\n[본조신설 2026.5.1.]",
+    "understanding": "제공된 제5장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  }
+};
+
+const ch06RichData = {
+  "제102조": {
+    "source": "① 각급기관의 장은 비밀을 소통ㆍ보호하고자 할 경우 국가정보원장이 개발하거나 안전성을 확인한 암호자재를 사용하여야 한다. 또한 비밀이 아닌 중요자료를 보호하고자 할 경우에도 암호자재를 사용할 수 있다.\n\n② 각급기관의 장은 제1항에 따라 암호자재를 사용하고자 할 경우 국가정보원장에게 제113조에 따라 암호자재 지원을 요청하여야 한다. 다만, 암호장비의 경우에는 제114조에 따라 암호장비 사용 승인을 요청하여야 한다. <개정 2020.7.1.>\n\n③ 각급기관의 장은 국가정보원장이 승인하지 아니한 암호자재나 외국에서 생산된 암호기능 탑재시스템을 무단으로 사용하여서는 아니 된다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제103조": {
+    "source": "① 각급기관의 장은 암호자재를 개발ㆍ배부ㆍ운용ㆍ반납 등 취급하는 인원을 암호자재 취급인가자(이하 “암호취급자”라 한다)로 지정ㆍ관리하여야 한다.\n\n② 제1항에 따른 암호취급자는 대한민국 국적 소유자로서 비밀취급인가자에 한하여 ｢보안업무규정｣ 제9조에 따른 암호자재 취급인가권자에 의하여 지정된다.\n\n③ 각급기관의 장은 [서식 제6호]에 따라 암호취급자 현황을 관리하여야 한다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제104조": {
+    "source": "① 각급기관의 장은 각 암호자재에 대하여 운용ㆍ관리를 담당하는 정ㆍ부책임자 및 실무 담당자를 임명하여야 한다. <개정 2026.5.1.>\n\n② 실무담당자는 다음 각 호의 업무를 수행하고, 정ㆍ부책임자는 이를 감독한다. <개정 2026.5.1.>\n\n1. 암호자재 관리기록부 기록ㆍ유지\n2. 암호자재 점검기록부 기록ㆍ유지 및 월 1회 실물 점검\n3. 암호자재 사용자 대상 보안교육\n4. 암호자재 인계인수\n5. 그 밖에 암호자재 보안사고 방지 및 운용 효율화를 위한 제도 시행",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제105조": {
+    "source": "① 각급기관의 장은 ｢보안업무규정｣ 제34조 제2항에 따른 통제구역으로 지정된 장소에서 암호자재를 설치ㆍ운영하여야 한다. 다만, ⅠㆍⅡ급 비밀 소통용 암호자재 중 국가정보원장이 지정한 암호자재는 제106조에 따른 암호실에서 설치ㆍ운용하여야 한다. <개정 2020.7.1.>\n\n② 각급기관의 장은 제1항에도 불구하고 국가정보원장과 사전 협의를 거쳐 승인된 장소 및 운영 방식에 따라 암호자재를 설치ㆍ운영할 수 있다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제106조": {
+    "source": "① 암호실을 운영하는 기관의 장은 암호실을 ｢보안업무규정｣ 제34조 제2항에 따른 통제구역으로 지정하여야 하며 암호취급자 및 국가정보원장이 인가한 자 이외에는 암호실 출입을 허용하여서는 아니 된다. <개정 2020.7.1.>\n\n② 암호실을 운영하는 기관의 장은 [서식 제6호]에 따른 암호실 및 암호취급자 현황 및 [서식 제11호]에 따른 암호실 출입자 기록부에 따라 암호실 출입을 통제하고 그 내용을 기록ㆍ유지하여야 한다.\n\n③ 암호실을 운영하는 기관의 장은 암호실에 출입 제한 표시 이외 암호취급을 나타내는 어떠한 표시도 하여서는 아니 되며 무장경비원을 두어 암호실을 경비하여야 한다. 다만, 무장경비원을 둘 수 없을 경우에는 이에 준하는 보안대책을 수립ㆍ시행하여야 한다.\n\n④ 암호실을 운영하는 기관의 장은 연 1회 이상 암호실에 대한 보안점검을 실시하여야 한다. 이 경우 국가정보원장에게 지원을 요청할 수 있다.\n\n⑤ 암호실을 운영하는 기관의 장은 암호실을 자체 절차에 따라 폐쇄할 수 있다. 이 경우 암호실 폐쇄로 인하여 더 이상 사용하지 않는 암호자재는 즉시 배부기관의 장에게 반납하여야 한다.\n\n⑥ 각급기관의 장은 암호실을 설치하거나 폐쇄한 경우 그 내용을 국가정보원장에게 통보하여야 한다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제107조": {
+    "source": "① 각급기관의 장은 암호문을 평문과 분리 보관하여야 한다.\n\n② 각급기관의 장은 동일 내용을 암호문과 평문으로 이중 송신하거나 암호문을 전송한 후 이를 다시 평문으로 문의하는 등 암호문과 평문을 혼용하여서는 아니 된다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제108조": {
+    "source": "① 각급기관의 장은 어떠한 경우에도 암호자재를 복제ㆍ복사하거나 다른 기관이나 개인에게 임의로 대여하여서는 아니 된다.\n\n② 각급기관의 장은 암호자재를 외국인ㆍ외국기관(주한외국인ㆍ외교공관 및 외국군을 포함한다)에 제공하거나 외국으로 무단 반출하여서는 아니 된다. 다만, 불가피한 경우 국가정보원장에게 사전 승인을 받은 후 제공하거나 반출할 수 있다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제109조": {
+    "source": "① 각급기관의 장은 암호자재와 관련한 사항을 비(非)인가자에게 공개하거나 공개된 장소에서 토의하여서는 아니 된다.\n\n② 각급기관의 장은 암호자재와 관련한 사항을 학술ㆍ논문지, 간행물, 전시회 또는 공개된 정보통신망 등을 통해 공개하여서는 아니 된다.\n\n③ 각급기관의 장은 제1항 및 제2항에도 불구하고 관련 사항 공개나 토의가 필요한 경우에는 국가정보원장에게 사전 승인을 받은 후 참석자들로 하여금 [서식 제7호]에 따른 서약서 징구 등 보안조치를 실시하여야 한다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제110조": {
+    "source": "① 각급기관의 장은 암호자재의 사용 승인 및 지원, 운용관리 등에 관한 문서를 생산하고자 할 경우 ｢보안업무규정 시행규칙｣ 제17조에 따른 기본분류지침표에 따라 Ⅲ급비밀로 생산하여야 한다. 다만, ⅠㆍⅡ급 비밀로 분류된 내용이 포함될 경우 ⅠㆍⅡ급 비밀로 생산할 수 있다.\n\n② 각급기관의 장은 암호자재 및 암호알고리즘과 관련한 문서를 국가정보원장에게 제출하고자 할 경우 관계 중앙행정기관의 장 또는 시ㆍ도를 거쳐 제출하여야 한다. <신설 2020.7.1.>",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제110조의2": {
+    "source": "① 국가정보원장은 다음 각 호의 업무 중 국방부 관련 사항은 국방부장관에게 위탁할 수 있다. <개정 2026.5.1.>\n\n1. 제108조 제2항에 따른 암호장비 국외반출 중에서 외국인ㆍ외국기관에 제공하는 경우를 제외한 국외반출에 대한 승인\n2. 제114조 제1항부터 제3항까지에 따른 암호장비 사용 승인\n3. 제127조 제2항부터 제3항까지에 따른 암호장비 파기 승인\n\n② 국방부장관은 제1항에 대한 업무를 수행함에 있어 해당 승인 이력을 매년 1.25까지 국가정보원장에게 통보하여야 한다. <신설 2026.5.1.>\n\n[본조신설 2021.11.1.]",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제111조": {
+    "source": "① 국가정보원장은 ｢보안업무규정｣ 제7조에 따라 각급기관에서 사용할 암호자재를 개발ㆍ제작한다. 다만, Ⅲ급비밀 소통용 암호자재에 대하여는 국가정보원장이 필요하다고 인정되는 경우 각급기관의 장에게 자체적으로 개발ㆍ제작하게 할 수 있다.\n\n② 각급기관의 장은 신규 암호자재의 개발 또는 기존 암호자재의 성능 개선 등이 필요하다고 판단하는 경우 국가정보원장에게 개발 또는 성능 개선을 요청할 수 있다.\n\n③ 각급기관의 장은 제1항에 따라 Ⅲ급비밀 소통용 암호자재를 자체적으로 개발ㆍ제작할 경우 사전에 다음 각 호의 사항을 포함한 개발계획을 국가정보원장에게 제출하여야 한다.\n\n1. 필요성\n2. 용도 및 보호대상\n3. 개발계획 및 추진일정\n4. 개발 관련 보안대책\n\n④ 각급기관의 장은 제3항에 따라 암호자재를 자체적으로 개발할 경우 최종 완료 이전에 다음 각 호의 사항을 포함한 개발 결과를 국가정보원장에게 제출하여 안전성 확인 및 승인을 받아야 한다. 국가정보원장이 안전성을 확인한 결과 미비점이 발견된 경우 해당 기관의 장은 이를 개선 조치하여야 한다.\n\n1. 암호자재 명칭\n2. 개발업체\n3. 암호알고리즘\n4. 설계서 및 소스코드\n5. 그 밖에 국가정보원장이 요청하는 자료\n\n⑤ 각급기관의 장은 제4항에 따라 Ⅲ급비밀 소통용 암호자재를 개발 완료하거나 개발된 암호자재를 변경하는 경우 국가정보원장에게 해당 결과물을 제출하여야 한다.\n\n⑥ 기타 암호자재의 개발 및 제작과 관련한 절차는 ｢보안업무규정｣ 제7조 및 국가정보원장이 배포한 ｢국가보안기술연구개발지침｣을 준수하여야 한다. <개정 2020.7.1., 2021.11.1.>",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제112조": {
+    "source": "① 국가정보원장은 제111조에 따라 암호자재가 개발 완료된 경우 암호자재를 운용하고자 하는 정보통신망과 연계되는 시스템의 특성 등을 고려하여 암호자재 소통 및 관리 등급을 정하여야 한다.\n\n② 국가정보원장은 암호자재가 운용되는 과정에서 운용환경 변화 등을 고려하여 소통 및 관리 등급을 조정할 수 있다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제113조": {
+    "source": "① 각급기관의 장은 국가정보원장이 제작ㆍ지원하는 암호자재가 필요할 경우 다음 각 호의 사항을 포함한 문서를 제출하고 지원을 요청할 수 있다.\n\n1. 사용목적 및 보호대상\n2. 암호자재 종류 및 명칭\n3. 소요량 및 산출근거\n4. 사용기간 및 장소\n5. 사용(운용)자 직책ㆍ성명\n6. 보안대책\n\n② 국가정보원장이 제작ㆍ지원하는 암호자재를 매년 반복하여 지원받는 기관의 장은 [서식 제8호]에 따른 암호자재 신청서를 매년 1.25까지 국가정보원장에게 제출하여야 한다. 이 경우 제1항의 절차를 생략할 수 있다.\n\n[제목개정 2020.7.1.]\n[제114조에서 이동, 종전 제113조는 제114조로 이동 <2020.7.1.>]",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제114조": {
+    "source": "① 각급기관의 장은 암호장비 제작업체로부터 암호장비를 구입하여 사용하고자 할 경우 다음 각 호의 사항을 포함한 문서를 국가정보원장에게 제출하고 사용 승인을 받아야 한다. <개정 2020.7.1.>\n\n1. 사용목적 및 보호대상\n2. 암호장비 종류 및 명칭\n3. 소요량 및 산출근거\n4. 설치장소, 사용(운용)자 직책ㆍ성명\n5. 정보통신시스템 제원\n6. 정보통신망 구성도\n7. 보안대책\n\n② 국가정보원장은 제1항에 따라 제출된 문서를 검토한 후 해당 기관의 장에게 사용을 승인하고 암호장비 제작업체에게 암호장비를 제작ㆍ납품하도록 승인하여야 한다. <개정 2020.7.1.>\n\n③ 제2항에 따라 암호장비 사용 승인을 받은 기관의 장은 암호장비 사용목적 및 보호대상 변경 등 변동사항이 발생할 경우 국가정보원장에게 변경 사용 승인을 받아야 하며 승인받은 후 6개월 이내에 설치하지 아니할 경우 관련 내용을 국가정보원장에게 통보하여야 한다. <개정 2020.7.1.>\n\n④ 제2항 및 제3항에 따른 암호장비 사용기관의 장은 암호장비를 이용한 응용시스템을 개발하고자 할 경우 설계 단계에서부터 국가정보원장과 세부사항을 협의하고 개발 완료 이전에 암호장비를 이용한 개발 결과물에 대한 적절성ㆍ안전성 시험ㆍ평가를 국가정보원에 요청하고 확인하여야 한다. <신설 2021.11.1.> <개정 2026.5.1.>\n\n⑤ 제4항과 관련하여 국가정보원장은 국가보안기술연구소에 관련 업무에 대하여 지원을 요청할 수 있다. <신설 2026.5.1.>\n\n[제목개정 2020.7.1.]\n[제113조에서 이동, 종전 제114조는 제113조로 이동 <2020.7.1.>]",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제115조": {
+    "source": "각급기관의 장은 제114조에 따라 암호장비를 도입하는 과정에서 검사가 필요할 경우 해당 기관의 장 책임하에 실시할 수 있다. 다만, 암호처리부에 대한 검사는 국가정보원장에게 요청하여야 한다. <개정 2020.7.1.>",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제116조": {
+    "source": "① 각급기관의 장은 외국기관 또는 외국군(軍)과의 통신 및 외국산 무기체계 도입을 위하여 외국산 암호자재ㆍ장비를 사용하고자 할 경우 사전 국가정보원장과 추진경위ㆍ현황 및 보안대책에 대하여 협의하여야 한다. <개정 2020.7.1., 2026.5.1.>\n\n② 제1항에 따라 외국산 암호자재ㆍ장비를 설치ㆍ사용할 경우 해당 국가와의 협정에 따라 해당 기관의 장 책임하에 운용ㆍ관리한다. <개정 2020.7.1.>\n\n[제목개정 2020.7.1.]",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제117조": {
+    "source": "각급기관의 장은 제113조 및 제114조에 따라 암호자재ㆍ장비를 사용할 경우 국가정보원장이 지원하거나 사용 승인한 목적 이외 교육ㆍ시험 등 다른 목적으로 사용하여서는 아니 된다. 다만, 사용이 필요할 경우 국가정보원장에게 변경 사용 승인을 요청하여야 한다. <개정 2020.7.1., 2026.5.1.>",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제118조": {
+    "source": "① 각급기관의 장은 암호자재를 운용할 경우 다음 각 호의 사항을 준수하여 운영 및 관리하여야 한다. <개정 2020.7.1.>\n\n1. ｢보안업무규정 시행규칙｣ 제5조 제2항 및 [별지 제3호 서식]에 따른 암호자재 관리기록부의 기록ㆍ유지\n2. ｢보안업무규정 시행규칙｣ 제5조 제5항에 따른 주 1회 점검 및 [별지 제4호 서식]에 따른 암호자재 점검기록부 기록ㆍ유지와 월 1회 확인\n3. 이 지침 [서식 제9호]에 따른 지편자재 사용기록부의 기록ㆍ유지\n4. 암호자재를 배부ㆍ반납 등 취급할 경우에는 ｢보안업무규정 시행규칙｣ 제4조 제4항 및 [별지 제2호 서식]에 따른 암호자재 증명서 작성\n\n② 각급기관의 장은 제1항에 따른 기록부 및 증명서를 다음 각 호에 따라 보관하여야 한다. <개정 2020.7.1.>\n\n1. 암호자재 관리기록부: 새로운 관리부철로 옮겨서 관리할 경우, 기존 관리부철 5년간 보관\n2. 암호자재 점검기록부: 최근 5년간 점검기록 보관\n3. 지편자재 사용기록부 및 암호자재 증명서: 해당 암호자재를 반납하거나 파기한 후 5년간 보관\n\n③ 각급기관의 장은 암호자재 외부에 운용상의 기능, 형식승인번호, 기관번호 및 일련번호를 제외한 어떠한 표지도 하여서는 아니 된다. 다만, 암호자재가 다른 장비에 내장되어 오인파기나 관리소홀이 우려되는 경우 경고문구 등 표지를 부착할 수 있다.\n\n④ 각급기관의 장은 암호자재의 암호체계 및 키 운용체계와 관련된 문서와 암호자재의 고유명칭, 제원, 대상국소 및 수량 등 운용현황이 기록된 문서를 비밀로 분류ㆍ관리하여야 한다.\n\n⑤ 각급기관의 장은 암호자재를 업무시간에 사용 가능하도록 별도 관리하되 업무종료 이후에는 이중캐비닛 또는 금고에 보관하여야 한다. 다만, 국가정보원장과 사전 협의를 통해 승인된 장소 및 운영 방식에 따라 설치ㆍ운용하는 암호자재는 그러하지 아니할 수 있다.\n\n⑥ 각급기관의 장은 암호자재를 보관함에 보관할 경우 암호자재 이외 비밀 또는 문건을 혼합 보관하여서는 아니 되며 현용 암호자재는 예비용 및 운용기간이 만료된 암호자재와 구분ㆍ보관하여야 한다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제119조": {
+    "source": "① 각급기관의 장은 제118조 제1항에 따른 각종 기록부 및 증명서를 전자적 방법으로 작성ㆍ관리할 수 있으며, 이를 위하여 관리시스템을 구축ㆍ운영할 수 있다. <개정 2020.7.1.>\n\n② 각급기관의 장은 제1항에 따라 기록부 및 증명서를 전자적 방법으로 관리할 경우 내용의 위조ㆍ변조ㆍ훼손 및 유출 등을 방지하기 위하여 암호화 등 보안대책을 수립ㆍ시행하여야 한다.\n\n③ 국가정보원장은 ｢보안업무규정｣ 제3조의2에 따라 제2항에 따른 보안대책의 적절성을 확인할 수 있다. <개정 2020.7.1.>",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제119조의2": {
+    "source": "① 국가정보원장은 암호자재와 관련된 정보를 전자적 방법으로 관리할 수 있도록 암호자재종합관리시스템(이하 ‘암호자재종합관리시스템’이라 한다)을 구축ㆍ운영할 수 있다.\n\n② 국가정보원장은 암호자재종합관리시스템의 효율적인 구축ㆍ운영 및 활용 촉진을 위하여 다음 각 호의 업무를 수행할 수 있다.\n\n1. 암호자재종합관리시스템의 구축ㆍ운영에 관한 연구개발 및 기술지원\n2. 암호자재종합관리시스템의 구축을 위한 공동사업\n3. 암호자재종합관리시스템을 이용한 정보의 공동활용 촉진\n4. 그 밖에 암호자재종합관리시스템의 효율적인 구축ㆍ운영 및 활용 촉진을 위하여 국가정보원장이 필요하다고 인정하는 업무\n\n③ 국가정보원장은 암호자재종합관리시스템의 안전하고 효율적인 구축ㆍ운영 및 활용 촉진을 위하여 관련된 사업자ㆍ기관 또는 단체와의 협의체를 구성ㆍ운영할 수 있다.\n\n④ 각급기관의 장은 암호자재 관련 정보를 관리하는 과정에서 기밀성, 무결성, 인증, 부인방지 등 보안성을 확보하여야 하며 제102조부터 제130조까지의 암호자재 관련 업무를 암호자재종합관리시스템을 통해 수행할 수 있다.\n\n[본조신설 2026.5.1.]",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제120조": {
+    "source": "① 각급기관의 장은 암호자재를 배부ㆍ반납할 경우 암호취급자가 직접 취급하도록 하여야 한다. 다만, 부득이한 경우 국가정보원장이 지정하는 방법으로 배부ㆍ반납할 수 있다.\n\n② 각급기관의 장은 암호취급자가 직접 배부ㆍ반납할 수 없을 경우 비밀취급인가자 중 정책임자의 위임장을 소지한 자에게 이를 대행하게 할 수 있다.\n\n③ 각급기관의 장은 암호자재를 운반ㆍ전시 등을 하고자 할 경우 분실ㆍ피탈 등을 방지하기 위한 보안대책을 수립ㆍ시행하여야 한다.\n\n④ 암호취급자는 암호자재를 배부ㆍ반납하고자 할 경우 암호자재 증명서 2부를 작성하여 배부(반납)자 및 수령자가 각각 서명한 후 1부씩 보관하여야 한다.\n\n⑤ 암호자재 배부(반납)자 및 수령자는 암호자재 증명서상의 명칭ㆍ수량ㆍ등록번호 등이 실물과 일치하는지를 반드시 확인하여야 한다.\n\n⑥ 각급기관의 장은 암호자재의 운반ㆍ전시 도중 보호조치가 필요할 경우 가까운 경찰서나 군(軍)부대에 지원을 요청할 수 있으며 요청받은 기관의 장은 이를 지원하여야 한다.\n\n⑦ 각급기관의 장은 암호자재의 운반ㆍ전시 도중 사고가 발생한 경우 즉시 국가정보원장에게 통보하여 필요한 조치를 취할 수 있도록 하여야 한다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제121조": {
+    "source": "① 암호자재를 제작한 기관의 장은 정기적인 교체, 사고 발생 등의 사유로 예비용 암호자재를 현용으로 변경ㆍ사용하고자 할 경우 관련 내용을 Ⅲ급비밀로 작성하여 해당 암호자재를 사용하는 기관의 장에게 통보하여야 한다.\n\n② 제1항에 따라 변경 내용을 통보받은 기관의 장은 해당 암호자재를 사용하는 부서 및 소속ㆍ산하기관에 신속히 전달하고 운용기간이 만료된 암호자재는 제작기관의 장에게 반납하여야 한다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제122조": {
+    "source": "① 각급기관의 장은 암호자재를 운용ㆍ관리하는 정ㆍ부책임자 및 실무담당자를 교체할 경우 다음 각 호의 사항을 포함한 운용현황에 대하여 인계인수를 실시하여야 하며 암호자재 관리기록부의 최종 기록 여백에 인계인수 사항을 기록ㆍ유지하여야 한다.\n\n1. 암호자재 종류 및 수량\n2. 납봉 또는 봉인표지 이상(異常) 유무\n3. 암호자재 정상 작동 여부\n4. 암호자재 운용법 등 관련 자료 이상(異常) 유무\n\n② 각급기관의 장은 암호자재를 운용ㆍ관리하는 정ㆍ부책임자 및 실무담당자가 1개월 이상 직무를 수행할 수 없을 경우 암호취급자 중에서 그 직무를 대행할 정ㆍ부책임자 및 실무담당자를 별도로 지정하고 제1항에 따른 인계인수를 실시하여야 한다.\n\n③ 제1항 및 제2항에 따른 인계인수 관련 사항은 해당 기관의 실정에 따라 소속 부서의 장 또는 소속된 기관의 장이 확인하여야 한다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제123조": {
+    "source": "암호자재를 운용하는 기관의 장은 [서식 제10호]에 따른 암호자재 운용관리 현황을 작성하여 매년 1.25까지 국가정보원장에게 제출하여야 한다.",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제124조": {
+    "source": "① 국가정보원장은 각급기관의 암호자재 운용ㆍ관리실태에 대하여 정기 또는 수시로 점검할 수 있다.\n\n② 국가정보원장은 제1항에 따라 점검한 결과 취약요인을 발견한 경우 관련 사항을 해당 기관의 장에게 통보하여야 하며 해당 기관의 장은 이에 대하여 개선 조치하여야 한다.\n\n③ 국가정보원장은 암호자재 운용관리실태 점검이 필요하다고 판단할 경우 각급기관의 장에게 해당 기관 책임하에 자체 점검을 실시하도록 요청할 수 있다. <신설 2021.11.1.> <개정 2026.5.1.>\n\n④ 국가정보원장은 제3항에 따른 점검 결과에 따라 개선이 필요하다고 판단하는 경우 해당 기관의 장에게 개선 조치를 요청할 수 있다. 이 경우 해당 기관의 장은 특별한 사유가 없는 한 개선 조치하여야 하며 국가정보원장은 그 이행 여부를 확인할 수 있다. <신설 2021.11.1.>\n\n⑤ 국가정보원장은 운용관리실태 점검을 수행하는 데 필요한 가이드라인을 각급기관의 장에게 배부할 수 있다. <신설 2021.11.1.> <개정 2026.5.1.>\n\n⑥ 국가정보원장은 제3항에도 불구하고 각급기관의 장이 요청하는 경우 합동점검을 지원할 수 있다. <신설 2021.11.1.>\n\n[제목개정 2021.11.1.]",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제125조": {
+    "source": "각급기관의 장은 암호자재의 오인ㆍ소각ㆍ소실ㆍ분실 또는 누설 등 사고 발생을 알게 된 경우 관련 사실을 즉시 국가정보원장에게 통보하여 암호자재 사용 중지 등 조치방법을 지원받아야 한다. <개정 2026.5.1.>",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제126조": {
+    "source": "① 각급기관의 장은 암호장비를 정비하고자 할 경우 암호장비 제작업체를 통해 정비하여야 한다. 다만, 국가정보원장이 제작ㆍ지원한 암호장비의 경우 예비용 암호장비로 교체하거나 국가정보원장에게 교체를 요청하여야 한다. <개정 2026.5.1.>\n\n② 각급기관의 장은 암호장비 중에서 암호처리부가 아닌 일반 부분에 대하여는 자체적으로 정비할 수 있다. 이 경우 다음 각 호의 사항을 포함한 보안대책을 수립ㆍ시행하여야 한다. <개정 2026.5.1.>\n\n1. 정비 장소는 ｢보안업무규정｣ 제34조 제2항에 따른 통제구역으로 지정 <개정 2020.7.1.>\n2. 암호취급자에 의한 정비 실시\n3. 자체 정비 절차 수립",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제127조": {
+    "source": "① 각급기관의 장은 암호자재 운용이 불필요하거나 폐기하고자 할 경우 자체 파기하지 아니하고 암호자재 제작기관의 장 또는 국가정보원장에게 반납하여야 한다.\n\n② 각급기관의 장은 제1항에도 불구하고 자체 파기를 하고자 할 경우 다음 각 호의 사항을 포함한 문서를 국가정보원장에게 제출하고 승인을 받은 후 파기할 수 있다.\n\n1. 파기 일시 및 장소\n2. 암호자재의 명칭ㆍ수량 및 등록번호\n3. 파기 사유 및 방법\n4. 파기자 및 참여자의 직위(직급)ㆍ성명\n\n③ 각급기관의 장은 제2항에 따라 암호자재를 자체 파기할 경우 각 파기 대상 암호자재의 실물사진, 안전한 이송, 완전한 융해 여부 확인 등 파기 전(全) 과정을 채증하여 국가정보원장에게 통보하여야 한다. 이 경우 하급기관의 장은 관계 상급기관의 장을 거쳐 통보하여야 한다. <개정 2020.7.1.>\n\n④ 각급기관의 장은 긴급사태 발생 등 사유로 암호자재를 안전하게 관리할 수 없을 경우 ｢보안업무규정 시행규칙｣ 제7조에 따라 긴급 파기할 수 있다. 이를 위하여 다음 각 호의 사항을 포함한 긴급 파기계획을 평상시 수립하여야 한다.\n\n1. 긴급 파기 지시 전달체계\n2. 파기담당관 및 채증담당관\n3. 암호자재별 반드시 파기하여야 할 부품 또는 위치ㆍ방법",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  },
+  "제127조의2": {
+    "source": "각급기관의 장은 비밀의 소통ㆍ보호에 있어서 다음 각 호의 어느 하나에 해당하는 경우 제1절부터 제5절까지에도 불구하고 국가정보원장과 사전 협의하여 암호자재 이외의 물리적ㆍ기술적ㆍ관리적 보안대책을 적용할 수 있다.\n\n1. 인공지능시스템에 암호자재 사용이 기술적으로 곤란하거나 암호자재 사용 시 인공지능시스템의 구축 목적을 달성할 수 없을 정도의 중대한 제한을 초래하는 경우\n2. 국방무기체계 운영환경에서 물리적으로 암호자재 사용이 곤란한 경우\n\n[본조신설 <2026.5.1.>]",
+    "understanding": "제공된 제6장 조문 원문을 수록했습니다. 별도의 해설은 추가하지 않았습니다.",
+    "requirements": "제공된 조문 원문에 별도의 요구사항 분석 문안은 포함되어 있지 않습니다.",
+    "practice": "제공된 조문 원문에 별도의 실무 적용 절차는 포함되어 있지 않습니다.",
+    "evidence": "제공된 조문 원문에 별도의 산출물·증빙 목록은 포함되어 있지 않습니다."
+  }
+};
+
+const ch04RichData = {
+  "제87조": {
+    "source": "① 각급기관의 장은 다음 각 호의 어느 하나에 해당하는 정보통신시설 및 장소를 ｢보안업무규정｣ 제34조에 따른 보호지역으로 지정ㆍ관리하여야 한다. <개정 2020.7.1.>\n\n1. 암호실ㆍ정보통신실\n2. 통합데이터센터\n3. 암호자재 개발ㆍ설치 및 정비 장소\n4. 국가비상통신 등 중요통신망의 교환국, 회선집중국 또는 중계국\n5. 보안관제센터, 백업센터 및 중요정보통신시설을 집중 제어하는 국소\n6. 그 밖에 보안관리가 필요하다고 인정되는 정보시스템 설치 장소\n\n② 각급기관의 장은 제1항에 따라 보호지역으로 지정된 정보통신시설 및 장소에 대한 보안대책을 수립하고자 할 경우 다음 각 호에 해당하는 사항을 포함하여야 한다. <개정 2020.7.1.>\n\n1. 방재대책 및 외부로부터의 위해(危害) 방지대책\n2. 상시 이용하는 출입문은 한 곳으로 정하고 이중잠금장치 설치\n3. 출입자 식별ㆍ인증 등을 위한 출입문 보안장치 설치 및 주ㆍ야간 감시대책\n4. 휴대용저장매체를 보관할 수 있는 용기 비치\n5. 정보시스템의 안전지출 및 긴급파기 계획 수립\n6. 관리책임자 및 자료ㆍ장비별 취급자 지정ㆍ운영\n7. 정전에 대비한 비상전원 공급 및 시스템의 안정적 중단 등 전력관리 대책\n8. 비상조명장치 등 비상탈출 대책\n9. 카메라 장착 휴대폰 등을 이용한 불법촬영 방지대책\n\n③ 여러 기관의 정보자원을 통합ㆍ운영하는 기관의 장은 해당 기관의 보안요구사항을 반영하여 보안대책을 수립한 후 이를 국가정보원장과 협의하여 시행하여야 한다.",
+    "understanding": "제공된 제4장 조문 원문을 기준으로 확인합니다. 별도 해설은 제공되지 않았습니다.",
+    "requirements": "제공된 원문에는 별도의 요구사항 분석 문안이 포함되어 있지 않습니다.",
+    "practice": "제공된 원문에는 별도의 실무 적용 문안이 포함되어 있지 않습니다.",
+    "evidence": "제공된 원문에는 별도의 산출물·증빙 문안이 포함되어 있지 않습니다."
+  },
+  "제88조": {
+    "source": "① 각급기관의 장은 외부인이 정보통신시설을 방문할 경우 반드시 신원을 확인하고 보안교육 및 보안검색 후 출입을 허용하여야 한다.\n\n② 각급기관의 장은 불가피한 경우를 제외하고는 정보통신시설에 대한 관람 및 견학은 지양하고 외국인의 출입은 금지한다. 다만, 외국인의 출입이 꼭 필요한 경우 국가정보원장과 사전 협의하여 출입을 허용할 수 있으며 국방부 관할 하급기관에 대해서는 국방부장관이 정한다.\n\n③ 재외공관의 장은 재외공관의 정보통신시설에 대해 외국인의 출입이 꼭 필요하다고 판단하는 경우 공관사이버보안담당관 입회하에 출입하도록 허용할 수 있다. 이 경우 재외공관의 장은 출입한 외국인의 출입목적ㆍ일시ㆍ장소ㆍ인원 정보를 5년 이상 기록ㆍ유지하여야 한다. <개정 2026.5.1.>",
+    "understanding": "제공된 제4장 조문 원문을 기준으로 확인합니다. 별도 해설은 제공되지 않았습니다.",
+    "requirements": "제공된 원문에는 별도의 요구사항 분석 문안이 포함되어 있지 않습니다.",
+    "practice": "제공된 원문에는 별도의 실무 적용 문안이 포함되어 있지 않습니다.",
+    "evidence": "제공된 원문에는 별도의 산출물·증빙 문안이 포함되어 있지 않습니다."
+  },
+  "제89조": {
+    "source": "① 각급기관의 장은 업무상 목적으로 불특정 사람 또는 사물을 촬영한 영상을 유ㆍ무선 정보통신망으로 전송ㆍ저장ㆍ분석하는 CCTVㆍIP카메라ㆍ이동형 영상촬영장비ㆍ중계서버ㆍ관제서버ㆍ관리용 PC 등의 기기ㆍ장비(이하 “영상정보처리기기”라 한다)를 설치ㆍ운용하고자 할 경우 운영자의 계정ㆍ비밀번호 설정 등 인증대책을 수립하고 특정 IP주소에서만 접속 허용 등 비(非)인가자 접근통제 대책을 수립ㆍ시행하여야 한다.\n\n② 각급기관의 장은 영상정보처리기기를 통합ㆍ운용하는 시설(이하 “영상관제상황실”이라 한다)을 운영하고자 할 경우 영상관제상황실을 ｢보안업무규정｣ 제34조제2항에 따른 제한구역 또는 통제구역으로 지정ㆍ관리하고 출입통제장치를 운용하여야 한다. <개정 2020.7.1.>\n\n③ 영상정보처리기기 관리자는 영상정보처리기기를 민감등급 또는 기밀등급 정보시스템으로 분류하여야 한다. 다만, 부득이하게 공개등급 정보시스템과 연결ㆍ사용하여야 할 경우 전송 내용을 암호화 및 접근통제 등 보안대책을 강구하여야 한다. <개정 2026.5.1.>\n\n④ 영상정보처리기기 관리자는 제1항부터 제3항까지와 관련한 보안대책의 적절성을 수시 점검ㆍ보완하여야 한다.\n\n⑤ 기타 영상정보처리기기 보안과 관련한 사항은 국가정보원장이 배포한 ｢국가 공공기관 영상정보처리기기 도입ㆍ운영 가이드라인｣ 및 ｢안전한 정보통신환경 구현을 위한 네트워크 구축 가이드라인｣을 준수하여야 한다. <개정 2020.7.1.>",
+    "understanding": "제공된 제4장 조문 원문을 기준으로 확인합니다. 별도 해설은 제공되지 않았습니다.",
+    "requirements": "제공된 원문에는 별도의 요구사항 분석 문안이 포함되어 있지 않습니다.",
+    "practice": "제공된 원문에는 별도의 실무 적용 문안이 포함되어 있지 않습니다.",
+    "evidence": "제공된 원문에는 별도의 산출물·증빙 문안이 포함되어 있지 않습니다."
+  },
+  "제90조": {
+    "source": "① 각급기관의 장은 RFID시스템(대상이 되는 사물 등에 RFID 태그를 부착하고 전파를 사용하여 해당 사물 등의 식별정보 및 주변환경정보를 인식하여 각 사물 등의 정보를 수집ㆍ저장ㆍ가공 및 활용하는 시스템을 말한다)을 구축하여 중요정보를 소통하고자 할 경우 다음 각 호의 사항을 포함한 보안대책을 수립ㆍ시행하여야 한다.\n\n1. RFID시스템(태그 및 리더기를 포함한다) 분실ㆍ탈취 대비 및 백업대책\n2. 태그정보 최소화 대책\n3. 장치 및 운용자 인증, 중요정보 암호화 대책\n\n② RFID시스템 관리자는 제1항과 관련한 보안대책의 적절성을 수시 점검ㆍ보완하여야 한다.\n\n③ 기타 RFID 보안과 관련한 사항은 국가정보원장이 배포한 ｢RFID 보안관리 실무매뉴얼｣을 준수하여야 한다.",
+    "understanding": "제공된 제4장 조문 원문을 기준으로 확인합니다. 별도 해설은 제공되지 않았습니다.",
+    "requirements": "제공된 원문에는 별도의 요구사항 분석 문안이 포함되어 있지 않습니다.",
+    "practice": "제공된 원문에는 별도의 실무 적용 문안이 포함되어 있지 않습니다.",
+    "evidence": "제공된 원문에는 별도의 산출물·증빙 문안이 포함되어 있지 않습니다."
+  },
+  "제91조": {
+    "source": "① 각급기관의 장은 디지털복합기(디지털복사기 등도 포함한다. 이하 “복합기”라 한다)를 설치ㆍ운용하고자 할 경우 복합기 내 저장매체가 있거나 장착이 가능한 경우 자료 유출을 방지하기 위하여 자료 완전삭제 또는 디스크 암호화 기능이 탑재된 복합기를 도입하여야 한다.\n\n② 복합기 관리자는 제1항에 따라 복합기를 설치ㆍ운용할 경우 다음 각 호의 사항을 포함한 보안대책을 수립ㆍ시행하여야 한다.\n\n1. 암호화 저장 기능이 있는 경우 해당 기능 사용\n2. 정기적으로 저장된 작업 내용(출력ㆍ스캔 등) 완전삭제\n3. 공유저장소 사용 제한 및 접근제어\n4. 고정 IP주소 설정, 불필요한 서비스 제거 또는 비활성화 및 디폴트 계정ㆍ비밀번호 변경 <개정 2026.5.1.>\n\n③ 복합기 관리자는 다음 각 호의 어느 하나에 해당하는 경우 복합기의 저장매체에 저장된 자료를 완전삭제하여야 한다.\n\n1. 복합기 사용연한이 경과하여 폐기ㆍ양여할 경우\n2. 복합기 무상보증기간 중 저장매체 또는 복합기 전체를 교체할 경우\n3. 고장 수리를 위한 외부 반출 등의 사유로 해당 기관이 복합기의 저장매체를 통제ㆍ관리할 수 없는 장소로 이동할 경우\n4. 그 밖에 저장자료의 삭제가 필요하다고 판단되는 경우\n\n④ 복합기 관리자는 소모품 교체 등 복합기 유지보수를 할 경우 부서분임사이버보안담당관의 입회ㆍ감독하에 실시하고 저장매체의 무단 교체 등을 예방하여야 한다. <개정 2026.5.1.>\n\n⑤ 복합기 관리자는 복합기를 통해 기밀ㆍ민감ㆍ공개등급 도메인 간 접점이 발생하지 않도록 보안대책을 수립ㆍ시행하여야 한다. <개정 2026.5.1.>\n\n⑥ 사이버보안담당관은 소속된 기관의 저장매체가 장착되어 있는 복합기 운용과 관련한 보안대책의 적절성을 수시 점검ㆍ보완하여야 한다. <개정 2026.5.1.>\n\n⑦ 기타 복합기 보안과 관련한 사항은 국가정보원장이 배포한 ｢정보시스템 저장매체 불용처리 지침｣을 준수하여야 한다.",
+    "understanding": "제공된 제4장 조문 원문을 기준으로 확인합니다. 별도 해설은 제공되지 않았습니다.",
+    "requirements": "제공된 원문에는 별도의 요구사항 분석 문안이 포함되어 있지 않습니다.",
+    "practice": "제공된 원문에는 별도의 실무 적용 문안이 포함되어 있지 않습니다.",
+    "evidence": "제공된 원문에는 별도의 산출물·증빙 문안이 포함되어 있지 않습니다."
+  },
+  "제92조": {
+    "source": "① 각급기관의 장은 인위적 또는 자연적인 원인으로 인한 정보통신망의 장애 발생에 대비하여 「전자정부법 제56조의2」에 따른 정보시스템의 백업ㆍ소산ㆍ이중화 및 복구 등 종합적인 재난ㆍ장애 방지대책을 수립ㆍ시행하여야 한다. <개정 2026.5.1.>\n\n② 각급기관의 장은 재해복구체계를 정기적으로 시험ㆍ검토하고 재난으로 인해 업무에 지장이 초래될 가능성에 대한 영향평가를 실시하여야 한다. <개정 2020.7.1., 2026.5.1.>\n\n③ 각급기관의 장은 정보통신망의 장애 발생에 대비하여 정보시스템 백업시설을 확보하고 정기적으로 백업을 실시하여야 한다.\n\n④ 각급기관의 장은 제3항에 따른 백업시설을 구축ㆍ운영하고자 할 경우 정보통신실ㆍ통합데이터센터와 물리적으로 일정 거리 이상 떨어진 안전한 장소에 설치하여야 하며 전력공급원 이중화 등 정보시스템의 가용성을 최대화할 수 있도록 하여야 한다.\n\n[본조제목개정 2026.5.1.]",
+    "understanding": "제공된 제4장 조문 원문을 기준으로 확인합니다. 별도 해설은 제공되지 않았습니다.",
+    "requirements": "제공된 원문에는 별도의 요구사항 분석 문안이 포함되어 있지 않습니다.",
+    "practice": "제공된 원문에는 별도의 실무 적용 문안이 포함되어 있지 않습니다.",
+    "evidence": "제공된 원문에는 별도의 산출물·증빙 문안이 포함되어 있지 않습니다."
+  },
+  "제92조의2": {
+    "source": "각급기관의 장은 우주시스템을 도입·개발·운영하는 경우, 「우주시스템 사이버보안 가이드라인」을 참조하여 다음 각 호의 사항을 관리·점검하여야 한다.\n\n1. 우주시스템 구성요소(위성체, 지상국, 위성망, 통신설비, 관련 소프트웨어 등)에 대한 자산 식별 및 보안관리\n2. 지상국-위성망-위성체 간 연동구간에 대한 보안대책의 수립 및 정기 점검\n3. 저궤도 위성통신 등 우주시스템의 도입·운영·활용에 따른 사이버보안 위협요소에 대한 사전 검토\n4. 우주시스템의 설계·개발·제작 등을 외부 용역으로 수행하는 경우, 참여 인원·장비·개발환경 및 결과물에 대한 보안통제\n5. 해외 지상국 또는 외부 위성 운영 인프라와 연계하는 경우, 위성체 제어 및 임무 데이터 등에 대한 접근통제와 종단 간 암호화 등 필요한 보호조치\n\n[본조신설 2026.5.1.]",
+    "understanding": "제공된 제4장 조문 원문을 기준으로 확인합니다. 별도 해설은 제공되지 않았습니다.",
+    "requirements": "제공된 원문에는 별도의 요구사항 분석 문안이 포함되어 있지 않습니다.",
+    "practice": "제공된 원문에는 별도의 실무 적용 문안이 포함되어 있지 않습니다.",
+    "evidence": "제공된 원문에는 별도의 산출물·증빙 문안이 포함되어 있지 않습니다."
+  },
+  "제93조": {
+    "source": "① 각급기관의 장은 다음 각 호의 어느 하나에 해당하는 시설ㆍ장소에 대하여 각종 수단에 의한 도청으로부터 정보유출을 방지하기 위한 정책 또는 계획 수립 등 관리적 보안대책, 도청을 예방 또는 탐지ㆍ발견할 수 있는 물리적ㆍ기술적 보안대책을 수립ㆍ시행하여야 한다. <개정 2021.11.1.>\n\n1. 기관 청사(신축, 이전 또는 증축, 개축, 대규모 수선 등)\n2. 기관장실, 회의실 등 중요업무 장소\n3. 중요회의ㆍ회담ㆍ협상ㆍ행사 장소\n4. 기타 대도청측정이 필요하다고 판단되는 시설ㆍ장소ㆍ장비\n\n② 각급기관의 장은 제1항에 따른 시설ㆍ장소에 대하여 자체 또는 ｢통신비밀보호법｣ 제10조의3에 따른 불법감청설비탐지업자 활용 등을 통해 대도청측정을 실시하여야 한다. 다만, 다음 각 호에 해당하는 시설ㆍ장소에 대하여는 국가정보원장에게 대도청측정을 요청할 수 있다.\n\n1. 국가기관의 장 또는 상급기관의 장이 관리하는 시설ㆍ장소\n2. 하급기관의 장이 관리하는 시설ㆍ장소 중에서 관계 상급기관의 장이 국가안보 및 국익 보호를 위하여 필요하다고 판단하는 시설ㆍ장소\n\n③ 제2항에 따라 자체 또는 불법감청설비탐지업자 등을 활용하여 측정을 실시한 기관의 장은 측정 결과 취약요인이 발견된 경우 그 결과를 상급기관의 장을 거쳐 국가정보원장에게 통보하여야 하고 기술지원 및 추가 측정을 요청할 수 있다. <개정 2020.7.1.>\n\n④ 제2항에 따라 국가정보원장이 측정을 실시한 결과 취약요인이 발견된 경우 해당 기관의 장은 개선대책을 수립ㆍ시행하여야 한다.\n\n⑤ 각급기관의 장은 대도청측정 결과를 ｢공공기관의 정보공개에 관한 법률｣ 제9조제1항에 따른 비공개 대상 정보로 지정ㆍ관리하여야 한다.\n\n⑥ 기타 대도청측정과 관련한 사항은 국가정보원장이 배포한 ｢도청탐지ㆍ방어활동 가이드라인｣을 준수하여야 한다.",
+    "understanding": "제공된 제4장 조문 원문을 기준으로 확인합니다. 별도 해설은 제공되지 않았습니다.",
+    "requirements": "제공된 원문에는 별도의 요구사항 분석 문안이 포함되어 있지 않습니다.",
+    "practice": "제공된 원문에는 별도의 실무 적용 문안이 포함되어 있지 않습니다.",
+    "evidence": "제공된 원문에는 별도의 산출물·증빙 문안이 포함되어 있지 않습니다."
+  },
+  "제94조": {
+    "source": "① 무선통신망(제43조에 따른 무선랜(WiFi)을 제외한다. 이하 본 조에서 같다)을 구축ㆍ운영하거나 이동통신망을 이용하여 관련 시스템을 구축ㆍ운용하는 기관의 장, 무선국을 관리하는 기관의 장은 다음 각 호의 사항을 포함한 보안대책을 수립ㆍ시행하여야 한다. <개정 2021.11.1.>\n\n1. 접경지역의 경우 무선통신망의 유선화 추진 또는 전파차단시설 정책 시행\n2. 비밀 등 중요자료를 소통하고자 할 경우 국가정보원장이 개발하거나 안전성을 확인한 암호자재 사용\n3. 무선국 현황 관리 및 전파 월경 등 통신보안 준수 <개정 2020.7.1.>\n4. 접경지역에 설치된 전파차단시설 점검 <신설 2020.7.1.>\n\n② 제1항에 따른 기관의 장은 연간 전파측정계획을 수립하여 연 1회 이상 전파측정을 실시하여야 한다. <개정 2020.7.1.>\n\n③ 제1항에 따른 기관의 장은 국가정보원장에게 제2항에 따른 연간 전파측정계획서를 매년 1.25까지 제출하고 측정ㆍ점검 후 20일 이내에 [서식 제5호]에 따른 결과보고서를 제출하여야 한다. <개정 2020.7.1.>",
+    "understanding": "제공된 제4장 조문 원문을 기준으로 확인합니다. 별도 해설은 제공되지 않았습니다.",
+    "requirements": "제공된 원문에는 별도의 요구사항 분석 문안이 포함되어 있지 않습니다.",
+    "practice": "제공된 원문에는 별도의 실무 적용 문안이 포함되어 있지 않습니다.",
+    "evidence": "제공된 원문에는 별도의 산출물·증빙 문안이 포함되어 있지 않습니다."
+  },
+  "제95조": {
+    "source": "① 주요기반시설 관리기관의 장은 소관 주요기반시설을 고출력전자파(EMP)로부터 안전하게 보호하기 위한 예방ㆍ백업ㆍ복구 등 물리적ㆍ기술적 대책을 포함한 보호대책을 수립ㆍ시행할 수 있다.\n\n② 주요기반시설 관리기관의 장은 제1항에 따른 보호대책을 수립하기 위하여 취약점 분석ㆍ평가를 실시할 수 있으며 이를 위하여 담당자 지정 또는 전담반을 구성할 수 있다.\n\n③ 주요기반시설 관리기관의 장은 제1항에 따른 보호대책을 수립할 경우 국가정보원장에게 기술지원을 요청할 수 있다.",
+    "understanding": "제공된 제4장 조문 원문을 기준으로 확인합니다. 별도 해설은 제공되지 않았습니다.",
+    "requirements": "제공된 원문에는 별도의 요구사항 분석 문안이 포함되어 있지 않습니다.",
+    "practice": "제공된 원문에는 별도의 실무 적용 문안이 포함되어 있지 않습니다.",
+    "evidence": "제공된 원문에는 별도의 산출물·증빙 문안이 포함되어 있지 않습니다."
+  }
+};
+
+function renderChapterDetail(item){
+  if(item.id === '01'){
+    const ch01Articles = item.sections[0].articles;
+    const buttonsHtml = ch01Articles.map(a => {
+      const info = ch01RichData[a.num] || {};
+      const tipText = (info.understanding || a.note || `${a.num} (${a.title}) 조문으로 이동`).replaceAll('"','&quot;');
+      return `<button type="button" class="ch01-jump-btn" data-jump="${a.num}" data-tip="${tipText}">${a.num} (${a.title})</button>`;
+    }).join('');
+
+    const cardsHtml = ch01Articles.map(a => {
+      const info = ch01RichData[a.num] || {
+        source: `${a.num}(${a.title}) 원문 확인 필요`,
+        understanding: a.note || '조문 해설 준비 중',
+        requirements: '책임 주체 및 필수 조치 사항 확인',
+        practice: '기관 업무 절차 반영',
+        evidence: '관련 대장 및 증빙'
+      };
+      return `
+        <article class="ch01-card" id="art-${a.num.replaceAll(' ','')}">
+          <div class="ch01-card-head">
+            <h4 class="ch01-card-title">${a.num} (${a.title})</h4>
+            <button type="button" class="ch01-toggle-btn" data-toggle-card="body-${a.num.replaceAll(' ','')}" aria-expanded="false">펼치기</button>
+          </div>
+          <div class="ch01-card-body collapsed" id="body-${a.num.replaceAll(' ','')}">
+            <div class="ch01-split">
+              <div class="ch01-pane">
+                <h5>조문 원문</h5>
+                <p>${formatCh01Text(info.source, true)}</p>
+              </div>
+              <div class="ch01-pane">
+                <h5>조문 이해</h5>
+                <p>${info.understanding}</p>
+              </div>
+            </div>
+            <div class="ch01-bottom-box">
+              <div class="ch01-step">
+                <h6>1. 요구사항 분석</h6>
+                <p>${info.requirements}</p>
+              </div>
+              <div class="ch01-step">
+                <h6>2. 실무 적용</h6>
+                <p>${info.practice}</p>
+              </div>
+              <div class="ch01-step">
+                <h6>3. 산출물 및 증빙</h6>
+                <p>${info.evidence}</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join('');
+
+    return `<div class="page-head">
+      <div><div class="eyebrow">GUIDELINE · CHAPTER 01</div><h2>총칙</h2><p>${item.tooltip}</p></div>
+      <button class="back-home" onclick="showPage('home')">← 대시보드</button>
+    </div>
+    <div class="page-panel">
+      <!-- 개정 이력 색상 범례: 화면에는 표시하지 않음. 개정=파란색, 전문개정=파란색, 신설=초록색, 본조신설=초록색, 삭제=빨간색, 제목개정=보라색, 본조제목개정=보라색. -->
+      <div class="ch01-articles">${cardsHtml}</div>
+    </div>`;
+  }
+
+  const sectionsHtml = item.sections.map(sec => {
+    const cardsHtml = sec.articles.map(a => {
+      const info = (item.id === '06' && ch06RichData[a.num]) ? ch06RichData[a.num]
+        : (item.id === '05' && ch05RichData[a.num]) ? ch05RichData[a.num]
+        : (item.id === '04' && ch04RichData[a.num]) ? ch04RichData[a.num]
+        : (item.id === '03' && ch03RichData[a.num]) ? ch03RichData[a.num]
+        : (item.id === '02' && ch02RichData[a.num]) ? ch02RichData[a.num] : {
+        source: `${a.num}(${a.title}) 원문 확인 필요`,
+        understanding: a.note || '조문 해설 준비 중',
+        requirements: '책임 주체 및 필수 조치 사항 확인',
+        practice: '기관 업무 절차 반영',
+        evidence: '관련 대장 및 증빙'
+      };
+      const safeId = `${item.id}-${a.num.replaceAll(' ','')}`;
+      return `
+        <article class="ch01-card" id="art-${safeId}">
+          <div class="ch01-card-head">
+            <h4 class="ch01-card-title">${a.num} (${a.title})${a.effDate ? ` · ${a.effDate}` : ''}</h4>
+            <button type="button" class="ch01-toggle-btn" data-toggle-card="body-${safeId}" aria-expanded="false">펼치기</button>
+          </div>
+          <div class="ch01-card-body collapsed" id="body-${safeId}">
+            <div class="ch01-split">
+              <div class="ch01-pane">
+                <h5>조문 원문</h5>
+                <p>${formatCh01Text(info.source, item.id === '02' || item.id === '03' || item.id === '04' || item.id === '05' || item.id === '06')}</p>
+              </div>
+              <div class="ch01-pane">
+                <h5>조문 이해</h5>
+                <p>${info.understanding}</p>
+              </div>
+            </div>
+            <div class="ch01-bottom-box">
+              <div class="ch01-step">
+                <h6>1. 요구사항 분석</h6>
+                <p>${info.requirements}</p>
+              </div>
+              <div class="ch01-step">
+                <h6>2. 실무 적용</h6>
+                <p>${info.practice}</p>
+              </div>
+              <div class="ch01-step">
+                <h6>3. 산출물 및 증빙</h6>
+                <p>${info.evidence}</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join('');
+    return `
+      <div class="section-block">
+        <div class="section-header"><h4>${sec.name}</h4><span>${sec.articles.length}개 조문</span></div>
+        <div class="ch01-articles" style="padding:14px">${cardsHtml}</div>
+      </div>
+    `;
+  }).join('');
+
+  return `<div class="page-head">
+    <div><div class="eyebrow">GUIDELINE · CHAPTER ${item.id}</div><h2>${item.title}</h2><p>${item.tooltip}</p></div>
+    <button class="back-home" onclick="showPage('home')">← 대시보드</button>
+  </div>
+  <div class="page-panel">
+    ${item.id === '02' ? `<!-- 개정 이력 색상 범례: 화면에는 표시하지 않음. 개정=파란색, 전문개정=파란색, 신설=초록색, 본조신설=초록색, 삭제=빨간색, 제목개정=보라색, 본조제목개정=보라색. -->` : ''}
+    ${item.id === '03' ? `<div class="notice-box" style="margin:0 14px 14px;padding:12px 15px;border:1px solid #c9d9ee;border-radius:9px;background:#f3f8ff;color:#29496f;font-size:11px;line-height:1.65"><b>원문 반영 범위</b><br>사용자가 제공한 붙여넣은 텍스트의 제3장 제39조의2부터 제86조까지를 조문별 「조문 원문」에 반영했습니다. 조문 원문에 없는 해설·실무절차·산출물은 임의로 보충하지 않고 별도 미수록 사실을 표시했습니다.</div>` : ''}
+    ${item.id === '04' ? `<div class="notice-box" style="margin:0 14px 14px;padding:12px 15px;border:1px solid #c9d9ee;border-radius:9px;background:#f3f8ff;color:#29496f;font-size:11px;line-height:1.65"><b>원문 반영 범위</b><br>사용자가 제공한 제4장 제87조부터 제95조까지(제92조의2 포함) 총 10개 조문의 원문을 반영했습니다. 제공된 원문에 없는 해설·실무절차·산출물은 임의로 작성하지 않고 별도 미수록 사실을 표시했습니다.</div>` : ''}
+    ${item.id === '05' ? `<div class="notice-box" style="margin:0 14px 14px;padding:12px 15px;border:1px solid #c9d9ee;border-radius:9px;background:#f3f8ff;color:#29496f;font-size:11px;line-height:1.65"><b>원문 반영 범위</b><br>사용자가 제공한 제5장 제96조부터 제101조의2까지 총 10개 조문의 원문을 반영했습니다. 조문 원문에 없는 해설·실무절차·산출물은 임의로 보충하지 않았습니다.</div>` : ''}
+    ${item.id === '06' ? `<div class="notice-box" style="margin:0 14px 14px;padding:12px 15px;border:1px solid #c9d9ee;border-radius:9px;background:#f3f8ff;color:#29496f;font-size:11px;line-height:1.65"><b>원문 반영 범위</b><br>사용자가 제공한 제6장 제102조부터 제127조 및 제127조의2까지 총 29개 조문의 원문을 반영했습니다. 제128조부터 제130조는 이번에 제공된 원문에 포함되지 않아 기존 목차에서 제외했습니다. 조문 원문에 없는 해설·실무절차·산출물은 임의로 보충하지 않았습니다.</div>` : ''}
+    ${sectionsHtml}
+  </div>`;
+}
+
+function renderResourceDetail(item){
+  return `<div class="page-head">
+    <div><div class="eyebrow">REFERENCE · ${item.id}</div><h2>${item.title}</h2><p>${item.desc}</p></div>
+    <button class="back-home" onclick="showPage('home')">← 대시보드</button>
+  </div>
+  <div class="page-panel">
+    <h3>수록 항목</h3>
+    <div class="topic-list" style="padding:0">${item.topics.map(t=>`<div class="topic"><b>${t}</b><span style="font-size:10px;color:#64758a">상세 문서 및 연계 자료 구성 예정</span></div>`).join('')}</div>
+  </div>`;
+}
+
+function showPage(id){
+  setActive(id);
+  const item = allPages.find(x=>x.id===id);
+  content.innerHTML = id==='home' ? dashboard() : (item.type==='chapter' ? renderChapterDetail(item) : renderResourceDetail(item));
+  content.querySelectorAll('[data-go]').forEach(el=>el.addEventListener('click',()=>showPage(el.dataset.go)));
+  content.querySelectorAll('[data-article]').forEach(el=>{
+    el.addEventListener('click', (e)=>{
+      const det = el.querySelector('.article-detail');
+      if(det) det.classList.toggle('open');
+    });
+  });
+  
+  const ch01Tip = document.getElementById('ch01Tooltip');
+  content.querySelectorAll('[data-jump]').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const target = document.getElementById('art-' + btn.dataset.jump.replaceAll(' ',''));
+      if(target){
+        const body = target.querySelector('.ch01-card-body');
+        const toggleBtn = target.querySelector('.ch01-toggle-btn');
+        if(body && body.classList.contains('collapsed')){
+          body.classList.remove('collapsed');
+          if(toggleBtn){ toggleBtn.textContent='숨기기'; toggleBtn.setAttribute('aria-expanded','true'); }
+        }
+        target.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    });
+    btn.addEventListener('mouseenter',()=>{
+      if(!ch01Tip) return;
+      const rect = btn.getBoundingClientRect();
+      ch01Tip.textContent = btn.dataset.tip || '';
+      ch01Tip.classList.add('show');
+      const tipRect = ch01Tip.getBoundingClientRect();
+      let left = rect.left + rect.width/2 - tipRect.width/2;
+      left = Math.max(12, Math.min(left, window.innerWidth - tipRect.width - 12));
+      let top = rect.top - tipRect.height - 8;
+      if(top < 12) top = rect.bottom + 8;
+      ch01Tip.style.left = left + 'px';
+      ch01Tip.style.top = top + 'px';
+    });
+    btn.addEventListener('mouseleave',()=>{
+      if(ch01Tip) ch01Tip.classList.remove('show');
+    });
+  });
+  content.querySelectorAll('[data-toggle-card]').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const body = document.getElementById(btn.dataset.toggleCard);
+      if(!body) return;
+      const isCollapsed = body.classList.toggle('collapsed');
+      btn.textContent = isCollapsed ? '펼치기' : '숨기기';
+      btn.setAttribute('aria-expanded', String(!isCollapsed));
+    });
+  });
+  window.scrollTo({top:0,behavior:'smooth'});
+
+}
+
+document.getElementById('helpFab').addEventListener('click',()=>document.getElementById('helpPanel').classList.toggle('open'));
+document.getElementById('helpClose').addEventListener('click',()=>document.getElementById('helpPanel').classList.remove('open'));
+document.querySelectorAll('[data-help-page]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showPage(a.dataset.helpPage);document.getElementById('helpPanel').classList.remove('open')}));
+document.getElementById('mobileMenu').addEventListener('click',()=>document.getElementById('sidebar').classList.toggle('open'));
+
+document.getElementById('goDashboardBtn').addEventListener('click', () => showPage('home'));
+document.getElementById('printPdfBtn').addEventListener('click', () => window.print());
+
+
+// 운영 및 이용 안내 모달 제어
+const noticeModal = document.getElementById('noticeModal');
+const openNoticeBtn = document.getElementById('openNoticeModal');
+const closeNoticeBtn = document.getElementById('closeNoticeModal');
+if(openNoticeBtn && noticeModal && closeNoticeBtn){
+  const modalBody = noticeModal.querySelector('.notice-modal-body');
+  const openNotice = () => {
+    if(modalBody) modalBody.scrollTop = 0;
+    noticeModal.classList.add('open');
+    closeNoticeBtn.focus();
+  };
+  const closeNotice = () => {
+    noticeModal.classList.remove('open');
+    openNoticeBtn.focus();
+  };
+  openNoticeBtn.addEventListener('click', openNotice);
+  closeNoticeBtn.addEventListener('click', closeNotice);
+  noticeModal.addEventListener('click', (e) => {
+    if(e.target === noticeModal) closeNotice();
+  });
+  document.addEventListener('keydown', (e) => {
+    if(e.key === 'Escape' && noticeModal.classList.contains('open')) closeNotice();
+  });
+}
+
+// 방문자 카운터 (로컬/브라우저 환경 기준 누적 카운트)
+(function updateVisitorCounter(){
+  const key = 'ncg_study_visitor_count';
+  let count = 0;
+  try {
+    const saved = parseInt(localStorage.getItem(key) || '0', 10);
+    count = Number.isNaN(saved) ? 1 : saved + 1;
+    localStorage.setItem(key, String(count));
+  } catch (e) {
+    count = 1;
+  }
+  const el = document.getElementById('visitorCount');
+  if(el) el.textContent = count.toLocaleString('ko-KR') + '명';
+})();
+
+showPage('home');
+</script>
+
+</body>
+</html>
