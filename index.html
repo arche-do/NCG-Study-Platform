@@ -2543,7 +2543,7 @@ function renderChapterDetail(item){
   </div>
   <div class="page-panel">
     ${item.id === '02' ? `<!-- 개정 이력 색상 범례: 화면에는 표시하지 않음. 개정=파란색, 전문개정=파란색, 신설=초록색, 본조신설=초록색, 삭제=빨간색, 제목개정=보라색, 본조제목개정=보라색. -->` : ''}
-    ${item.id === '03' ? }
+    ${item.id === '03' : ''}
     ${['05','06','07','08'].includes(item.id) ? `<div class="notice-box" style="margin:0 14px 14px;padding:12px 15px;border:1px solid #c9d9ee;border-radius:9px;background:#f3f8ff;color:#29496f;font-size:11px;line-height:1.65"><b>원문 반영 범위</b><br>사용자가 제공한 제${item.id}장 조문 원문을 해당 조문별 「조문 원문」에 반영했습니다. 별도 해설·실무절차·산출물은 임의로 보충하지 않았습니다.</div>` : ''}
     ${item.id === '04' ? `<div class="notice-box" style="margin:0 14px 14px;padding:12px 15px;border:1px solid #c9d9ee;border-radius:9px;background:#f3f8ff;color:#29496f;font-size:11px;line-height:1.65"><b>원문 반영 범위</b><br>사용자가 제공한 제4장 제87조부터 제95조까지(제92조의2 포함) 총 10개 조문의 원문을 반영했습니다. 제공된 원문에 없는 해설·실무절차·산출물은 임의로 작성하지 않고 별도 미수록 사실을 표시했습니다.</div>` : ''}
     ${sectionsHtml}
